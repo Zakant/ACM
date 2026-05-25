@@ -1,8 +1,8 @@
-name = "Advanced Combat Medicine 0.0.0.0";
-tooltip = "Advanced Combat Medicine";
+name = "Advanced Combat Medicine - Zakant Version";
+tooltip = "Advanced Combat Medicine - Zakant Version";
 picture = "logo.paa";
 logo = "logo_small.paa";
-description = "Advanced Combat Medicine";
+description = "Advanced Combat Medicine - Zakant Version";
 author = "Blue";
 actionName = "Discord";
 action = "https://discord.gg/5MNPpBpsEr/";

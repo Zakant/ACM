@@ -1,14 +1,10 @@
-name = "Advanced Combat Medicine"
-author = "Blue"
+name = "Advanced Combat Medicine - Zakant Version"
+author = "Blue & Zakant"
 prefix = "ACM"
 mainprefix = "x"
 
 [files]
-include = [
-    "mod.cpp",
-	"logo.paa",
-    "logo_small.paa"
-]
+include = ["mod.cpp", "logo.paa", "logo_small.paa"]
 
 [version]
 git_hash = 0
