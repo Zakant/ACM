@@ -132,6 +132,17 @@ if !(_activeBVM) then {
     };
 };
 
+// Get the gain and decrease factors
+private _maxGainFactor = missionNamespace getVariable ["acm_oxygen_max_gain_factor", 1.0];
+private _maxDecreaseFactor = missionNamespace getVariable ["acm_oxygen_max_decrease_factor", 1.0];
+
+private _gainFactor = missionNamespace getVariable ["acm_oxygen_gain_factor", 1.0];
+private _decreaseFactor = missionNamespace getVariable ["acm_oxygen_decrease_factor", 1.0];
+
+// Adjust the maxDecrease and gain but the respective flat factors
+_maxPositiveGain = _maxPositiveGain * _maxGainFactor;
+_maxDecrease = _maxDecrease * _maxDecreaseFactor;
+
 if (EGVAR(CBRN,enable) && _respirationRate > 0) then {
     private _airwayInflammation = GET_AIRWAY_INFLAMMATION(_patient);
 
@@ -206,9 +217,9 @@ switch (true) do {
         _oxygenChange = (_targetOxygenSaturation - _currentOxygenSaturation) / 5;
 
         if (_oxygenChange < 0) then {
-            _oxygenSaturation = _currentOxygenSaturation + (_oxygenChange max _maxDecrease) * _deltaT;
+            _oxygenSaturation = _currentOxygenSaturation + ((_oxygenChange * _decreaseFactor) max _maxDecrease) * _deltaT;
         } else {
-            _oxygenSaturation = _currentOxygenSaturation + ((_maxPositiveGain / 2) max _oxygenChange min _maxPositiveGain) * _deltaT;
+            _oxygenSaturation = _currentOxygenSaturation + ((_maxPositiveGain / 2) max (_oxygenChange * _gainFactor) min _maxPositiveGain) * _deltaT;
         };
     };
     case (IN_CRDC_ARRST(_patient) && ([_patient] call FUNC(cprActive))): {
@@ -228,9 +239,9 @@ switch (true) do {
         _oxygenChange = (_targetOxygenSaturation - _currentOxygenSaturation) / 5;
 
         if (_oxygenChange < 0) then {
-            _oxygenSaturation = _currentOxygenSaturation + (_oxygenChange max _maxDecrease) * _deltaT;
+            _oxygenSaturation = _currentOxygenSaturation + ((_oxygenChange * _decreaseFactor) max _maxDecrease) * _deltaT;
         } else {
-            _oxygenSaturation = _currentOxygenSaturation + ((_maxPositiveGain / 10) max _oxygenChange min _maxPositiveGain) * _deltaT;
+            _oxygenSaturation = _currentOxygenSaturation + ((_maxPositiveGain / 10) max (_oxygenChange * _gainFactor) min _maxPositiveGain) * _deltaT;
         };
     };
     default {

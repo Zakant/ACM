@@ -41,13 +41,18 @@ private _id = [{
 
     if ((_patient getVariable [QGVAR(Coagulation_NextAttempt), 0]) > CBA_missionTime) exitWith {};
 
-    _patient setVariable [QGVAR(Coagulation_NextAttempt), (CBA_missionTime + 12 - ((_txaCount * 3) + _plateletCount))];
+
+    private _coagulationAttemptScale = missionNamespace getVariable ["acm_coagulation_attempt_scale", 1.0];
+    private _nextCheckSeconds = 12 - ((_txaCount * 3) + _plateletCount) * _coagulationAttemptScale;
+
+    _patient setVariable [QGVAR(Coagulation_NextAttempt), (CBA_missionTime + (_nextCheckSeconds max 1.0))];
 
     if (GET_HEART_RATE(_patient) < 20 || (_plateletCount < 1 && _txaCount < 0.5) || (GET_EFF_BLOOD_VOLUME(_patient) < 3.8)) exitWith {};
 
     private _exit = true;
 
-    private _maximumWoundSeverity = (ceil (_plateletCount / 2)) max (ceil _txaCount);
+    private _severityScale = missionNamespace getVariable ["acm_coagulation_severity_scale", 1.0];
+    private _maximumWoundSeverity = ((ceil (_plateletCount / 2)) max (ceil _txaCount)) * _severityScale;
 
     {
         private _openWounds = GET_OPEN_WOUNDS(_patient);
