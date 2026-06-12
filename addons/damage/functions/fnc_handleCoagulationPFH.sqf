@@ -65,7 +65,7 @@ private _id = [{
         private _woundIndex = _openWoundsOnPart findIf {(_x select 1) > 0 && (_x select 2) > 0 && (((_x select 0) % 10) + 1) <= _maximumWoundSeverity};
 
         if (_woundIndex != -1) exitWith {
-            [_patient, _x, 2, _maximumWoundSeverity] call FUNC(clotWoundsOnBodyPart);
+            [_patient, _x, 2 * _severityScale, _maximumWoundSeverity] call FUNC(clotWoundsOnBodyPart);
             _patient setVariable [QGVAR(Coagulation_LastClotTime), CBA_missionTime];
             _exit = false;
         };
