@@ -49,7 +49,7 @@ private _id = [{
 
     if (GET_HEART_RATE(_patient) < 20 || (_plateletCount < 1 && _txaCount < 0.5) || (GET_EFF_BLOOD_VOLUME(_patient) < 3.8)) exitWith {};
 
-    private _exit = true;
+    private _has_treated = false;
 
     private _severityScale = missionNamespace getVariable ["acm_coagulation_severity_scale", 1.0];
     private _maximumWoundSeverity = ((ceil (_plateletCount / 2)) max (ceil _txaCount)) * _severityScale;
@@ -67,11 +67,11 @@ private _id = [{
         if (_woundIndex != -1) exitWith {
             [_patient, _x, 2 * _severityScale, _maximumWoundSeverity] call FUNC(clotWoundsOnBodyPart);
             _patient setVariable [QGVAR(Coagulation_LastClotTime), CBA_missionTime];
-            _exit = false;
+            _has_treated = true;
         };
     } forEach ALL_BODY_PARTS_PRIORITY;
 
-    if (_exit) exitWith {
+    if (!_has_treated && _txaCount <= 0.2) exitWith {
         _patient setVariable [QGVAR(Coagulation_PFH), -1];
         _patient setVariable [QGVAR(Coagulation_Active), false, true];
         [_idPFH] call CBA_fnc_removePerFrameHandler;
