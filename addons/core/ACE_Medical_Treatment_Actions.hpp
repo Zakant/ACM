@@ -67,6 +67,13 @@ class ACEGVAR(medical_treatment,actions) {
         items[] = {"ACM_Autoinjector_Midazolam"};
         ACM_menuIcon = "ACM_Midazolam_Autoinjector";
     };
+    class TXA_Autoinjector: Epinephrine {
+        displayName = CSTRING(TXAAutoinjector);
+        displayNameProgress = CSTRING(TXAAutoinjector_Progress);
+        items[] = {"ACM_Autoinjector_TXA"};
+        ACM_menuIcon = "ACM_TXA_Autoinjector";
+    };
+
     class CheckPulse;
     class CheckResponse: CheckPulse {
         treatmentTime = 2.5;

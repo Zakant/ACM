@@ -1589,6 +1589,24 @@
                 <Chinesesimp>用于通过抑制血凝块溶解来控制危及生命的大出血</Chinesesimp>
                 <Japanese>血栓の溶解を防ぐことで、重篤な出血の管理に使用</Japanese>
             </Key>
+            <Key ID="STR_ACM_Circulation_Autoinjector_TXA">
+                <English>TXA Autoinjector (1g)</English>
+                <German>TXA Autoinjector (1g)</German>
+            </Key>
+            <Key ID="STR_ACM_Circulation_Autoinjector_TXA_Desc">
+                <English>Used to manage catastrophic bleeding by preventing clot dissolvement</English>
+                <Polish>Używany do walki z krwawieniem wewnętrznym przez ograniczenie rozbijania skrzepów w krwioobiegu</Polish>
+                <German>Antifibrinolytikum, um katastrophale Blutungen zu stoppen</German>
+                <French>Utilisé pour lutter contre les hémorragies internes en réduisant la décomposition des caillots dans la circulation sanguine.</French>
+                <Portuguese>Usado para controlar sangramentos catastróficos, impedindo a dissolução do coágulo</Portuguese>
+                <Russian>Для контроля массивного кровотечения, предотвращет фибринолиз</Russian>
+                <Ukrainian>Для контролю масивної кровотечі, запобігає фібринолізу</Ukrainian>
+                <Korean>혈전 용해를 억제하여 대량 출혈을 관리하는 데 사용됩니다.</Korean>
+                <Spanish>Controlar hemorragias graves evitando disolución del coágulo</Spanish>
+                <Turkish>Pıhtının çözünmesini önleyerek katastrofik kanamayı yönetmek için kullanılır</Turkish>
+                <Chinesesimp>用于通过抑制血凝块溶解来控制危及生命的大出血</Chinesesimp>
+                <Japanese>血栓の溶解を防ぐことで、重篤な出血の管理に使用</Japanese>
+            </Key>            
             <Key ID="STR_ACM_Circulation_Vial_Amiodarone">
                 <English>Amiodarone Vial (150mg/3ml)</English>
                 <Polish>Amiodaron (150mg/3ml)</Polish>
@@ -1973,6 +1991,8 @@
                 <Chinesesimp>用于治疗路易氏剂暴露，通过肌肉注射给药</Chinesesimp>
                 <Japanese>ルイサイト曝露の治療に使用し、筋肉内投与される</Japanese>
             </Key>
+
+
         </Container>
         <Container name="// Actions //">
             <Key ID="STR_ACM_Circulation_UseParacetamol">

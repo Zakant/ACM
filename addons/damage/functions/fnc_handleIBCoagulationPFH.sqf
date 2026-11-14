@@ -36,7 +36,7 @@ private _id = [{
         [_idPFH] call CBA_fnc_removePerFrameHandler;
     };
     
-    private _txaCount = ([_patient, "TXA_IV", false] call ACEFUNC(medical_status,getMedicationCount)) min 2.2;
+    private _txaCount = (([_patient, "TXA_IV", false] call ACEFUNC(medical_status,getMedicationCount)) + ([_patient, "TXA_IV", false] call ACEFUNC(medical_status,getMedicationCount))) min 2.2;
 
     if ((_patient getVariable [QGVAR(IBCoagulation_NextAttempt), 0]) > CBA_missionTime) exitWith {};
     _patient setVariable [QGVAR(IBCoagulation_NextAttempt), (CBA_missionTime + 9 - ((_txaCount * 3) + _plateletCount))];

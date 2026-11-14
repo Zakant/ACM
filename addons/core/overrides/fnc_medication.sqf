@@ -40,6 +40,10 @@ switch (_usedItem) do {
         _classname = "Midazolam";
         _dose = 10;
     };
+    case "ACM_Autoinjector_TXA": {
+        _classname = "TXA_IM";
+        _dose = 1000; // 1 g
+    };
     default { };
 };
 

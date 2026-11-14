@@ -220,6 +220,18 @@ class CfgWeapons {
         };
     };
 
+    class ACM_Autoinjector_TXA: ACE_ItemCore {
+        scope = 2;
+        author = AUTHOR;
+        picture = QPATHTOF(ui\txa_autoinjector_ca.paa);
+        displayName = CSTRING(Autoinjector_TXA);
+        descriptionShort = CSTRING(Autoinjector_TXA_Desc);
+        ACE_isMedicalItem = 1;
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 1;
+        };
+    };
+
     class ACM_FieldBloodTransfusionKit_500: ACE_ItemCore {
         scope = 2;
         author = "Blue";

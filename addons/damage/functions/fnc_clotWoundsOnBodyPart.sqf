@@ -156,7 +156,7 @@ if (_woundsRemaining <= 0) then {
 };
 
 private _bloodVolumeEffect = (GET_EFF_BLOOD_VOLUME(_patient) / 5.2) min 1;
-private _TXAEffect = (1 + ([_patient, "TXA_IV", false] call ACEFUNC(medical_status,getMedicationCount))) min 1.5;
+private _TXAEffect = (1 + ([_patient, "TXA_IV", false] call ACEFUNC(medical_status,getMedicationCount)) + ([_patient, "TXA_IM", false] call ACEFUNC(medical_status,getMedicationCount))) min 1.5;
 
 if (_woundSeverity > 1) then {
     _clotSuccess = (random 1) <= ((1 - 0.9 * (_woundSeverity / 3)) * _TXAEffect * _bloodVolumeEffect);

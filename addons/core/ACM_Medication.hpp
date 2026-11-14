@@ -420,6 +420,16 @@ class ACM_Medication {
             viscosityChange = -5;
         };
 
+        class TXA_IM: ACM_IM_Medication {
+            medicationType = "TXA";
+            timeInSystem = 900;
+            timeTillMaxEffect = 60;
+            maxEffectTime = 450;
+            viscosityChange = -10;
+            maxEffectDose = 1000;
+            weightEffect = 0;
+        };
+
         class ACM_BUC_Medication {
             painReduce = 0;
             timeInSystem = 900;
@@ -464,7 +474,7 @@ class ACM_Medication {
         };
 
         class TXA {
-            classnames[] = {"TXA_IV"};
+            classnames[] = {"TXA_IV", "TXA_IM"};
         };
 
         class Amiodarone {

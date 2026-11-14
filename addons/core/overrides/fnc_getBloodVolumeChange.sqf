@@ -44,7 +44,7 @@ private _capillaryBleeding = -_deltaT * GET_CAPILLARYDAMAGE_BLEEDRATE(_unit);
 
 private _inCardiacArrest = IN_CRDC_ARRST(_unit);
 
-private _TXAEffect = ([_unit, "TXA_IV", false] call ACEFUNC(medical_status,getMedicationCount));
+private _TXAEffect = ([_unit, "TXA_IV", false] call ACEFUNC(medical_status,getMedicationCount)) + ([_unit, "TXA_IM", false] call ACEFUNC(medical_status,getMedicationCount));
 
 private _internalBleedingSeverity = 0;
 

@@ -224,6 +224,14 @@
                 <Chinesesimp>正在使用腺苷自动注射器…</Chinesesimp>
                 <Japanese>アデノシン自己注射器を使用中...</Japanese>
             </Key>
+            <Key ID="STR_ACM_Core_TXAAutoinjector">
+                <English>Use TXA Autoinjector</English>
+                <German>TXA-Autoinjektor benutzen</German>
+            </Key>
+            <Key ID="STR_ACM_Core_TXAAutoinjector_Progress">
+                <English>Using TXA Autoinjector...</English>
+                <German>Benutze TXA-Autoinjektor</German>
+            </Key>
         </Container>
         <Container name="// Cancel Carrying //">
             <Key ID="STR_ACM_Core_CancelCarrying">

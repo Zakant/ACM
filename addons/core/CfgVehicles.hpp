@@ -117,6 +117,7 @@ class CfgVehicles {
             ADDITEM(ACM_Vial_Epinephrine,10);
             ADDITEM(ACM_Vial_Esmolol,10);
             ADDITEM(ACM_Vial_TXA,10);
+            ADDITEM(ACM_TXA_Autoinjector,10);
             ADDITEM(ACM_Vial_Amiodarone,10);
             ADDITEM(ACM_Vial_Atropine,10);
             ADDITEM(ACM_BloodBag_ON_1000,10);
