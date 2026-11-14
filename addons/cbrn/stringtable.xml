@@ -3,633 +3,1230 @@
     <Package name="CBRN">
         <Key ID="STR_ACM_CBRN_Category">
             <English>ACM: CBRN</English>
+            <French>ACM : NRBC</French>
+            <Spanish>ACM: CBRN</Spanish>
+            <Polish>ACM: CBRN</Polish>
             <Portuguese>ACM: QBRN</Portuguese>
             <Russian>ACM: ХБРЯ</Russian>
-            <Ukrainian>ACM: ХБРЯ</Ukrainian>
             <Korean>ACM: CBRN</Korean>
-            <Spanish>ACM: CBRN</Spanish>
-            <Turkish>ACM: CBRN</Turkish>
-            <French>ACM : NRBC</French>
-            <Polish>ACM: CBRN</Polish>
-            <Chinesesimp>ACM: CBRN</Chinesesimp>
             <Japanese>ACM: CBRN</Japanese>
+            <Chinesesimp>ACM: CBRN</Chinesesimp>
+            <Turkish>ACM: CBRN</Turkish>
+            <Ukrainian>ACM: ХБРЯ</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_Category_Autoinjectors">
             <English>Autoinjectors</English>
+            <Spanish>Autoinyectores</Spanish>
+            <Polish>Autostrzykawki</Polish>
             <Portuguese>Autoinjetores</Portuguese>
             <Russian>Автоинъекторы</Russian>
-            <Ukrainian>Автоінʼєктори</Ukrainian>
             <Korean>자동주사기</Korean>
-            <Spanish>Autoinyectores</Spanish>
-            <Turkish>Otoenjektörler</Turkish>
-            <Polish>Autostrzykawki</Polish>
-            <Chinesesimp>自动注射器</Chinesesimp>
             <Japanese>自動注射器</Japanese>
+            <Chinesesimp>自动注射器</Chinesesimp>
+            <Turkish>Otoenjektörler</Turkish>
+            <Ukrainian>Автоінʼєктори</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_Category_Chemical">
             <English>Chemical</English>
+            <French>Chimique</French>
+            <Spanish>Químico</Spanish>
+            <Polish>Chemikalia</Polish>
             <Portuguese>Químico</Portuguese>
             <Russian>Химическое</Russian>
-            <Ukrainian>Хімічне</Ukrainian>
             <Korean>화학</Korean>
-            <Spanish>Químico</Spanish>
-            <Turkish>Kimyasal</Turkish>
-            <French>Chimique</French>
-            <Polish>Chemikalia</Polish>
-            <Chinesesimp>化学</Chinesesimp>
             <Japanese>化学剤</Japanese>
+            <Chinesesimp>化学</Chinesesimp>
+            <Turkish>Kimyasal</Turkish>
+            <Ukrainian>Хімічне</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_Category_Chemical_CS">
             <English>Chemical - CS Gas</English>
+            <French>Chimique - Gaz lacrymogène</French>
+            <Spanish>Químico – Gas CS</Spanish>
+            <Polish>Chemikalia - Gaz CS</Polish>
             <Portuguese>Químico - Gás CS</Portuguese>
             <Russian>Химическое – CS газ</Russian>
-            <Ukrainian>Хімічне – CS газ</Ukrainian>
             <Korean>화학 - CS 가스</Korean>
-            <Spanish>Químico – Gas CS</Spanish>
-            <Turkish>Kimyasal – CS Gazı</Turkish>
-            <French>Chimique - Gaz lacrymogène</French>
-            <Polish>Chemikalia - Gaz CS</Polish>
-            <Chinesesimp>化学 - CS气体</Chinesesimp>
             <Japanese>化学剤 – CSガス</Japanese>
+            <Chinesesimp>化学 - CS气体</Chinesesimp>
+            <Turkish>Kimyasal – CS Gazı</Turkish>
+            <Ukrainian>Хімічне – CS газ</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_Category_Chemical_Chlorine">
             <English>Chemical - Chlorine Gas</English>
+            <French>Chimique -  Gaz de chlore</French>
+            <Spanish>Químico – Gas Cloro</Spanish>
+            <Polish>Chemikalia - Chlor</Polish>
             <Portuguese>Químico - Gás Cloro</Portuguese>
             <Russian>Химическое – хлорный газ</Russian>
-            <Ukrainian>Хімічне – хлорний газ</Ukrainian>
             <Korean>화학 - 염소 가스</Korean>
-            <Spanish>Químico – Gas Cloro</Spanish>
-            <Turkish>Kimyasal – Klor Gazı</Turkish>
-            <French>Chimique -  Gaz de chlore</French>
-            <Polish>Chemikalia - Chlor</Polish>
-            <Chinesesimp>化学 - 氯气</Chinesesimp>
             <Japanese>化学剤 – 塩素ガス</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_Category_Chemical_Sarin">
-            <English>Chemical - Sarin Gas</English>
-            <Portuguese>Químico - Gás Sarin</Portuguese>
-            <Russian>Химическое – зарин</Russian>
-            <Ukrainian>Хімічне – зарин</Ukrainian>
-            <Korean>화학 - 사린 가스</Korean>
-            <Spanish>Químico – Gas Sarín</Spanish>
-            <Turkish>Kimyasal – Sarin Gazı</Turkish>
-            <French>Chimique -  Gaz Sarin</French>
-            <Polish>Chemikalia - Sarin</Polish>
-            <Chinesesimp>化学 - 沙林气体</Chinesesimp>
-            <Japanese>化学剤 – サリンガス</Japanese>
+            <Chinesesimp>化学 - 氯气</Chinesesimp>
+            <Turkish>Kimyasal – Klor Gazı</Turkish>
+            <Ukrainian>Хімічне – хлорний газ</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_Category_Chemical_Lewisite">
             <English>Chemical - Lewisite</English>
+            <French>Chimique - Lewisite</French>
+            <Spanish>Químico – Lewisita</Spanish>
+            <Polish>Chemikalia - Luizyt</Polish>
             <Portuguese>Químico - Lewisita</Portuguese>
             <Russian>Химическое – люизит</Russian>
-            <Ukrainian>Хімічне – люїзит</Ukrainian>
             <Korean>화학 - 루이사이트</Korean>
-            <Spanish>Químico – Lewisita</Spanish>
-            <Turkish>Kimyasal – Lewisit</Turkish>
-            <French>Chimique - Lewisite</French>
-            <Polish>Chemikalia - Luizyt</Polish>
-            <Chinesesimp>化学 - 路易氏剂</Chinesesimp>
             <Japanese>化学剤 – ルイサイト</Japanese>
+            <Chinesesimp>化学 - 路易氏剂</Chinesesimp>
+            <Turkish>Kimyasal – Lewisit</Turkish>
+            <Ukrainian>Хімічне – люїзит</Ukrainian>
         </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_Enable">
-            <English>Enable CBRN</English>
-            <Portuguese>Habilitar QBRN</Portuguese>
-            <Russian>Включить ХБРЯ</Russian>
-            <Ukrainian>Увімкнути ХБРЯ</Ukrainian>
-            <Korean>CBRN 활성화</Korean>
-            <Spanish>Habilitar CBRN</Spanish>
-            <Turkish>CBRN’i Etkinleştir</Turkish>
-            <French>Activer le NRBC</French>
-            <Polish>Włącz CBRN</Polish>
-            <Chinesesimp>启用CBRN</Chinesesimp>
-            <Japanese>CBRNを有効化</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_Enable_Desc">
-            <English>Enable CBRN threat functionality</English>
-            <Portuguese>Habilitar a funcionalidade de ameaças QBRN</Portuguese>
-            <Russian>Включить функционал химико-биологической угрозы</Russian>
-            <Ukrainian>Увімкнути функціонал хімічно-біологічної загрози</Ukrainian>
-            <Korean>CBRN 위협 기능 활성화</Korean>
-            <Spanish>Habilitar funcionalidad de amenaza CBRN</Spanish>
-            <Turkish>CBRN tehdit işlevselliğini etkinleştir</Turkish>
-            <French>Rendre le traitement NRBC fonctionnel</French>
-            <Polish>Włącz możliwość leczenia CBRN</Polish>
-            <Chinesesimp>启用CBRN威胁功能</Chinesesimp>
-            <Japanese>CBRN脅威機能を有効化</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_CustomPPEList_GasMask">
-            <English>Gas Mask List</English>
-            <Portuguese>Lista de máscaras de gás</Portuguese>
-            <Russian>Список противогазов</Russian>
-            <Ukrainian>Список протигазів</Ukrainian>
-            <Korean>방독면 목록</Korean>
-            <Spanish>Lista de Máscaras de Gas</Spanish>
-            <Turkish>Gaz Maskesi Listesi</Turkish>
-            <French>Liste des masques à gaz</French>
-            <Polish>Lista masek przeciwgazowych</Polish>
-            <Chinesesimp>防毒面具列表</Chinesesimp>
-            <Japanese>ガスマスクリスト</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_CustomPPEList_GasMask_Desc">
-            <English>List of goggles (facewear)/helmets that are gas masks (or equivalent). Each entry should be a goggles/helmet classname and should be seperated with a comma</English>
-            <Portuguese>Lista de óculos/capacetes que são máscaras de gás (ou equivalentes). Cada entrada deve ser um nome de classe de óculos/capacete e deve ser separada por uma vírgula</Portuguese>
-            <Russian>Список очков (масок)/шлемов, которые являются противогазами (или эквивалентом). Каждый элемент должен быть классом очков/шлема и разделяться запятой</Russian>
-            <Ukrainian>Список окулярів (масок)/шоломів, що є протигазами (або еквівалентом). Кожен елемент має бути класом окулярів/шолома та розділятися комою</Ukrainian>
-            <Korean>방독면(또는 동등 장비)으로 간주되는 고글/헬멧 목록. 각 항목은 클래스명으로 콤마(",")로 구분</Korean>
-            <Spanish>Lista de gafas (accesorios faciales)/cascos que son máscaras de gas (o equivalentes). Cada entrada debe ser un classname de gafas/casco separada por coma.</Spanish>
-            <Turkish>Gaz maskesi (veya eşdeğeri) olan gözlüklerin (yüz ekipmanı)/kaskların listesi. Her giriş bir gözlük/kask sınıf adı olmalı ve virgülle ayrılmalıdır</Turkish>
-            <French>Listes des lunettes (masque)/casque qui sont des masques à gaz (ou équivalent) chaque entrée doit être des lunettes/casques classname et doit être séparé avec un point virgule</French>
-            <Polish>Lista gogli (ochrona twarzy)/hełmów, które są maskami gazowymi. Każdy wpis powinien być nazwą klasy gogli/hełmów i powinien być rozdzielony przecinkiem.</Polish>
-            <Chinesesimp>防毒面具（或等效装备）的护目镜（面部装备）/头盔列表。每个条目填写一个护目镜/头盔类名并以逗号分隔</Chinesesimp>
-            <Japanese>ガスマスク(または同等品)であるゴーグル(フェイスウェア)／ヘルメットの一覧。各項目はゴーグル／ヘルメットのクラス名とし、カンマで区切ること</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_CustomPPEList_Suit">
-            <English>CBRN Suit List</English>
-            <Portuguese>Lista de trajes QBRN</Portuguese>
-            <Russian>Список ХБРЯ-костюмов</Russian>
-            <Ukrainian>Список костюмів ХБРЯ</Ukrainian>
-            <Korean>CBRN 슈트 목록</Korean>
-            <Spanish>Lista de Trajes CBRN</Spanish>
-            <Turkish>CBRN Elbisesi Listesi</Turkish>
-            <French>Liste de combinaison NRBC</French>
-            <Polish>Lista kombinezonów CBRN</Polish>
-            <Chinesesimp>CBRN防护服列表</Chinesesimp>
-            <Japanese>CBRNスーツリスト</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_CustomPPEList_Suit_Desc">
-            <English>List of uniforms that are CBRN suits. Each entry should be a uniform classname and should be seperated with a comma</English>
-            <Portuguese>Lista de uniformes que são trajes QBRN. Cada entrada deve ser um nome de classe de uniforme e deve ser separada por uma vírgula</Portuguese>
-            <Russian>Список униформ, которые являются защитными костюмами ХБРЯ. Каждый элемент должен быть классом униформы и разделяться запятой</Russian>
-            <Ukrainian>Список одностроїв, що є захисними костюмами ХБРЯ. Кожен елемент має бути класом однострою та розділятися комою</Ukrainian>
-            <Korean>CBRN 슈트로 간주되는 유니폼 목록. 각 항목은 클래스명으로 콤마(",")로 구분</Korean>
-            <Spanish>Lista de uniformes que son trajes CBRN. Cada entrada debe ser un classname de uniforme separada por coma.</Spanish>
-            <Turkish>CBRN elbisesi olan üniformaların listesi. Her giriş bir üniforma sınıf adı olmalı ve virgülle ayrılmalıdır</Turkish>
-            <French>Liste des uniformes qui sont des tenue NRBC. Chaque entrée doit être une classname d'uniforme et doit être séparé avec un point virgule</French>
-            <Polish>Lista uniformów, które chronią przed gazami bojowymi. Każdy wpis powinien być nazwą klasy gogli/hełmów i powinien być rozdzielony przecinkiem.</Polish>
-            <Chinesesimp>CBRN防护服制服列表。每个条目填写一个制服类名，并以逗号分隔</Chinesesimp>
-            <Japanese>CBRNスーツであるユニフォームの一覧。各項目はユニフォームのクラス名とし、カンマで区切ること</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_CustomVehicleList_CBRN">
-            <English>CBRN Protected Vehicle List</English>
-            <Portuguese>Lista de veículos protegidos contra QBRN</Portuguese>
-            <Russian>Список защищённых ХБРЯ машин</Russian>
-            <Ukrainian>Список захищених ХБРЯ машин</Ukrainian>
-            <Korean>CBRN 보호 차량 목록</Korean>
-            <Spanish>Lista de Vehículos con Protección CBRN</Spanish>
-            <Turkish>CBRN Korumalı Araç Listesi</Turkish>
-            <French>Véhicule bénéficiant d'une protection NRBC</French>
-            <Polish>Lista pojazdów z dodatnim ciśnieniem</Polish>
-            <Chinesesimp>CBRN防护载具列表</Chinesesimp>
-            <Japanese>CBRN防護車両リスト</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_CustomVehicleList_CBRN_Desc">
-            <English>List of vehicles that are CBRN protected (overpressure capability). Each entry should be a vehicle classname and should be seperated with a comma</English>
-            <Portuguese>Lista de veículos que são protegidos contra QBRN (capacidade de pressão positiva). Cada entrada deve ser um nome de classe de veículo e deve ser separada por uma vírgula</Portuguese>
-            <Russian>Список машин, защищённых от ХБРЯ (с избыточным давлением). Каждый элемент должен быть классом машины и разделяться запятой</Russian>
-            <Ukrainian>Список машин, захищених від ХБРЯ (з надлишковим тиском). Кожен елемент має бути класом машини та розділятися комою</Ukrainian>
-            <Korean>CBRN 보호(과압 기능) 차량 목록. 각 항목은 클래스명으로 콤마(",")로 구분</Korean>
-            <Spanish>Lista de vehículos con protección CBRN (capacidad de sobrepresión). Cada entrada debe ser un classname de vehículo separada por coma.</Spanish>
-            <Turkish>CBRN korumalı (aşırı basınç kabiliyetine sahip) araçların listesi. Her giriş bir araç sınıf adı olmalı ve virgülle ayrılmalıdır</Turkish>
-            <French>Liste des véhicules bénéficiant d'une protection NRBC (Capacité de Sur-Pression). Chaque entrée doit être une classname de véhicule et doit être séparé avec un point virgule</French>
-            <Polish>Lista pojazdów, które chronią przed gazami bojowymi za pomocą dodatniego ciśnienia w środku. Każdy wpis powinien być nazwą klasy gogli/hełmów i powinien być rozdzielony przecinkiem.</Polish>
-            <Chinesesimp>具备CBRN防护（超压能力）的载具列表。每个条目填写一个载具类名，并以逗号分隔</Chinesesimp>
-            <Japanese>CBRN防護(過圧防護能力)を有する車両の一覧。各項目は車両のクラス名とし、カンマで区切ること</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_CustomVehicleList_Sealed">
-            <English>Sealed Vehicle List</English>
-            <Portuguese>Lista de veículos lacrados</Portuguese>
-            <Russian>Список герметичных машин</Russian>
-            <Ukrainian>Список герметичних машин</Ukrainian>
-            <Korean>밀폐 차량 목록</Korean>
-            <Spanish>Lista de Vehículos Sellados</Spanish>
-            <Turkish>Yalıtımlı Araç Listesi</Turkish>
-            <French>Liste de véhicules hermétique</French>
-            <Polish>Lista pojazdów szczelnych</Polish>
-            <Chinesesimp>密闭载具列表</Chinesesimp>
-            <Japanese>密閉車両リスト</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_CustomVehicleList_Sealed_Desc">
-            <English>List of vehicles that are sealed. Each entry should be a vehicle classname and should be seperated with a comma</English>
-            <Portuguese>Lista de veículos que são lacrados. Cada entrada deve ser um nome de classe de veículo e deve ser separada por uma vírgula</Portuguese>
-            <Russian>Список машин, которые являются герметичными. Каждый элемент должен быть классом машины и разделяться запятой</Russian>
-            <Ukrainian>Список машин, що є герметичними. Кожен елемент має бути класом машини та розділятися комою</Ukrainian>
-            <Korean>밀폐 차량 목록. 각 항목은 클래스명으로 콤마(",")로 구분</Korean>
-            <Spanish>Lista de vehículos que están sellados. Cada entrada debe ser un classname de vehículo separada por coma.</Spanish>
-            <Turkish>Yalıtımlı araçların listesi. Her giriş bir araç sınıf adı olmalı ve virgülle ayrılmalıdır</Turkish>
-            <French>Liste de véhicules qui sont hermétique. Chaque entrée doit être un classname de véhicule et doit être séparé avec un point virgule</French>
-            <Polish>Lista pojazdów, które chronią przed gazami bojowymi będąc szczelnymi. Każdy wpis powinien być nazwą klasy gogli/hełmów i powinien być rozdzielony przecinkiem.</Polish>
-            <Chinesesimp>密闭载具列表。每个条目应为一个载具类名，并使用逗号分隔</Chinesesimp>
-            <Japanese>密閉されている車両の一覧。各項目は車両のクラス名とし、カンマで区切ること</Japanese>
+        <Key ID="STR_ACM_CBRN_Category_Chemical_Sarin">
+            <English>Chemical - Sarin Gas</English>
+            <French>Chimique -  Gaz Sarin</French>
+            <Spanish>Químico – Gas Sarín</Spanish>
+            <Polish>Chemikalia - Sarin</Polish>
+            <Portuguese>Químico - Gás Sarin</Portuguese>
+            <Russian>Химическое – зарин</Russian>
+            <Korean>화학 - 사린 가스</Korean>
+            <Japanese>化学剤 – サリンガス</Japanese>
+            <Chinesesimp>化学 - 沙林气体</Chinesesimp>
+            <Turkish>Kimyasal – Sarin Gazı</Turkish>
+            <Ukrainian>Хімічне – зарин</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_Allow_ATNAAutoinjector">
             <English>Allow ATNA Autoinjector</English>
+            <French>Autoriser l'autoinjecteur d'ATNA</French>
+            <Spanish>Permitir Autoinyector ATNA</Spanish>
+            <Polish>Pozwól na urzycie autostrzykawki ATNA</Polish>
             <Portuguese>Permitir o autoinjetor ATNA</Portuguese>
             <Russian>Разрешить автоинъектор ATNA</Russian>
-            <Ukrainian>Дозволити автоінʼєктор ATNA</Ukrainian>
             <Korean>ATNA 자동주사기 사용 허용</Korean>
-            <Spanish>Permitir Autoinyector ATNA</Spanish>
-            <Turkish>ATNA Otoenjektörüne İzin Ver</Turkish>
-            <French>Autoriser l'autoinjecteur d'ATNA</French>
-            <Polish>Pozwól na urzycie autostrzykawki ATNA</Polish>
-            <Chinesesimp>允许ATNA自动注射器</Chinesesimp>
             <Japanese>ATNA自動注射器を許可</Japanese>
+            <Chinesesimp>允许ATNA自动注射器</Chinesesimp>
+            <Turkish>ATNA Otoenjektörüne İzin Ver</Turkish>
+            <Ukrainian>Дозволити автоінʼєктор ATNA</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_Allow_ATNAAutoinjector_Desc">
             <English>Training level required to use ATNA Autoinjector</English>
+            <French>Niveau de formation requis pour utiliser l'autoinjecteur d'ATNA</French>
+            <Spanish>Nivel de entrenamiento requerido para usar el Autoinyector ATNA.</Spanish>
+            <Polish>Poziom wyszkolenia wymagany do urzycia ATNA</Polish>
             <Portuguese>Nível de treinamento necessário para usar o autoinjetor ATNA</Portuguese>
             <Russian>Уровень подготовки, необходимый для использования автоинъектора ATNA</Russian>
-            <Ukrainian>Рівень підготовки, необхідний для використання автоінʼєктора ATNA</Ukrainian>
             <Korean>ATNA 자동주사기 사용을 위한 훈련 레벨</Korean>
-            <Spanish>Nivel de entrenamiento requerido para usar el Autoinyector ATNA.</Spanish>
-            <Turkish>ATNA otoenjektörü kullanmak için gereken eğitim seviyesi</Turkish>
-            <French>Niveau de formation requis pour utiliser l'autoinjecteur d'ATNA</French>
-            <Polish>Poziom wyszkolenia wymagany do urzycia ATNA</Polish>
-            <Chinesesimp>使用ATNA自动注射器所需训练等级</Chinesesimp>
             <Japanese>ATNA自動注射器の使用に必要な訓練レベル</Japanese>
+            <Chinesesimp>使用ATNA自动注射器所需训练等级</Chinesesimp>
+            <Turkish>ATNA otoenjektörü kullanmak için gereken eğitim seviyesi</Turkish>
+            <Ukrainian>Рівень підготовки, необхідний для використання автоінʼєктора ATNA</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_Allow_MidazolamAutoinjector">
             <English>Allow Midazolam Autoinjector</English>
+            <French>Autoriser le Midazolam</French>
+            <Spanish>Permitir Autoinyector de Midazolam</Spanish>
+            <Polish>Pozwól na urzycie autostrzykawki z Midazolamem</Polish>
             <Portuguese>Permitir autoinjetor de Midazolam</Portuguese>
             <Russian>Разрешить автоинъектор мидазолама</Russian>
-            <Ukrainian>Дозволити автоінʼєктор мідазоламу</Ukrainian>
             <Korean>미다졸람 자동주사기 사용 허용</Korean>
-            <Spanish>Permitir Autoinyector de Midazolam</Spanish>
-            <Turkish>Midazolam Otoenjektörüne İzin Ver</Turkish>
-            <French>Autoriser le Midazolam</French>
-            <Polish>Pozwól na urzycie autostrzykawki z Midazolamem</Polish>
-            <Chinesesimp>允许咪达唑仑自动注射器</Chinesesimp>
             <Japanese>ミダゾラム自動注射器を許可</Japanese>
+            <Chinesesimp>允许咪达唑仑自动注射器</Chinesesimp>
+            <Turkish>Midazolam Otoenjektörüne İzin Ver</Turkish>
+            <Ukrainian>Дозволити автоінʼєктор мідазоламу</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_Allow_MidazolamAutoinjector_Desc">
             <English>Training level required to use Midazolam Autoinjector</English>
+            <French>Niveau de formation requis pour utiliser l'autoinjecteur à Midazolam</French>
+            <Spanish>Nivel de entrenamiento requerido para usar el Autoinyector de Midazolam.</Spanish>
+            <Polish>Poziom wyszkolenia wymagany do urzycia autostrzykawki z Midazolamem</Polish>
             <Portuguese>Nível de treinamento necessário para usar o Autoinjetor de Midazolam</Portuguese>
             <Russian>Уровень подготовки, необходимый для использования автоинъектора мидазолама</Russian>
-            <Ukrainian>Рівень підготовки, необхідний для використання автоінʼєктора мідазоламу</Ukrainian>
             <Korean>미다졸람 자동주사기 사용을 위한 훈련 레벨</Korean>
-            <Spanish>Nivel de entrenamiento requerido para usar el Autoinyector de Midazolam.</Spanish>
-            <Turkish>Midazolam otoenjektörü kullanmak için gereken eğitim seviyesi</Turkish>
-            <French>Niveau de formation requis pour utiliser l'autoinjecteur à Midazolam</French>
-            <Polish>Poziom wyszkolenia wymagany do urzycia autostrzykawki z Midazolamem</Polish>
-            <Chinesesimp>使用咪达唑仑自动注射器所需训练等级</Chinesesimp>
             <Japanese>ミダゾラム自動注射器の使用に必要な訓練レベル</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_ChemicalAffectAI">
-            <English>Chemical Agents Affect AI</English>
-            <Portuguese>Agentes químicos afetam a IA</Portuguese>
-            <Russian>Воздействие химических агентов на ИИ</Russian>
-            <Ukrainian>Вплив хімічних агентів на ШІ</Ukrainian>
-            <Korean>화학제 AI 영향</Korean>
-            <Spanish>Los Agentes Químicos Afectan a la IA</Spanish>
-            <Turkish>Kimyasal Ajanlar AI’yı Etkiler</Turkish>
-            <French>Les Agents Chimiques vont Affecté les IA</French>
-            <Polish>Chemikalia wpływają na AI</Polish>
-            <Chinesesimp>化学剂影响AI</Chinesesimp>
-            <Japanese>化学剤の影響をAIに適用</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_ChemicalAffectAI_Desc">
-            <English>Sets whether AI will be affected by chemical agent exposure</English>
-            <Portuguese>Define se a IA será afetada pela exposição a agentes químicos</Portuguese>
-            <Russian>Определяет, будет ли ИИ подвержен воздействию химических агентов</Russian>
-            <Ukrainian>Визначає, чи буде ШІ піддаватися впливу хімічних агентів</Ukrainian>
-            <Korean>AI가 화학제 노출 영향을 받을지 설정</Korean>
-            <Spanish>Define si la IA será afectada por exposición a agentes químicos.</Spanish>
-            <Turkish>AI’nın kimyasal ajan maruziyetinden etkilenip etkilenmeyeceğini ayarlar</Turkish>
-            <French>Défini si les IA vont être affecté par l'exposition au agent chimique</French>
-            <Polish>Definiuje czy gazy bojowe będą miały wpływ na AI</Polish>
-            <Chinesesimp>设置AI是否会受化学剂暴露影响</Chinesesimp>
-            <Japanese>AIが化学剤への曝露の影響を受けるかどうかを設定する</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_ChemicalAffectAISkill">
-            <English>Chemical Agents Affect AI Skill</English>
-            <Portuguese>Agentes químicos afetam a habilidade da IA</Portuguese>
-            <Russian>Влияние химических агентов на навыки ИИ</Russian>
-            <Ukrainian>Вплив хімічних агентів на навички ШІ</Ukrainian>
-            <Korean>화학제 AI 스킬 영향</Korean>
-            <Spanish>Los Agentes Químicos Afectan a la Habilidad de IA</Spanish>
-            <Turkish>Kimyasal Ajanlar AI Yeteneğini Etkiler</Turkish>
-            <French>Les agent chimique affecte les compétence des IA</French>
-            <Polish>Chemikalia wpływają na umiejętności AI</Polish>
-            <Chinesesimp>化学剂影响AI技能</Chinesesimp>
-            <Japanese>化学剤の影響をAIスキルに適用</Japanese>
-        </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_ChemicalAffectAISkill_Desc">
-            <English>Sets whether AI skill will be affected by chemical agent exposure</English>
-            <Portuguese>Define se a habilidade da IA será afetada pela exposição a agentes químicos</Portuguese>
-            <Russian>Определяет, будут ли навыки ИИ снижаться под воздействием химических агентов</Russian>
-            <Ukrainian>Визначає, чи будуть навички ШІ знижуватися під впливом хімічних агентів</Ukrainian>
-            <Korean>AI 스킬이 화학제 노출 영향을 받을지 설정</Korean>
-            <Spanish>Define si la habilidad de la IA será afectada por exposición a agentes químicos.</Spanish>
-            <Turkish>AI yetenek seviyesinin kimyasal ajan maruziyetinden etkilenip etkilenmeyeceğini ayarlar</Turkish>
-            <French>Défini si la compétence des IA va être affecté par l'expositions aux agents chimique</French>
-            <Polish>Definiuje czy gazy bojowe będą miały wpływ na umiejętności AI</Polish>
-            <Chinesesimp>设置AI技能是否会受化学剂暴露的影响</Chinesesimp>
-            <Japanese>AIスキルが化学剤への曝露の影響を受けるかどうかを設定する</Japanese>
+            <Chinesesimp>使用咪达唑仑自动注射器所需训练等级</Chinesesimp>
+            <Turkish>Midazolam otoenjektörü kullanmak için gereken eğitim seviyesi</Turkish>
+            <Ukrainian>Рівень підготовки, необхідний для використання автоінʼєктора мідазоламу</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_CSCauseBlindness">
             <English>CS Exposure Cause Blindness</English>
+            <French>L'exposition au CS cause la cécité</French>
+            <Spanish>La Exposición a Gas CS Causa Ceguera</Spanish>
+            <Polish>Ślepota po wystawieniu na gaz CS</Polish>
             <Portuguese>Exposição ao CS causa cegueira</Portuguese>
             <Russian>CS вызывает слепоту</Russian>
-            <Ukrainian>CS викликає сліпоту</Ukrainian>
             <Korean>CS 노출로 인한 실명</Korean>
-            <Spanish>La Exposición a Gas CS Causa Ceguera</Spanish>
-            <Turkish>CS Maruziyeti Körlüğe Neden Olur</Turkish>
-            <French>L'exposition au CS cause la cécité</French>
-            <Polish>Ślepota po wystawieniu na gaz CS</Polish>
-            <Chinesesimp>CS暴露导致失明</Chinesesimp>
             <Japanese>CSガス曝露で失明を発生させる</Japanese>
+            <Chinesesimp>CS暴露导致失明</Chinesesimp>
+            <Turkish>CS Maruziyeti Körlüğe Neden Olur</Turkish>
+            <Ukrainian>CS викликає сліпоту</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_CSCauseBlindness_Desc">
             <English>Sets whether CS gas exposure causes blindness</English>
+            <French>Défini si l'exposition au Gaz lacrymogène cause la cécité</French>
+            <Spanish>Define si la exposición al gas CS provoca ceguera.</Spanish>
+            <Polish>Definiuje czy wystawienie na gaz CS powoduje ślepote</Polish>
             <Portuguese>Define se a exposição ao gás CS causa cegueira</Portuguese>
             <Russian>Определяет, вызывает ли CS газ слепоту</Russian>
-            <Ukrainian>Визначає, чи викликає CS газ сліпоту</Ukrainian>
             <Korean>CS 가스 노출로 실명 여부 설정</Korean>
-            <Spanish>Define si la exposición al gas CS provoca ceguera.</Spanish>
-            <Turkish>CS gazına maruz kalmanın körlüğe neden olup olmayacağını ayarlar</Turkish>
-            <French>Défini si l'exposition au Gaz lacrymogène cause la cécité</French>
-            <Polish>Definiuje czy wystawienie na gaz CS powoduje ślepote</Polish>
-            <Chinesesimp>设置CS气体暴露是否会导致失明</Chinesesimp>
             <Japanese>CSガスへの曝露で失明が発生するかどうかを設定する</Japanese>
+            <Chinesesimp>设置CS气体暴露是否会导致失明</Chinesesimp>
+            <Turkish>CS gazına maruz kalmanın körlüğe neden olup olmayacağını ayarlar</Turkish>
+            <Ukrainian>Визначає, чи викликає CS газ сліпоту</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_ChemicalAffectAI">
+            <English>Chemical Agents Affect AI</English>
+            <French>Les Agents Chimiques vont Affecté les IA</French>
+            <Spanish>Los Agentes Químicos Afectan a la IA</Spanish>
+            <Polish>Chemikalia wpływają na AI</Polish>
+            <Portuguese>Agentes químicos afetam a IA</Portuguese>
+            <Russian>Воздействие химических агентов на ИИ</Russian>
+            <Korean>화학제 AI 영향</Korean>
+            <Japanese>化学剤の影響をAIに適用</Japanese>
+            <Chinesesimp>化学剂影响AI</Chinesesimp>
+            <Turkish>Kimyasal Ajanlar AI’yı Etkiler</Turkish>
+            <Ukrainian>Вплив хімічних агентів на ШІ</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_ChemicalAffectAISkill">
+            <English>Chemical Agents Affect AI Skill</English>
+            <French>Les agent chimique affecte les compétence des IA</French>
+            <Spanish>Los Agentes Químicos Afectan a la Habilidad de IA</Spanish>
+            <Polish>Chemikalia wpływają na umiejętności AI</Polish>
+            <Portuguese>Agentes químicos afetam a habilidade da IA</Portuguese>
+            <Russian>Влияние химических агентов на навыки ИИ</Russian>
+            <Korean>화학제 AI 스킬 영향</Korean>
+            <Japanese>化学剤の影響をAIスキルに適用</Japanese>
+            <Chinesesimp>化学剂影响AI技能</Chinesesimp>
+            <Turkish>Kimyasal Ajanlar AI Yeteneğini Etkiler</Turkish>
+            <Ukrainian>Вплив хімічних агентів на навички ШІ</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_ChemicalAffectAISkill_Desc">
+            <English>Sets whether AI skill will be affected by chemical agent exposure</English>
+            <French>Défini si la compétence des IA va être affecté par l'expositions aux agents chimique</French>
+            <Spanish>Define si la habilidad de la IA será afectada por exposición a agentes químicos.</Spanish>
+            <Polish>Definiuje czy gazy bojowe będą miały wpływ na umiejętności AI</Polish>
+            <Portuguese>Define se a habilidade da IA será afetada pela exposição a agentes químicos</Portuguese>
+            <Russian>Определяет, будут ли навыки ИИ снижаться под воздействием химических агентов</Russian>
+            <Korean>AI 스킬이 화학제 노출 영향을 받을지 설정</Korean>
+            <Japanese>AIスキルが化学剤への曝露の影響を受けるかどうかを設定する</Japanese>
+            <Chinesesimp>设置AI技能是否会受化学剂暴露的影响</Chinesesimp>
+            <Turkish>AI yetenek seviyesinin kimyasal ajan maruziyetinden etkilenip etkilenmeyeceğini ayarlar</Turkish>
+            <Ukrainian>Визначає, чи будуть навички ШІ знижуватися під впливом хімічних агентів</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_ChemicalAffectAI_Desc">
+            <English>Sets whether AI will be affected by chemical agent exposure</English>
+            <French>Défini si les IA vont être affecté par l'exposition au agent chimique</French>
+            <Spanish>Define si la IA será afectada por exposición a agentes químicos.</Spanish>
+            <Polish>Definiuje czy gazy bojowe będą miały wpływ na AI</Polish>
+            <Portuguese>Define se a IA será afetada pela exposição a agentes químicos</Portuguese>
+            <Russian>Определяет, будет ли ИИ подвержен воздействию химических агентов</Russian>
+            <Korean>AI가 화학제 노출 영향을 받을지 설정</Korean>
+            <Japanese>AIが化学剤への曝露の影響を受けるかどうかを設定する</Japanese>
+            <Chinesesimp>设置AI是否会受化学剂暴露影响</Chinesesimp>
+            <Turkish>AI’nın kimyasal ajan maruziyetinden etkilenip etkilenmeyeceğini ayarlar</Turkish>
+            <Ukrainian>Визначає, чи буде ШІ піддаватися впливу хімічних агентів</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_ChlorineCauseBlindness">
             <English>Chlorine Exposure Cause Blindness</English>
+            <French>L'exposition au clhore cause la cécité</French>
+            <Spanish>Exposición a Cloro Causa Ceguera</Spanish>
+            <Polish>Ślepota po wystawieniu na chlor</Polish>
             <Portuguese>Exposição ao cloro causa cegueira</Portuguese>
             <Russian>Хлор вызывает слепоту</Russian>
-            <Ukrainian>Хлор викликає сліпоту</Ukrainian>
             <Korean>염소 노출로 인한 실명</Korean>
-            <Spanish>Exposición a Cloro Causa Ceguera</Spanish>
-            <Turkish>Klor Maruziyeti Körlüğe Neden Olur</Turkish>
-            <French>L'exposition au clhore cause la cécité</French>
-            <Polish>Ślepota po wystawieniu na chlor</Polish>
-            <Chinesesimp>氯气暴露导致失明</Chinesesimp>
             <Japanese>塩素ガス曝露で失明を発生させる</Japanese>
+            <Chinesesimp>氯气暴露导致失明</Chinesesimp>
+            <Turkish>Klor Maruziyeti Körlüğe Neden Olur</Turkish>
+            <Ukrainian>Хлор викликає сліпоту</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_ChlorineCauseBlindness_Desc">
             <English>Sets whether chlorine gas exposure causes blindness</English>
+            <French>Définit si l'exposition au clhore cause la cécité</French>
+            <Spanish>Define si la exposición al gas cloro provoca ceguera.</Spanish>
+            <Polish>Definiuje czy wystawienie na chlor powoduje ślepote</Polish>
             <Portuguese>Define se a exposição ao gás cloro causa cegueira</Portuguese>
             <Russian>Определяет, вызывает ли хлорный газ слепоту</Russian>
-            <Ukrainian>Визначає, чи викликає хлорний газ сліпоту</Ukrainian>
             <Korean>염소 가스 노출로 실명 여부 설정</Korean>
-            <Spanish>Define si la exposición al gas cloro provoca ceguera.</Spanish>
-            <Turkish>Klor gazına maruz kalmanın körlüğe neden olup olmayacağını ayarlar</Turkish>
-            <French>Définit si l'exposition au clhore cause la cécité</French>
-            <Polish>Definiuje czy wystawienie na chlor powoduje ślepote</Polish>
-            <Chinesesimp>设置氯气暴露是否会导致失明</Chinesesimp>
             <Japanese>塩素ガスへの曝露で失明が発生するかどうかを設定する</Japanese>
+            <Chinesesimp>设置氯气暴露是否会导致失明</Chinesesimp>
+            <Turkish>Klor gazına maruz kalmanın körlüğe neden olup olmayacağını ayarlar</Turkish>
+            <Ukrainian>Визначає, чи викликає хлорний газ сліпоту</Ukrainian>
         </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_SarinIsColorless">
-            <English>Colorless Sarin Gas</English>
-            <Portuguese>Gás Sarin incolor</Portuguese>
-            <Russian>Бесцветный зарин</Russian>
-            <Ukrainian>Безбарвний зарин</Ukrainian>
-            <Korean>무색 사린 가스</Korean>
-            <Spanish>Gas Sarín Incoloro</Spanish>
-            <Turkish>Renksiz Sarin Gazı</Turkish>
-            <French>Gaz Sarin Incolor</French>
-            <Polish>Niewidzialny sarin</Polish>
-            <Chinesesimp>无色沙林气体</Chinesesimp>
-            <Japanese>無色のサリンガス</Japanese>
+        <Key ID="STR_ACM_CBRN_SETTING_CustomPPEList_GasMask">
+            <English>Gas Mask List</English>
+            <French>Liste des masques à gaz</French>
+            <Spanish>Lista de Máscaras de Gas</Spanish>
+            <Polish>Lista masek przeciwgazowych</Polish>
+            <Portuguese>Lista de máscaras de gás</Portuguese>
+            <Russian>Список противогазов</Russian>
+            <Korean>방독면 목록</Korean>
+            <Japanese>ガスマスクリスト</Japanese>
+            <Chinesesimp>防毒面具列表</Chinesesimp>
+            <Turkish>Gaz Maskesi Listesi</Turkish>
+            <Ukrainian>Список протигазів</Ukrainian>
         </Key>
-        <Key ID="STR_ACM_CBRN_SETTING_SarinIsColorless_Desc">
-            <English>Sets whether sarin gas should be invisible</English>
-            <Portuguese>Define se o gás sarin deve ser invisível</Portuguese>
-            <Russian>Определяет, должен ли зарин быть невидимым</Russian>
-            <Ukrainian>Визначає, чи має зарин бути невидимим</Ukrainian>
-            <Korean>사린 가스가 눈에 보이지 않도록 설정</Korean>
-            <Spanish>Define si el sarín debe ser invisible.</Spanish>
-            <Turkish>Sarin gazının görünmez olup olmayacağını ayarlar</Turkish>
-            <French>Définit si le gaz sarin doit être invisible</French>
-            <Polish>Definiuje czy sarin powinien być niewidzialny</Polish>
-            <Chinesesimp>设置沙林气体是否不可见</Chinesesimp>
-            <Japanese>サリンガスを不可視にするかどうかを設定する</Japanese>
+        <Key ID="STR_ACM_CBRN_SETTING_CustomPPEList_GasMask_Desc">
+            <English>List of goggles (facewear)/helmets that are gas masks (or equivalent). Each entry should be a goggles/helmet classname and should be seperated with a comma</English>
+            <French>Listes des lunettes (masque)/casque qui sont des masques à gaz (ou équivalent) chaque entrée doit être des lunettes/casques classname et doit être séparé avec un point virgule</French>
+            <Spanish>Lista de gafas (accesorios faciales)/cascos que son máscaras de gas (o equivalentes). Cada entrada debe ser un classname de gafas/casco separada por coma.</Spanish>
+            <Polish>Lista gogli (ochrona twarzy)/hełmów, które są maskami gazowymi. Każdy wpis powinien być nazwą klasy gogli/hełmów i powinien być rozdzielony przecinkiem.</Polish>
+            <Portuguese>Lista de óculos/capacetes que são máscaras de gás (ou equivalentes). Cada entrada deve ser um nome de classe de óculos/capacete e deve ser separada por uma vírgula</Portuguese>
+            <Russian>Список очков (масок)/шлемов, которые являются противогазами (или эквивалентом). Каждый элемент должен быть классом очков/шлема и разделяться запятой</Russian>
+            <Korean>방독면(또는 동등 장비)으로 간주되는 고글/헬멧 목록. 각 항목은 클래스명으로 콤마(",")로 구분</Korean>
+            <Japanese>ガスマスク(または同等品)であるゴーグル(フェイスウェア)／ヘルメットの一覧。各項目はゴーグル／ヘルメットのクラス名とし、カンマで区切ること</Japanese>
+            <Chinesesimp>防毒面具（或等效装备）的护目镜（面部装备）/头盔列表。每个条目填写一个护目镜/头盔类名并以逗号分隔</Chinesesimp>
+            <Turkish>Gaz maskesi (veya eşdeğeri) olan gözlüklerin (yüz ekipmanı)/kaskların listesi. Her giriş bir gözlük/kask sınıf adı olmalı ve virgülle ayrılmalıdır</Turkish>
+            <Ukrainian>Список окулярів (масок)/шоломів, що є протигазами (або еквівалентом). Кожен елемент має бути класом окулярів/шолома та розділятися комою</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_CustomPPEList_Suit">
+            <English>CBRN Suit List</English>
+            <French>Liste de combinaison NRBC</French>
+            <Spanish>Lista de Trajes CBRN</Spanish>
+            <Polish>Lista kombinezonów CBRN</Polish>
+            <Portuguese>Lista de trajes QBRN</Portuguese>
+            <Russian>Список ХБРЯ-костюмов</Russian>
+            <Korean>CBRN 슈트 목록</Korean>
+            <Japanese>CBRNスーツリスト</Japanese>
+            <Chinesesimp>CBRN防护服列表</Chinesesimp>
+            <Turkish>CBRN Elbisesi Listesi</Turkish>
+            <Ukrainian>Список костюмів ХБРЯ</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_CustomPPEList_Suit_Desc">
+            <English>List of uniforms that are CBRN suits. Each entry should be a uniform classname and should be seperated with a comma</English>
+            <French>Liste des uniformes qui sont des tenue NRBC. Chaque entrée doit être une classname d'uniforme et doit être séparé avec un point virgule</French>
+            <Spanish>Lista de uniformes que son trajes CBRN. Cada entrada debe ser un classname de uniforme separada por coma.</Spanish>
+            <Polish>Lista uniformów, które chronią przed gazami bojowymi. Każdy wpis powinien być nazwą klasy gogli/hełmów i powinien być rozdzielony przecinkiem.</Polish>
+            <Portuguese>Lista de uniformes que são trajes QBRN. Cada entrada deve ser um nome de classe de uniforme e deve ser separada por uma vírgula</Portuguese>
+            <Russian>Список униформ, которые являются защитными костюмами ХБРЯ. Каждый элемент должен быть классом униформы и разделяться запятой</Russian>
+            <Korean>CBRN 슈트로 간주되는 유니폼 목록. 각 항목은 클래스명으로 콤마(",")로 구분</Korean>
+            <Japanese>CBRNスーツであるユニフォームの一覧。各項目はユニフォームのクラス名とし、カンマで区切ること</Japanese>
+            <Chinesesimp>CBRN防护服制服列表。每个条目填写一个制服类名，并以逗号分隔</Chinesesimp>
+            <Turkish>CBRN elbisesi olan üniformaların listesi. Her giriş bir üniforma sınıf adı olmalı ve virgülle ayrılmalıdır</Turkish>
+            <Ukrainian>Список одностроїв, що є захисними костюмами ХБРЯ. Кожен елемент має бути класом однострою та розділятися комою</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_CustomVehicleList_CBRN">
+            <English>CBRN Protected Vehicle List</English>
+            <French>Véhicule bénéficiant d'une protection NRBC</French>
+            <Spanish>Lista de Vehículos con Protección CBRN</Spanish>
+            <Polish>Lista pojazdów z dodatnim ciśnieniem</Polish>
+            <Portuguese>Lista de veículos protegidos contra QBRN</Portuguese>
+            <Russian>Список защищённых ХБРЯ машин</Russian>
+            <Korean>CBRN 보호 차량 목록</Korean>
+            <Japanese>CBRN防護車両リスト</Japanese>
+            <Chinesesimp>CBRN防护载具列表</Chinesesimp>
+            <Turkish>CBRN Korumalı Araç Listesi</Turkish>
+            <Ukrainian>Список захищених ХБРЯ машин</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_CustomVehicleList_CBRN_Desc">
+            <English>List of vehicles that are CBRN protected (overpressure capability). Each entry should be a vehicle classname and should be seperated with a comma</English>
+            <French>Liste des véhicules bénéficiant d'une protection NRBC (Capacité de Sur-Pression). Chaque entrée doit être une classname de véhicule et doit être séparé avec un point virgule</French>
+            <Spanish>Lista de vehículos con protección CBRN (capacidad de sobrepresión). Cada entrada debe ser un classname de vehículo separada por coma.</Spanish>
+            <Polish>Lista pojazdów, które chronią przed gazami bojowymi za pomocą dodatniego ciśnienia w środku. Każdy wpis powinien być nazwą klasy gogli/hełmów i powinien być rozdzielony przecinkiem.</Polish>
+            <Portuguese>Lista de veículos que são protegidos contra QBRN (capacidade de pressão positiva). Cada entrada deve ser um nome de classe de veículo e deve ser separada por uma vírgula</Portuguese>
+            <Russian>Список машин, защищённых от ХБРЯ (с избыточным давлением). Каждый элемент должен быть классом машины и разделяться запятой</Russian>
+            <Korean>CBRN 보호(과압 기능) 차량 목록. 각 항목은 클래스명으로 콤마(",")로 구분</Korean>
+            <Japanese>CBRN防護(過圧防護能力)を有する車両の一覧。各項目は車両のクラス名とし、カンマで区切ること</Japanese>
+            <Chinesesimp>具备CBRN防护（超压能力）的载具列表。每个条目填写一个载具类名，并以逗号分隔</Chinesesimp>
+            <Turkish>CBRN korumalı (aşırı basınç kabiliyetine sahip) araçların listesi. Her giriş bir araç sınıf adı olmalı ve virgülle ayrılmalıdır</Turkish>
+            <Ukrainian>Список машин, захищених від ХБРЯ (з надлишковим тиском). Кожен елемент має бути класом машини та розділятися комою</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_CustomVehicleList_Sealed">
+            <English>Sealed Vehicle List</English>
+            <French>Liste de véhicules hermétique</French>
+            <Spanish>Lista de Vehículos Sellados</Spanish>
+            <Polish>Lista pojazdów szczelnych</Polish>
+            <Portuguese>Lista de veículos lacrados</Portuguese>
+            <Russian>Список герметичных машин</Russian>
+            <Korean>밀폐 차량 목록</Korean>
+            <Japanese>密閉車両リスト</Japanese>
+            <Chinesesimp>密闭载具列表</Chinesesimp>
+            <Turkish>Yalıtımlı Araç Listesi</Turkish>
+            <Ukrainian>Список герметичних машин</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_CustomVehicleList_Sealed_Desc">
+            <English>List of vehicles that are sealed. Each entry should be a vehicle classname and should be seperated with a comma</English>
+            <French>Liste de véhicules qui sont hermétique. Chaque entrée doit être un classname de véhicule et doit être séparé avec un point virgule</French>
+            <Spanish>Lista de vehículos que están sellados. Cada entrada debe ser un classname de vehículo separada por coma.</Spanish>
+            <Polish>Lista pojazdów, które chronią przed gazami bojowymi będąc szczelnymi. Każdy wpis powinien być nazwą klasy gogli/hełmów i powinien być rozdzielony przecinkiem.</Polish>
+            <Portuguese>Lista de veículos que são lacrados. Cada entrada deve ser um nome de classe de veículo e deve ser separada por uma vírgula</Portuguese>
+            <Russian>Список машин, которые являются герметичными. Каждый элемент должен быть классом машины и разделяться запятой</Russian>
+            <Korean>밀폐 차량 목록. 각 항목은 클래스명으로 콤마(",")로 구분</Korean>
+            <Japanese>密閉されている車両の一覧。各項目は車両のクラス名とし、カンマで区切ること</Japanese>
+            <Chinesesimp>密闭载具列表。每个条目应为一个载具类名，并使用逗号分隔</Chinesesimp>
+            <Turkish>Yalıtımlı araçların listesi. Her giriş bir araç sınıf adı olmalı ve virgülle ayrılmalıdır</Turkish>
+            <Ukrainian>Список машин, що є герметичними. Кожен елемент має бути класом машини та розділятися комою</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_Enable">
+            <English>Enable CBRN</English>
+            <French>Activer le NRBC</French>
+            <Spanish>Habilitar CBRN</Spanish>
+            <Polish>Włącz CBRN</Polish>
+            <Portuguese>Habilitar QBRN</Portuguese>
+            <Russian>Включить ХБРЯ</Russian>
+            <Korean>CBRN 활성화</Korean>
+            <Japanese>CBRNを有効化</Japanese>
+            <Chinesesimp>启用CBRN</Chinesesimp>
+            <Turkish>CBRN’i Etkinleştir</Turkish>
+            <Ukrainian>Увімкнути ХБРЯ</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_Enable_Desc">
+            <English>Enable CBRN threat functionality</English>
+            <French>Rendre le traitement NRBC fonctionnel</French>
+            <Spanish>Habilitar funcionalidad de amenaza CBRN</Spanish>
+            <Polish>Włącz możliwość leczenia CBRN</Polish>
+            <Portuguese>Habilitar a funcionalidade de ameaças QBRN</Portuguese>
+            <Russian>Включить функционал химико-биологической угрозы</Russian>
+            <Korean>CBRN 위협 기능 활성화</Korean>
+            <Japanese>CBRN脅威機能を有効化</Japanese>
+            <Chinesesimp>启用CBRN威胁功能</Chinesesimp>
+            <Turkish>CBRN tehdit işlevselliğini etkinleştir</Turkish>
+            <Ukrainian>Увімкнути функціонал хімічно-біологічної загрози</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_LewisiteCauseBlindness">
             <English>Lewisite Exposure Cause Blindness</English>
+            <French>Définit si l'exposition au lewisite entraîne la cécité</French>
+            <Spanish>Exposición a Lewisita Causa Ceguera</Spanish>
+            <Polish>Ślepota po wystawieniu na luizyt</Polish>
             <Portuguese>Exposição a Lewisita causa cegueira</Portuguese>
             <Russian>Люизит вызывает слепоту</Russian>
-            <Ukrainian>Люїзит викликає сліпоту</Ukrainian>
             <Korean>루이사이트 노출로 인한 실명</Korean>
-            <Spanish>Exposición a Lewisita Causa Ceguera</Spanish>
-            <Turkish>Lewisit Maruziyeti Körlüğe Neden Olur</Turkish>
-            <French>Définit si l'exposition au lewisite entraîne la cécité</French>
-            <Polish>Ślepota po wystawieniu na luizyt</Polish>
-            <Chinesesimp>路易氏剂暴露导致失明</Chinesesimp>
             <Japanese>ルイサイト曝露で失明を発生させる</Japanese>
+            <Chinesesimp>路易氏剂暴露导致失明</Chinesesimp>
+            <Turkish>Lewisit Maruziyeti Körlüğe Neden Olur</Turkish>
+            <Ukrainian>Люїзит викликає сліпоту</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_LewisiteCauseBlindness_Desc">
             <English>Sets whether lewisite exposure causes blindness</English>
+            <French>Définit si l'exposition au lewisite entraine la perte de la vue</French>
+            <Spanish>Define si la exposición a lewisita provoca ceguera.</Spanish>
+            <Polish>Definiuje czy wystawienie na luizyt powoduje ślepote</Polish>
             <Portuguese>Define se a exposição à Lewisita causa cegueira</Portuguese>
             <Russian>Определяет, вызывает ли люизит слепоту</Russian>
-            <Ukrainian>Визначає, чи викликає люїзит сліпоту</Ukrainian>
             <Korean>루이사이트 노출로 실명 여부 설정</Korean>
-            <Spanish>Define si la exposición a lewisita provoca ceguera.</Spanish>
-            <Turkish>Lewisite maruziyetinin körlüğe neden olup olmayacağını ayarlar</Turkish>
-            <French>Définit si l'exposition au lewisite entraine la perte de la vue</French>
-            <Polish>Definiuje czy wystawienie na luizyt powoduje ślepote</Polish>
-            <Chinesesimp>设置路易氏剂暴露是否会导致失明</Chinesesimp>
             <Japanese>ルイサイトへの曝露で失明が発生するかどうかを設定する</Japanese>
+            <Chinesesimp>设置路易氏剂暴露是否会导致失明</Chinesesimp>
+            <Turkish>Lewisite maruziyetinin körlüğe neden olup olmayacağını ayarlar</Turkish>
+            <Ukrainian>Визначає, чи викликає люїзит сліпоту</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_LewisiteIsColorless">
             <English>Colorless Lewisite</English>
+            <French>Lewisite incolor</French>
+            <Spanish>Lewisita Incolora</Spanish>
+            <Polish>Niewidzialny luizyt</Polish>
             <Portuguese>Lewisita incolor</Portuguese>
             <Russian>Бесцветный люизит</Russian>
-            <Ukrainian>Безбарвний люїзит</Ukrainian>
             <Korean>무색 루이사이트</Korean>
-            <Spanish>Lewisita Incolora</Spanish>
-            <Turkish>Renksiz Lewisit</Turkish>
-            <French>Lewisite incolor</French>
-            <Polish>Niewidzialny luizyt</Polish>
-            <Chinesesimp>无色路易氏剂</Chinesesimp>
             <Japanese>無色のルイサイト</Japanese>
+            <Chinesesimp>无色路易氏剂</Chinesesimp>
+            <Turkish>Renksiz Lewisit</Turkish>
+            <Ukrainian>Безбарвний люїзит</Ukrainian>
         </Key>
         <Key ID="STR_ACM_CBRN_SETTING_LewisiteIsColorless_Desc">
             <English>Sets whether lewisite should be invisible</English>
+            <French>Définit si le lewisite doit être invisible</French>
+            <Spanish>Define si la lewisita debe ser invisible.</Spanish>
+            <Polish>Definiuje czy luizyt powinien być niewidzialny</Polish>
             <Portuguese>Define se a Lewisita deve ser invisível</Portuguese>
             <Russian>Определяет, должен ли люизит быть невидимым</Russian>
-            <Ukrainian>Визначає, чи має люїзит бути невидимим</Ukrainian>
             <Korean>루이사이트가 눈에 보이지 않도록 설정</Korean>
-            <Spanish>Define si la lewisita debe ser invisible.</Spanish>
-            <Turkish>Lewisitin görünmez olup olmayacağını ayarlar</Turkish>
-            <French>Définit si le lewisite doit être invisible</French>
-            <Polish>Definiuje czy luizyt powinien być niewidzialny</Polish>
-            <Chinesesimp>设置路易氏剂是否不可见</Chinesesimp>
             <Japanese>ルイサイトを不可視にするかどうかを設定する</Japanese>
+            <Chinesesimp>设置路易氏剂是否不可见</Chinesesimp>
+            <Turkish>Lewisitin görünmez olup olmayacağını ayarlar</Turkish>
+            <Ukrainian>Визначає, чи має люїзит бути невидимим</Ukrainian>
         </Key>
-        <Container name="// Hazards //">
-            <Key ID="STR_ACM_CBRN_Chemical_Placebo">
-                <English>Placebo</English>
-                <Portuguese>Placebo</Portuguese>
-                <Russian>Плацебо</Russian>
-                <Ukrainian>Плацебо</Ukrainian>
-                <Korean>플라세보 (Placebo)</Korean>
-                <Spanish>Placebo</Spanish>
-                <Turkish>Plasebo</Turkish>
-                <French>Placebo</French>
-                <Polish>Placebo</Polish>
-                <Chinesesimp>安慰剂</Chinesesimp>
-                <Japanese>プラセボ</Japanese>
+        <Key ID="STR_ACM_CBRN_SETTING_SarinIsColorless">
+            <English>Colorless Sarin Gas</English>
+            <French>Gaz Sarin Incolor</French>
+            <Spanish>Gas Sarín Incoloro</Spanish>
+            <Polish>Niewidzialny sarin</Polish>
+            <Portuguese>Gás Sarin incolor</Portuguese>
+            <Russian>Бесцветный зарин</Russian>
+            <Korean>무색 사린 가스</Korean>
+            <Japanese>無色のサリンガス</Japanese>
+            <Chinesesimp>无色沙林气体</Chinesesimp>
+            <Turkish>Renksiz Sarin Gazı</Turkish>
+            <Ukrainian>Безбарвний зарин</Ukrainian>
+        </Key>
+        <Key ID="STR_ACM_CBRN_SETTING_SarinIsColorless_Desc">
+            <English>Sets whether sarin gas should be invisible</English>
+            <French>Définit si le gaz sarin doit être invisible</French>
+            <Spanish>Define si el sarín debe ser invisible.</Spanish>
+            <Polish>Definiuje czy sarin powinien być niewidzialny</Polish>
+            <Portuguese>Define se o gás sarin deve ser invisível</Portuguese>
+            <Russian>Определяет, должен ли зарин быть невидимым</Russian>
+            <Korean>사린 가스가 눈에 보이지 않도록 설정</Korean>
+            <Japanese>サリンガスを不可視にするかどうかを設定する</Japanese>
+            <Chinesesimp>设置沙林气体是否不可见</Chinesesimp>
+            <Turkish>Sarin gazının görünmez olup olmayacağını ayarlar</Turkish>
+            <Ukrainian>Визначає, чи має зарин бути невидимим</Ukrainian>
+        </Key>
+        <Container name="// Autoinjector Actions //">
+            <Key ID="STR_ACM_CBRN_ATNAAutoinjector">
+                <English>Use ATNA Autoinjector</English>
+                <French>Utiliser l'Auto-injecteur d'ATNA</French>
+                <Spanish>Usar Autoinyector ATNA</Spanish>
+                <Polish>Użyj autostrzykawki ATNN</Polish>
+                <Portuguese>Usar autoinjetor ATNA</Portuguese>
+                <Russian>Использовать автоинъектор ATNA</Russian>
+                <Korean>ATNA 자동주사기 사용</Korean>
+                <Japanese>ATNA自動注射器を使用</Japanese>
+                <Chinesesimp>使用ATNA自动注射器</Chinesesimp>
+                <Turkish>ATNA Otoenjektörünü Kullan</Turkish>
+                <Ukrainian>Використати автоінʼєктор ATNA</Ukrainian>
             </Key>
+            <Key ID="STR_ACM_CBRN_ATNAAutoinjector_Progress">
+                <English>Using ATNA Autoinjector...</English>
+                <French>Utilisation de l'Auto-injecteur d'ATNA</French>
+                <Spanish>Usando el Autoinyector ATNA…</Spanish>
+                <Polish>Używanie ATNA</Polish>
+                <Portuguese>Usando autoinjetor ATNA...</Portuguese>
+                <Russian>Использование автоинъектора ATNA...</Russian>
+                <Korean>ATNA 자동주사기 사용 중...</Korean>
+                <Japanese>ATNA自動注射器を使用中...</Japanese>
+                <Chinesesimp>正在使用ATNA自动注射器…</Chinesesimp>
+                <Turkish>ATNA Otoenjektörü Kullanılıyor...</Turkish>
+                <Ukrainian>Використання автоінʼєктора ATNA...</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_MidazolamAutoinjector">
+                <English>Use Midazolam Autoinjector</English>
+                <French>Utiliser L'auto-injecteur de Midazolam</French>
+                <Spanish>Usar Autoinyector de Midazolam</Spanish>
+                <Polish>Użyj autostrzykawki Midazolamu</Polish>
+                <Portuguese>Usar o autoinjetor de Midazolam</Portuguese>
+                <Russian>Использовать автоинъектор мидазолама</Russian>
+                <Korean>미다졸람 자동주사기 사용</Korean>
+                <Japanese>ミダゾラム自動注射器を使用</Japanese>
+                <Chinesesimp>使用咪达唑仑自动注射器</Chinesesimp>
+                <Turkish>Midazolam Otoenjektörünü Kullan</Turkish>
+                <Ukrainian>Використати автоінʼєктор мідазоламу</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_MidazolamAutoinjector_Progress">
+                <English>Using Midazolam Autoinjector...</English>
+                <French>Utilisation de l'Auto-injecteur de Midazolam...</French>
+                <Spanish>Usando el Autoinyector de Midazolam…</Spanish>
+                <Polish>Używanie Midazolamu</Polish>
+                <Portuguese>Usando Autoinjetor de Midazolam...</Portuguese>
+                <Russian>Использование автоинъектора мидазолама...</Russian>
+                <Korean>미다졸람 자동주사기 사용 중...</Korean>
+                <Japanese>ミダゾラム自動注射器を使用中...</Japanese>
+                <Chinesesimp>正在使用咪达唑仑自动注射器…</Chinesesimp>
+                <Turkish>Midazolam Otoenjektörü Kullanılıyor...</Turkish>
+                <Ukrainian>Використання автоінʼєктора мідазоламу...</Ukrainian>
+            </Key>
+        </Container>
+        <Container name="// Chemical Detector Actions //">
+            <Key ID="STR_ACM_CBRN_ChemicalDetector">
+                <English>Chemical Detector</English>
+                <French>Détecteur chimique</French>
+                <Spanish>Detector Químico</Spanish>
+                <Polish>Detektor chemiczny</Polish>
+                <Portuguese>Detector químico</Portuguese>
+                <Russian>Химический детектор</Russian>
+                <Korean>화학 탐지기</Korean>
+                <Japanese>化学剤検知器</Japanese>
+                <Chinesesimp>化学探测器</Chinesesimp>
+                <Turkish>Kimyasal Dedektör</Turkish>
+                <Ukrainian>Хімічний детектор</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_ChemicalDetector_AlarmDisabled">
+                <English>Chemical detector alarm disabled</English>
+                <French>L'alarme du détecteur chimique a été désactivé</French>
+                <Spanish>Alarma del detector deshabilitada</Spanish>
+                <Polish>Alarm detektora wyłączony</Polish>
+                <Portuguese>Alarme do detector químico desabilitado</Portuguese>
+                <Russian>Сигнализация химического детектора выключена</Russian>
+                <Korean>화학 탐지기 경보 비활성화됨</Korean>
+                <Japanese>化学剤検知器の警報を無効化した</Japanese>
+                <Chinesesimp>化学探测器已禁用</Chinesesimp>
+                <Turkish>Kimyasal dedektör alarmı devre dışı bırakıldı</Turkish>
+                <Ukrainian>Сигналізацію хімічного детектора вимкнено</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_ChemicalDetector_AlarmEnabled">
+                <English>Chemical detector alarm enabled</English>
+                <French>l'alarme du détecteur chimique à été activé</French>
+                <Spanish>Alarma del detector habilitada</Spanish>
+                <Polish>Alarm detektora załączony</Polish>
+                <Portuguese>Alarme do detector químico habilitado</Portuguese>
+                <Russian>Сигнализация химического детектора включена</Russian>
+                <Korean>화학 탐지기 경보 활성화됨</Korean>
+                <Japanese>化学剤検知器の警報を有効化した</Japanese>
+                <Chinesesimp>化学探测器已启用</Chinesesimp>
+                <Turkish>Kimyasal dedektör alarmı etkinleştirildi</Turkish>
+                <Ukrainian>Сигналізацію хімічного детектора увімкнено</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_ChemicalDetector_DisableAlarm">
+                <English>Disable Alarm</English>
+                <French>Désactiver l'alarme</French>
+                <Spanish>Deshabilitar Alarma</Spanish>
+                <Polish>Wyłącz alarm</Polish>
+                <Portuguese>Desabilitar alarme</Portuguese>
+                <Russian>Выключить сигнализацию</Russian>
+                <Korean>경보 비활성화</Korean>
+                <Japanese>アラームを無効にする</Japanese>
+                <Chinesesimp>禁用警报</Chinesesimp>
+                <Turkish>Alarmı Devre Dışı Bırak</Turkish>
+                <Ukrainian>Вимкнути сигналізацію</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_ChemicalDetector_EnableAlarm">
+                <English>Enable Alarm</English>
+                <French>Activer l'alarme</French>
+                <Spanish>Habilitar Alarma</Spanish>
+                <Polish>Włącz alarm</Polish>
+                <Portuguese>Habilitar alarme</Portuguese>
+                <Russian>Включить сигнализацию</Russian>
+                <Korean>경보 활성화</Korean>
+                <Japanese>アラームを有効にする</Japanese>
+                <Chinesesimp>启用警报</Chinesesimp>
+                <Turkish>Alarmı Etkinleştir</Turkish>
+                <Ukrainian>Увімкнути сигналізацію</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_ChemicalDetector_Reset">
+                <English>Reset</English>
+                <French>Réinitialisation</French>
+                <Spanish>Reiniciar</Spanish>
+                <Polish>Resetuj</Polish>
+                <Portuguese>Reiniciar</Portuguese>
+                <Russian>Сброс</Russian>
+                <Korean>리셋</Korean>
+                <Japanese>リセット</Japanese>
+                <Chinesesimp>重置</Chinesesimp>
+                <Turkish>Sıfırla</Turkish>
+                <Ukrainian>Скидання</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_ChemicalDetector_TurnOff">
+                <English>Turn Off</English>
+                <French>Éteindre</French>
+                <Spanish>Apagar</Spanish>
+                <Polish>Wyłącz</Polish>
+                <Portuguese>Desligar</Portuguese>
+                <Russian>Выключить</Russian>
+                <Korean>끄기</Korean>
+                <Japanese>オフにする</Japanese>
+                <Chinesesimp>关闭</Chinesesimp>
+                <Turkish>Kapat</Turkish>
+                <Ukrainian>Вимкнути</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_ChemicalDetector_TurnOn">
+                <English>Turn On</English>
+                <French>Allumer</French>
+                <Spanish>Encender</Spanish>
+                <Polish>Załącz</Polish>
+                <Portuguese>Ligar</Portuguese>
+                <Russian>Включить</Russian>
+                <Korean>켜기</Korean>
+                <Japanese>オンにする</Japanese>
+                <Chinesesimp>打开</Chinesesimp>
+                <Turkish>Aç</Turkish>
+                <Ukrainian>Увімкнути</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_ChemicalDetector_TurnedOff">
+                <English>Chemical detector turned off</English>
+                <French>Le détecteur chimique a été éteint</French>
+                <Spanish>Detector químico apagado</Spanish>
+                <Polish>Detektor chemiczny wyłączony</Polish>
+                <Portuguese>Detector químico desligado</Portuguese>
+                <Russian>Химический детектор выключен</Russian>
+                <Korean>화학 탐지기 꺼짐</Korean>
+                <Japanese>化学剤検知器の電源を切った</Japanese>
+                <Chinesesimp>化学探测器已关闭</Chinesesimp>
+                <Turkish>Kimyasal dedektör kapatıldı</Turkish>
+                <Ukrainian>Хімічний детектор вимкнено</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_ChemicalDetector_TurnedOn">
+                <English>Chemical detector turned on</English>
+                <French>Le détecteur chimique a été allumé</French>
+                <Spanish>Detector químico encendido</Spanish>
+                <Polish>Detektor chemiczny załączony</Polish>
+                <Portuguese>Detector químico ligado</Portuguese>
+                <Russian>Химический детектор включён</Russian>
+                <Korean>화학 탐지기 켜짐</Korean>
+                <Japanese>化学剤検知器の電源を入れた</Japanese>
+                <Chinesesimp>化学探测器已打开</Chinesesimp>
+                <Turkish>Kimyasal dedektör açıldı</Turkish>
+                <Ukrainian>Хімічний детектор увімкнено</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_ChemicalDetector_WasReset">
+                <English>Chemical detector has been reset</English>
+                <French>Le détecteur chimique a été réinitialisé</French>
+                <Spanish>El detector químico ha sido reiniciado</Spanish>
+                <Polish>Zresetowano detektor chemiczny</Polish>
+                <Portuguese>Alarme do detector químico foi reiniciado</Portuguese>
+                <Russian>Химический детектор сброшен</Russian>
+                <Korean>화학 탐지기 리셋됨</Korean>
+                <Japanese>化学剤検知器をリセットした</Japanese>
+                <Chinesesimp>化学探测器已重置</Chinesesimp>
+                <Turkish>Kimyasal dedektör sıfırlandı</Turkish>
+                <Ukrainian>Хімічний детектор скинуто</Ukrainian>
+            </Key>
+        </Container>
+        <Container name="// Chemical Weapons //">
+            <Key ID="STR_ACM_CBRN_CS_Shell_82mm">
+                <English>Chemical Payload Shell (CS)</English>
+                <French>Obus Chargé Chimiquement</French>
+                <Spanish>Proyectil Químico (CS)</Spanish>
+                <Polish>Pocisk chemiczny (CS)</Polish>
+                <Portuguese>Carga química (CS)</Portuguese>
+                <Russian>Химический снаряд (CS)</Russian>
+                <Korean>화학 탄두 탄환 (CS)</Korean>
+                <Japanese>化学剤ペイロード弾</Japanese>
+                <Chinesesimp>化学战剂弹（CS）</Chinesesimp>
+                <Turkish>Kimyasal Yüklü Mermi (CS)</Turkish>
+                <Ukrainian>Хімічний снаряд (CS)</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_CS_Shell_82mm_Short">
+                <English>CWA (CS)</English>
+                <French>AGC (Lacrymogène)</French>
+                <Spanish>Cargas Químicas (CS)</Spanish>
+                <Polish>CWA (CS)</Polish>
+                <Portuguese>Carga (CS)</Portuguese>
+                <Russian>БОВ (CS)</Russian>
+                <Korean>CWA (CS)</Korean>
+                <Japanese>CWA (CS)</Japanese>
+                <Chinesesimp>化学战剂（CS）</Chinesesimp>
+                <Turkish>KSA (CS)</Turkish>
+                <Ukrainian>БОР (CS)</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Chlorine_Shell_82mm">
+                <English>Chemical Payload Shell (Chlorine Gas)</English>
+                <French>Obus Chargé Chimiquement</French>
+                <Spanish>Proyectil Químico (Gas Cloro)</Spanish>
+                <Polish>Pocisk chemiczny (Chlor)</Polish>
+                <Portuguese>Carga química (gás cloro)</Portuguese>
+                <Russian>Химический снаряд (хлор)</Russian>
+                <Korean>화학 탄두 탄환 (염소 가스)</Korean>
+                <Japanese>化学剤ペイロード弾(塩素ガス)</Japanese>
+                <Chinesesimp>化学战剂弹（氯气）</Chinesesimp>
+                <Turkish>Kimyasal Yüklü Mermi (Klor Gazı)</Turkish>
+                <Ukrainian>Хімічний снаряд (хлор)</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Chlorine_Shell_82mm_Short">
+                <English>CWA (Chlorine)</English>
+                <French>AGC (Chlore)</French>
+                <Spanish>Cargas Químicas (Gas Cloro)</Spanish>
+                <Polish>CWA (Chlor)</Polish>
+                <Portuguese>Carga (Cloro)</Portuguese>
+                <Russian>БОВ (хлор)</Russian>
+                <Korean>CWA (염소)</Korean>
+                <Japanese>CWA(塩素)</Japanese>
+                <Chinesesimp>化学战剂（氯气）</Chinesesimp>
+                <Turkish>KSA (Klor)</Turkish>
+                <Ukrainian>БОР (хлор)</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Lewisite_Shell_82mm">
+                <English>Chemical Payload Shell (Lewisite)</English>
+                <French>Obus Chargé Chimiquement (Lewisite)</French>
+                <Spanish>Proyectil Químico (Lewisita)</Spanish>
+                <Polish>Pocisk chemiczny (Luizyt)</Polish>
+                <Portuguese>Carga química (Lewisita)</Portuguese>
+                <Russian>Химический снаряд (люизит)</Russian>
+                <Korean>화학 탄두 탄환 (루이사이트)</Korean>
+                <Japanese>化学剤ペイロード弾(ルイサイト)</Japanese>
+                <Chinesesimp>化学战剂弹（路易氏剂）</Chinesesimp>
+                <Turkish>Kimyasal Yüklü Mermi (Lewisit)</Turkish>
+                <Ukrainian>Хімічний снаряд (люїзит)</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Lewisite_Shell_82mm_Short">
+                <English>CWA (Lewisite)</English>
+                <French>AGC (Lewisite)</French>
+                <Spanish>Cargas Químicas (Lewisita)</Spanish>
+                <Polish>CWA (Luizyt)</Polish>
+                <Portuguese>Carga (Lewisita)</Portuguese>
+                <Russian>БОВ (люизит)</Russian>
+                <Korean>CWA (루이사이트)</Korean>
+                <Japanese>CWA(ルイサイト)</Japanese>
+                <Chinesesimp>化学战剂（路易氏剂）</Chinesesimp>
+                <Turkish>KSA (Lewisit)</Turkish>
+                <Ukrainian>БОР (люїзит)</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Sarin_Shell_82mm">
+                <English>Chemical Payload Shell (Sarin Gas)</English>
+                <French>Obus Chargé Chimiquement</French>
+                <Spanish>Proyectil Químico (Gas Sarín)</Spanish>
+                <Polish>Pocisk chemiczny (Sarin)</Polish>
+                <Portuguese>Carga química (gás Sarin)</Portuguese>
+                <Russian>Химический снаряд (зарин)</Russian>
+                <Korean>화학 탄두 탄환 (사린 가스)</Korean>
+                <Japanese>化学剤ペイロード弾(サリンガス)</Japanese>
+                <Chinesesimp>化学战剂弹（沙林气体）</Chinesesimp>
+                <Turkish>Kimyasal Yüklü Mermi (Sarin Gazı)</Turkish>
+                <Ukrainian>Хімічний снаряд (зарин)</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Sarin_Shell_82mm_Short">
+                <English>CWA (Sarin)</English>
+                <French>AGC (Sarin)</French>
+                <Spanish>Cargas Químicas (Gas Sarín)</Spanish>
+                <Polish>CWA (Sarin)</Polish>
+                <Portuguese>Carga (Sarin)</Portuguese>
+                <Russian>БОВ (зарин)</Russian>
+                <Korean>CWA (사린)</Korean>
+                <Japanese>CWA(サリン)</Japanese>
+                <Chinesesimp>化学战剂（沙林）</Chinesesimp>
+                <Turkish>KSA (Sarin)</Turkish>
+                <Ukrainian>БОР (зарин)</Ukrainian>
+            </Key>
+        </Container>
+        <Container name="// Create Chemical Device Module //">
+            <Key ID="STR_ACM_CBRN_Module_ChemicalDevice">
+                <English>Chemical Device</English>
+                <French>Dispositif chimique</French>
+                <Spanish>Dispositivo Químico</Spanish>
+                <Polish>Urządzenie chemiczne</Polish>
+                <Portuguese>Dispositivo químico</Portuguese>
+                <Russian>Химическое устройство</Russian>
+                <Korean>화학 장치</Korean>
+                <Japanese>化学剤装置</Japanese>
+                <Chinesesimp>化学装置</Chinesesimp>
+                <Turkish>Kimyasal Cihaz</Turkish>
+                <Ukrainian>Хімічний пристрій</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice">
+                <English>Create Chemical Device</English>
+                <French>Créer un dispositif chimique</French>
+                <Spanish>Crear Dispositivo Químico</Spanish>
+                <Polish>Stwórz urządzenie chemiczne</Polish>
+                <Portuguese>Criar dispositivo químico</Portuguese>
+                <Russian>Создать химическое устройство</Russian>
+                <Korean>화학 장치 생성</Korean>
+                <Japanese>化学剤装置を作成</Japanese>
+                <Chinesesimp>创建化学装置</Chinesesimp>
+                <Turkish>Kimyasal Cihaz Oluştur</Turkish>
+                <Ukrainian>Створити хімічний пристрій</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_CloudSize">
+                <English>Explosion Cloud Size</English>
+                <French>Taille du nuage d'explosion</French>
+                <Spanish>Tamaño de la Nube de Explosión</Spanish>
+                <Polish>Rozmiar chmury wybuchu</Polish>
+                <Portuguese>Tamanho da nuvem de explosão</Portuguese>
+                <Russian>Размер облака взрыва</Russian>
+                <Korean>폭발 구름 크기</Korean>
+                <Japanese>爆発雲の大きさ</Japanese>
+                <Chinesesimp>爆炸云团尺寸</Chinesesimp>
+                <Turkish>Patlama Bulutu Boyutu</Turkish>
+                <Ukrainian>Розмір хмари вибуху</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_CloudSize_Large">
+                <English>Large</English>
+                <French>Large</French>
+                <Spanish>Grande</Spanish>
+                <Polish>Duże</Polish>
+                <Portuguese>Grande</Portuguese>
+                <Russian>Большой</Russian>
+                <Korean>큼</Korean>
+                <Japanese>大きい</Japanese>
+                <Chinesesimp>大</Chinesesimp>
+                <Turkish>Büyük</Turkish>
+                <Ukrainian>Великий</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_CloudSize_None">
+                <English>None</English>
+                <French>Aucun</French>
+                <Spanish>Ninguno</Spanish>
+                <Polish>Brak</Polish>
+                <Portuguese>Nenhum</Portuguese>
+                <Russian>Нет</Russian>
+                <Korean>없음</Korean>
+                <Japanese>None</Japanese>
+                <Chinesesimp>无</Chinesesimp>
+                <Turkish>Yok</Turkish>
+                <Ukrainian>Немає</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_CloudSize_Small">
+                <English>Small</English>
+                <French>Petit</French>
+                <Spanish>Pequeño</Spanish>
+                <Polish>Małe</Polish>
+                <Portuguese>Pequeno</Portuguese>
+                <Russian>Малый</Russian>
+                <Korean>작음</Korean>
+                <Japanese>小さい</Japanese>
+                <Chinesesimp>小</Chinesesimp>
+                <Turkish>Küçük</Turkish>
+                <Ukrainian>Малий</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_PermanentHazard">
+                <English>Permanent Hazard</English>
+                <French>Contamination Permanante</French>
+                <Spanish>Peligro Permanente</Spanish>
+                <Polish>Stałe zagrożenie</Polish>
+                <Portuguese>Risco permanente</Portuguese>
+                <Russian>Постоянная угроза</Russian>
+                <Korean>영구 위험</Korean>
+                <Japanese>永続する危険区域</Japanese>
+                <Chinesesimp>永久性危害</Chinesesimp>
+                <Turkish>Kalıcı Tehlike</Turkish>
+                <Ukrainian>Постійна загроза</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_PermanentHazard_Tooltip">
+                <English>Sets whether the created hazard will not dissipate after activation</English>
+                <French>Défini si la contamination crée ne va pas se dissiper après activation</French>
+                <Spanish>Define si el peligro creado no se disipará tras activación.</Spanish>
+                <Polish>Definiuje czy stworzone zagrożenie nie zniknie po czasie</Polish>
+                <Portuguese>Define se o perigo criado não se dissipará após a ativação</Portuguese>
+                <Russian>Определяет, будет ли созданная угроза сохраняться после активации</Russian>
+                <Korean>생성된 위험이 활성화 후 사라지지 않도록 설정</Korean>
+                <Japanese>作成した危険区域が発動後に消散しないかどうかを設定する</Japanese>
+                <Chinesesimp>设置创建的危害在激活后是否会永久存在</Chinesesimp>
+                <Turkish>Oluşturulan tehlikenin etkinleştirildikten sonra dağılmayıp dağılmayacağını ayarlar</Turkish>
+                <Ukrainian>Визначає, чи буде створена загроза зберігатися після активації</Ukrainian>
+            </Key>
+        </Container>
+        <Container name="// Create Hazard Zone Module //">
+            <Key ID="STR_ACM_CBRN_Module_CreateHazardZone">
+                <English>Create Hazard Zone</English>
+                <French>Créer une zone contaminé</French>
+                <Spanish>Crear Zona de Peligro</Spanish>
+                <Polish>Stwórz strefę zagrożenia</Polish>
+                <Portuguese>Criar zona de risco</Portuguese>
+                <Russian>Создать зону угрозы</Russian>
+                <Korean>위험 영역 생성</Korean>
+                <Japanese>危険区域を作成</Japanese>
+                <Chinesesimp>创建危害区域</Chinesesimp>
+                <Turkish>Tehlike Bölgesi Oluştur</Turkish>
+                <Ukrainian>Створити зону загрози</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_HazardZone">
+                <English>Hazard Zone</English>
+                <French>Zone contaminé</French>
+                <Spanish>Zona de Peligro</Spanish>
+                <Polish>Strefa zagrożenia</Polish>
+                <Portuguese>Zona de risco</Portuguese>
+                <Russian>Опасная зона</Russian>
+                <Korean>위험 영역</Korean>
+                <Japanese>危険区域</Japanese>
+                <Chinesesimp>危害区域</Chinesesimp>
+                <Turkish>Tehlike Bölgesi</Turkish>
+                <Ukrainian>Небезпечна зона</Ukrainian>
+            </Key>
+        </Container>
+        <Container name="// GUI //">
+            <Key ID="STR_ACM_CBRN_GUI_Moderate">
+                <English>Moderate</English>
+                <French>Modéré</French>
+                <Spanish>Moderada</Spanish>
+                <Polish>Umiarkowane</Polish>
+                <Portuguese>Moderado</Portuguese>
+                <Russian>Умеренное</Russian>
+                <Korean>중등도</Korean>
+                <Japanese>中等度</Japanese>
+                <Chinesesimp>中度</Chinesesimp>
+                <Turkish>Orta</Turkish>
+                <Ukrainian>Помірне</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_GUI_Severe">
+                <English>Severe</English>
+                <French>Sévère</French>
+                <Spanish>Severa</Spanish>
+                <Polish>Ciężkie</Polish>
+                <Portuguese>Grave</Portuguese>
+                <Russian>Сильное</Russian>
+                <Korean>심함</Korean>
+                <Japanese>重度</Japanese>
+                <Chinesesimp>重度</Chinesesimp>
+                <Turkish>Şiddetli</Turkish>
+                <Ukrainian>Сильне</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_GUI_SkinIrritation">
+                <English>Skin Irritation</English>
+                <French>Irritation de la peau</French>
+                <Spanish>Irritación Cutánea</Spanish>
+                <Polish>Podrażnienie skóry</Polish>
+                <Portuguese>Irritação da pele</Portuguese>
+                <Russian>Раздражение кожи</Russian>
+                <Korean>피부 자극</Korean>
+                <Japanese>皮膚刺激</Japanese>
+                <Chinesesimp>皮肤刺激</Chinesesimp>
+                <Turkish>Cilt Tahrişi</Turkish>
+                <Ukrainian>Подразнення шкіри</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_GUI_Slight">
+                <English>Slight</English>
+                <French>Léger</French>
+                <Spanish>Leve</Spanish>
+                <Polish>Lekkie</Polish>
+                <Portuguese>Leve</Portuguese>
+                <Russian>Лёгкое</Russian>
+                <Korean>경미</Korean>
+                <Japanese>軽度</Japanese>
+                <Chinesesimp>轻度</Chinesesimp>
+                <Turkish>Hafif</Turkish>
+                <Ukrainian>Легке</Ukrainian>
+            </Key>
+        </Container>
+        <Container name="// Gas Mask Actions //">
+            <Key ID="STR_ACM_CBRN_GasMask">
+                <English>Gas Mask</English>
+                <French>Masque à Gaz</French>
+                <Spanish>Máscara de Gas</Spanish>
+                <Polish>Maska przeciwgazowa</Polish>
+                <Portuguese>Máscara de gás</Portuguese>
+                <Russian>Противогаз</Russian>
+                <Korean>방독면</Korean>
+                <Japanese>ガスマスク</Japanese>
+                <Chinesesimp>防毒面具</Chinesesimp>
+                <Turkish>Gaz Maskesi</Turkish>
+                <Ukrainian>Протигаз</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_GasMask_Donned">
+                <English>Donned gas mask</English>
+                <French>Mettre son masque à gaz</French>
+                <Spanish>Máscara de gas colocada</Spanish>
+                <Polish>Założono maskę</Polish>
+                <Portuguese>Máscara de gás colocada</Portuguese>
+                <Russian>Противогаз надет</Russian>
+                <Korean>방독면 착용됨</Korean>
+                <Japanese>ガスマスクを装着した</Japanese>
+                <Chinesesimp>已戴上防毒面具</Chinesesimp>
+                <Turkish>Gaz maskesi takıldı</Turkish>
+                <Ukrainian>Протигаз надіто</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_GasMask_DroppedFaceWear">
+                <English>Dropped facewear</English>
+                <French>Masque jeté</French>
+                <Spanish>Accesorio facial tirado</Spanish>
+                <Polish>Zrzucono przedmioty z twarzy</Polish>
+                <Portuguese>Largou a proteção facial</Portuguese>
+                <Russian>Маска сброшена</Russian>
+                <Korean>페이스웨어 버림</Korean>
+                <Japanese>フェイスウェアを外した</Japanese>
+                <Chinesesimp>已丢弃面部装备</Chinesesimp>
+                <Turkish>Yüz ekipmanı yere bırakıldı</Turkish>
+                <Ukrainian>Маску скинуто</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_GasMask_PutOn">
+                <English>Put On</English>
+                <French>Mettre</French>
+                <Spanish>Poner</Spanish>
+                <Polish>Załóż</Polish>
+                <Portuguese>Colocar</Portuguese>
+                <Russian>Надеть</Russian>
+                <Korean>착용</Korean>
+                <Japanese>装着</Japanese>
+                <Chinesesimp>戴上</Chinesesimp>
+                <Turkish>Tak</Turkish>
+                <Ukrainian>Надіти</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_GasMask_Removed">
+                <English>Took off gas mask</English>
+                <French>Retirer son masque à gaz</French>
+                <Spanish>Máscara de gas retirada</Spanish>
+                <Polish>Zdjęto maskę</Polish>
+                <Portuguese>Retirou a máscara de gás</Portuguese>
+                <Russian>Противогаз снят</Russian>
+                <Korean>방독면 제거됨</Korean>
+                <Japanese>ガスマスクを取り外した</Japanese>
+                <Chinesesimp>已摘下防毒面具</Chinesesimp>
+                <Turkish>Gaz maskesi çıkarıldı</Turkish>
+                <Ukrainian>Протигаз знято</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_GasMask_ReplaceFilter">
+                <English>Replace Filter</English>
+                <French>Remplacer le Filtre</French>
+                <Spanish>Reemplazar Filtro</Spanish>
+                <Polish>Wymień filtr</Polish>
+                <Portuguese>Trocar filtro</Portuguese>
+                <Russian>Заменить фильтр</Russian>
+                <Korean>필터 교체</Korean>
+                <Japanese>フィルターを交換</Japanese>
+                <Chinesesimp>替换滤芯</Chinesesimp>
+                <Turkish>Filtreyi Değiştir</Turkish>
+                <Ukrainian>Замінити фільтр</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_GasMask_ReplaceFilter_Complete">
+                <English>Replaced gas mask filter</English>
+                <French>Le filtre du masque à gaz à été remplacé</French>
+                <Spanish>El filtro de máscara de gas ha sido reemplazado</Spanish>
+                <Polish>Wymieniono filtr maski</Polish>
+                <Portuguese>Trocou o filtro da máscara de gás</Portuguese>
+                <Russian>Фильтр противогаза заменён</Russian>
+                <Korean>방독면 필터 교체됨</Korean>
+                <Japanese>ガスマスクのフィルターを交換した</Japanese>
+                <Chinesesimp>已替换防毒面具滤芯</Chinesesimp>
+                <Turkish>Gaz maskesi filtresi değiştirildi</Turkish>
+                <Ukrainian>Фільтр протигаза замінено</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_GasMask_ReplaceFilter_Progress">
+                <English>Replacing gas mask filter...</English>
+                <French>Remplacement du  fitre du masque à gaz...</French>
+                <Spanish>máscara</Spanish>
+                <Polish>Wymiana fitlra maski...</Polish>
+                <Portuguese>Trocando filtroda máscara de gás...</Portuguese>
+                <Russian>Замена фильтра противогаза...</Russian>
+                <Korean>방독면 필터 교체 중...</Korean>
+                <Japanese>ガスマスクのフィルターを交換中...</Japanese>
+                <Chinesesimp>正在替换防毒面具滤芯…</Chinesesimp>
+                <Turkish>Gaz maskesi filtresi değiştiriliyor...</Turkish>
+                <Ukrainian>Заміна фільтра протигаза...</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_GasMask_TakeOff">
+                <English>Take Off</English>
+                <French>Retirer</French>
+                <Spanish>Quitar</Spanish>
+                <Polish>Zdejmij</Polish>
+                <Portuguese>Retirar</Portuguese>
+                <Russian>Снять</Russian>
+                <Korean>제거</Korean>
+                <Japanese>取り外す</Japanese>
+                <Chinesesimp>摘下</Chinesesimp>
+                <Turkish>Çıkar</Turkish>
+                <Ukrainian>Зняти</Ukrainian>
+            </Key>
+        </Container>
+        <Container name="// Hazards //">
             <Key ID="STR_ACM_CBRN_Chemical_CS">
                 <English>CS Gas</English>
+                <French>Gaz lacrymogène</French>
+                <Spanish>Gas CS</Spanish>
+                <Polish>Gaz CS</Polish>
                 <Portuguese>Gás CS</Portuguese>
                 <Russian>CS газ</Russian>
-                <Ukrainian>CS газ</Ukrainian>
                 <Korean>CS 가스 (CS Gas)</Korean>
-                <Spanish>Gas CS</Spanish>
-                <Turkish>CS Gazı</Turkish>
-                <French>Gaz lacrymogène</French>
-                <Polish>Gaz CS</Polish>
-                <Chinesesimp>CS气体</Chinesesimp>
                 <Japanese>CSガス</Japanese>
+                <Chinesesimp>CS气体</Chinesesimp>
+                <Turkish>CS Gazı</Turkish>
+                <Ukrainian>CS газ</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_Chemical_Chlorine">
                 <English>Chlorine Gas</English>
+                <French>Gaz de chlore</French>
+                <Spanish>Gas Cloro</Spanish>
+                <Polish>Chlor</Polish>
                 <Portuguese>Gás cloro</Portuguese>
                 <Russian>Хлорный газ</Russian>
-                <Ukrainian>Хлорний газ</Ukrainian>
                 <Korean>염소 가스 (Chlorine Gas)</Korean>
-                <Spanish>Gas Cloro</Spanish>
-                <Turkish>Klor Gazı</Turkish>
-                <French>Gaz de chlore</French>
-                <Polish>Chlor</Polish>
-                <Chinesesimp>氯气</Chinesesimp>
                 <Japanese>塩素ガス</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Chemical_Sarin">
-                <English>Sarin Gas</English>
-                <Portuguese>Gás Sarin</Portuguese>
-                <Russian>Зарин</Russian>
-                <Ukrainian>Зарин</Ukrainian>
-                <Korean>사린 가스 (Sarin Gas)</Korean>
-                <Spanish>Gas Sarín</Spanish>
-                <Turkish>Sarin Gazı</Turkish>
-                <French>Gaz Sarin</French>
-                <Polish>Sarin</Polish>
-                <Chinesesimp>沙林气体</Chinesesimp>
-                <Japanese>サリンガス</Japanese>
+                <Chinesesimp>氯气</Chinesesimp>
+                <Turkish>Klor Gazı</Turkish>
+                <Ukrainian>Хлорний газ</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_Chemical_Lewisite">
                 <English>Lewisite</English>
+                <French>Lewisite</French>
+                <Spanish>Lewisita</Spanish>
+                <Polish>Luizyt</Polish>
                 <Portuguese>Lewisite</Portuguese>
                 <Russian>Люизит</Russian>
-                <Ukrainian>Люїзит</Ukrainian>
                 <Korean>루이사이트 (Lewisite)</Korean>
-                <Spanish>Lewisita</Spanish>
-                <Turkish>Lewisit</Turkish>
-                <French>Lewisite</French>
-                <Polish>Luizyt</Polish>
-                <Chinesesimp>路易氏剂</Chinesesimp>
                 <Japanese>ルイサイト</Japanese>
+                <Chinesesimp>路易氏剂</Chinesesimp>
+                <Turkish>Lewisit</Turkish>
+                <Ukrainian>Люїзит</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Chemical_Placebo">
+                <English>Placebo</English>
+                <French>Placebo</French>
+                <Spanish>Placebo</Spanish>
+                <Polish>Placebo</Polish>
+                <Portuguese>Placebo</Portuguese>
+                <Russian>Плацебо</Russian>
+                <Korean>플라세보 (Placebo)</Korean>
+                <Japanese>プラセボ</Japanese>
+                <Chinesesimp>安慰剂</Chinesesimp>
+                <Turkish>Plasebo</Turkish>
+                <Ukrainian>Плацебо</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Chemical_Sarin">
+                <English>Sarin Gas</English>
+                <French>Gaz Sarin</French>
+                <Spanish>Gas Sarín</Spanish>
+                <Polish>Sarin</Polish>
+                <Portuguese>Gás Sarin</Portuguese>
+                <Russian>Зарин</Russian>
+                <Korean>사린 가스 (Sarin Gas)</Korean>
+                <Japanese>サリンガス</Japanese>
+                <Chinesesimp>沙林气体</Chinesesimp>
+                <Turkish>Sarin Gazı</Turkish>
+                <Ukrainian>Зарин</Ukrainian>
             </Key>
         </Container>
         <Container name="// Items //">
             <Key ID="STR_ACM_CBRN_Autoinjector_ATNA">
                 <English>ATNA Autoinjector</English>
+                <French>Auto-injecteur D'ATNA</French>
+                <Spanish>Autoinyector ATNA</Spanish>
+                <Polish>Autostrzykawka ATNA</Polish>
                 <Portuguese>Autoinjetor ATNA</Portuguese>
                 <Russian>Автоинъектор ATNA</Russian>
-                <Ukrainian>Автоінʼєктор ATNA</Ukrainian>
                 <Korean>ATNA 자동주사기 (ATNA Autoinjector)</Korean>
-                <Spanish>Autoinyector ATNA</Spanish>
-                <Turkish>ATNA Otoenjektörü</Turkish>
-                <French>Auto-injecteur D'ATNA</French>
-                <Polish>Autostrzykawka ATNA</Polish>
-                <Chinesesimp>ATNA自动注射器</Chinesesimp>
                 <Japanese>ATNA自動注射器</Japanese>
+                <Chinesesimp>ATNA自动注射器</Chinesesimp>
+                <Turkish>ATNA Otoenjektörü</Turkish>
+                <Ukrainian>Автоінʼєктор ATNA</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_Autoinjector_ATNA_Desc">
                 <English>Antidote Treatment Nerve Agent Autoinjector, used to treat nerve agent exposure</English>
+                <French>Autoinjecteur antidote contre les agents nerveux, utilisé pour traiter l'exposition à un agent nerveux.</French>
+                <Spanish>Autoinyector Antídoto para Agentes Nerviosos, usado para tratar exposición a agentes neurotóxicos.</Spanish>
+                <Polish>Antidotum stosowane po wystawieniu na działanie gazów bojowych</Polish>
                 <Portuguese>Antidote Treatment Nerve Agent Autoinjector (ATNA), usado para tratar a exposição a agentes nervosos</Portuguese>
                 <Russian>Антидот от нервно-паралитических веществ, автоинъектор для лечения отравления</Russian>
-                <Ukrainian>Антидот проти нервово-паралітичних агентів, автоінʼєктор для лікування отруєння</Ukrainian>
                 <Korean>신경작용제 치료용 자동주사기, 신경작용제 노출 치료용</Korean>
-                <Spanish>Autoinyector Antídoto para Agentes Nerviosos, usado para tratar exposición a agentes neurotóxicos.</Spanish>
-                <Turkish>Sinir ajanı maruziyetini tedavi etmek için kullanılan Antidot Tedavisi Sinir Ajanı Otoenjektörü</Turkish>
-                <French>Autoinjecteur antidote contre les agents nerveux, utilisé pour traiter l'exposition à un agent nerveux.</French>
-                <Polish>Antidotum stosowane po wystawieniu na działanie gazów bojowych</Polish>
-                <Chinesesimp>神经性毒剂解毒剂自动注射器，用于治疗神经性毒剂暴露</Chinesesimp>
                 <Japanese>神経剤治療用自動注射器。神経剤曝露の治療に使用する</Japanese>
+                <Chinesesimp>神经性毒剂解毒剂自动注射器，用于治疗神经性毒剂暴露</Chinesesimp>
+                <Turkish>Sinir ajanı maruziyetini tedavi etmek için kullanılan Antidot Tedavisi Sinir Ajanı Otoenjektörü</Turkish>
+                <Ukrainian>Антидот проти нервово-паралітичних агентів, автоінʼєктор для лікування отруєння</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_Autoinjector_Midazolam">
                 <English>Midazolam Autoinjector</English>
+                <French>Auto-injecteur de Midazolam</French>
+                <Spanish>Autoinyector de Midazolam</Spanish>
+                <Polish>Autostrzykawka Midazolamu</Polish>
                 <Portuguese>Autoinjetor de Midazolam</Portuguese>
                 <Russian>Автоинъектор мидазолама</Russian>
-                <Ukrainian>Автоінʼєктор мідазоламу</Ukrainian>
                 <Korean>미다졸람 자동주사기</Korean>
-                <Spanish>Autoinyector de Midazolam</Spanish>
-                <Turkish>Midazolam Otoenjektörü</Turkish>
-                <French>Auto-injecteur de Midazolam</French>
-                <Polish>Autostrzykawka Midazolamu</Polish>
-                <Chinesesimp>咪达唑仑自动注射器</Chinesesimp>
                 <Japanese>ミダゾラム自動注射器</Japanese>
+                <Chinesesimp>咪达唑仑自动注射器</Chinesesimp>
+                <Turkish>Midazolam Otoenjektörü</Turkish>
+                <Ukrainian>Автоінʼєктор мідазоламу</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_Autoinjector_Midazolam_Desc">
                 <English>Used to manage seizure activity caused by nerve agent exposure</English>
+                <French>Utilisé pour gérer les convulsions causé par un agent nerveux</French>
+                <Spanish>Usado para manejar actividad convulsiva causada por exposición a agentes nerviosos.</Spanish>
+                <Polish>Używana do ograniczenia napadów padaczki po wystawieniu na gazy bojowe</Polish>
                 <Portuguese>Usado para controlar a atividade convulsiva causada pela exposição a agentes nervosos</Portuguese>
                 <Russian>Используется для контроля судорожной активности, вызванной воздействием нервно-паралитических веществ.</Russian>
-                <Ukrainian>Використовується для контролю судомної активності, спричиненої впливом нервово-паралітичних речовин.</Ukrainian>
                 <Korean>신경작용제 노출로 인한 발작 관리용</Korean>
-                <Spanish>Usado para manejar actividad convulsiva causada por exposición a agentes nerviosos.</Spanish>
-                <Turkish>Sinir ajanı maruziyetinin neden olduğu nöbetleri kontrol etmek için kullanılır</Turkish>
-                <French>Utilisé pour gérer les convulsions causé par un agent nerveux</French>
-                <Polish>Używana do ograniczenia napadów padaczki po wystawieniu na gazy bojowe</Polish>
-                <Chinesesimp>用于控制神经性毒剂暴露引起的癫痫发作</Chinesesimp>
                 <Japanese>神経剤曝露によって生じる痙攣発作の管理に使用する</Japanese>
+                <Chinesesimp>用于控制神经性毒剂暴露引起的癫痫发作</Chinesesimp>
+                <Turkish>Sinir ajanı maruziyetinin neden olduğu nöbetleri kontrol etmek için kullanılır</Turkish>
+                <Ukrainian>Використовується для контролю судомної активності, спричиненої впливом нервово-паралітичних речовин.</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_CS_Grenade">
                 <English>CS Grenade</English>
+                <French>Grenade CS</French>
+                <Spanish>Granada CS</Spanish>
+                <Polish>Granat z gazem CS</Polish>
                 <Portuguese>Granada CS</Portuguese>
                 <Russian>CS граната</Russian>
-                <Ukrainian>CS граната</Ukrainian>
                 <Korean>CS 수류탄</Korean>
-                <Spanish>Granada CS</Spanish>
-                <Turkish>CS Bombası</Turkish>
-                <French>Grenade CS</French>
-                <Polish>Granat z gazem CS</Polish>
-                <Chinesesimp>CS手雷</Chinesesimp>
                 <Japanese>CS 手榴弾</Japanese>
+                <Chinesesimp>CS手雷</Chinesesimp>
+                <Turkish>CS Bombası</Turkish>
+                <Ukrainian>CS граната</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_CS_Grenade_Desc">
                 <English>Type: CS Grenade&lt;br /&gt;Rounds: 1&lt;br /&gt;Used in: Hand</English>
+                <French>Type: Grenade CS&lt;br /&gt;Balles: 1&lt;br /&gt;Utilisé en: main</French>
+                <Spanish>Tipo: Granada CS&lt;br/&gt;Munición: 1&lt;br/&gt;Usado en: Mano</Spanish>
+                <Polish>Typ: Granat CS&lt;br /&gt;Pociski: 1&lt;br /&gt;Używany w: Ręka</Polish>
                 <Portuguese>Tipo: Granadas CS&lt;br /&gt;Unidades: 1&lt;br /&gt;Usado em: mão</Portuguese>
                 <Russian>Тип: граната CS&lt;br /&gt;Выстрелов: 1&lt;br /&gt;Используется: вручную</Russian>
-                <Ukrainian>Тип: CS граната&lt;br /&gt;Пострілів: 1&lt;br /&gt;Використовується: вручну</Ukrainian>
                 <Korean>유형: CS 수류탄&lt;br /&gt;발사 수: 1&lt;br /&gt;사용: 손</Korean>
-                <Spanish>Tipo: Granada CS&lt;br/&gt;Munición: 1&lt;br/&gt;Usado en: Mano</Spanish>
-                <Turkish>Tür: CS Bombası&lt;br /&gt;Mermi: 1&lt;br /&gt;Kullanım: El</Turkish>
-                <French>Type: Grenade CS&lt;br /&gt;Balles: 1&lt;br /&gt;Utilisé en: main</French>
-                <Polish>Typ: Granat CS&lt;br /&gt;Pociski: 1&lt;br /&gt;Używany w: Ręka</Polish>
+                <Japanese>Type: CS Grenade&lt;br /&gt;Rounds: 1&lt;br /&gt;Used in: Hand</Japanese>
                 <Chinesesimp>类型：CS手榴弹&lt;br /&gt;
 数量：1
 &lt;br /&gt;使用方式：投掷</Chinesesimp>
-                <Japanese>Type: CS Grenade&lt;br /&gt;Rounds: 1&lt;br /&gt;Used in: Hand</Japanese>
+                <Turkish>Tür: CS Bombası&lt;br /&gt;Mermi: 1&lt;br /&gt;Kullanım: El</Turkish>
+                <Ukrainian>Тип: CS граната&lt;br /&gt;Пострілів: 1&lt;br /&gt;Використовується: вручну</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_CS_Shell_40mm">
                 <English>CS Grenade Shell</English>
+                <French>Obus Grenade lacrymogène</French>
+                <Spanish>Proyectil de Gas CS</Spanish>
+                <Polish>Pocisk granatnika z gazem CS</Polish>
                 <Portuguese>Estojo de granada CS</Portuguese>
                 <Russian>CS граната (подствольная)</Russian>
-                <Ukrainian>CS граната (підствольна)</Ukrainian>
                 <Korean>CS 수류탄 탄환</Korean>
-                <Spanish>Proyectil de Gas CS</Spanish>
-                <Turkish>CS Bomba Mermisi</Turkish>
-                <French>Obus Grenade lacrymogène</French>
-                <Polish>Pocisk granatnika z gazem CS</Polish>
-                <Chinesesimp>CS手榴弹弹体</Chinesesimp>
                 <Japanese>CS Grenade Shell</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_CS_Shell_40mm_Desc">
-                <English>Type: CS Gas Round&lt;br /&gt;Rounds: 1&lt;br /&gt;Used in: EGLM, 3GL</English>
-                <Portuguese>Tipo: Cartucho de granada de gás CS&lt;br /&gt;Unidades: 1&lt;br /&gt;Usado em: EGLM, 3GL</Portuguese>
-                <Russian>Тип: выстрел CS&lt;br /&gt;Выстрелов: 1&lt;br /&gt;Используется: EGLM, 3GL</Russian>
-                <Ukrainian>Тип: постріл CS&lt;br /&gt;Пострілів: 1&lt;br /&gt;Використовується: EGLM, 3GL</Ukrainian>
-                <Korean>유형: CS 가스 탄환&lt;br /&gt;발사 수: 1&lt;br /&gt;사용: EGLM, 3GL</Korean>
-                <Spanish>Tipo: Munición de Gas CS&lt;br/&gt;Munición: 1&lt;br/&gt;Usado en: EGLM, 3GL</Spanish>
-                <Turkish>Tür: CS Gaz Mermisi&lt;br /&gt;Mermi: 1&lt;br /&gt;Kullanım: EGLM, 3GL</Turkish>
-                <French>Type: Balle Gaz lacrymogène&lt;br /&gt;Balles: 1&lt;br /&gt;Utilisé en: EGLM, 3GL</French>
-                <Polish>Typ: Granat CS&lt;br /&gt;Pociski: 1&lt;br /&gt;Używany w: EGLM, 3GL</Polish>
-                <Chinesesimp>类型：CS手榴弹&lt;br /&gt;
-数量：1
-&lt;br /&gt;使用方式：EGLM、3GL</Chinesesimp>
-                <Japanese>Type: CS Gas Round&lt;br /&gt;Rounds: 1&lt;br /&gt;Used in: EGLM, 3GL</Japanese>
+                <Chinesesimp>CS手榴弹弹体</Chinesesimp>
+                <Turkish>CS Bomba Mermisi</Turkish>
+                <Ukrainian>CS граната (підствольна)</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_CS_Shell_40mm_6Rnd">
                 <English>6Rnd CS Grenade Shell</English>
@@ -637,922 +1234,325 @@
             <Key ID="STR_ACM_CBRN_CS_Shell_40mm_6Rnd_Desc">
                 <English>Type: CS Gas Round&lt;br /&gt;Rounds: 6&lt;br /&gt;Used in: M32</English>
             </Key>
+            <Key ID="STR_ACM_CBRN_CS_Shell_40mm_Desc">
+                <English>Type: CS Gas Round&lt;br /&gt;Rounds: 1&lt;br /&gt;Used in: EGLM, 3GL</English>
+                <French>Type: Balle Gaz lacrymogène&lt;br /&gt;Balles: 1&lt;br /&gt;Utilisé en: EGLM, 3GL</French>
+                <Spanish>Tipo: Munición de Gas CS&lt;br/&gt;Munición: 1&lt;br/&gt;Usado en: EGLM, 3GL</Spanish>
+                <Polish>Typ: Granat CS&lt;br /&gt;Pociski: 1&lt;br /&gt;Używany w: EGLM, 3GL</Polish>
+                <Portuguese>Tipo: Cartucho de granada de gás CS&lt;br /&gt;Unidades: 1&lt;br /&gt;Usado em: EGLM, 3GL</Portuguese>
+                <Russian>Тип: выстрел CS&lt;br /&gt;Выстрелов: 1&lt;br /&gt;Используется: EGLM, 3GL</Russian>
+                <Korean>유형: CS 가스 탄환&lt;br /&gt;발사 수: 1&lt;br /&gt;사용: EGLM, 3GL</Korean>
+                <Japanese>Type: CS Gas Round&lt;br /&gt;Rounds: 1&lt;br /&gt;Used in: EGLM, 3GL</Japanese>
+                <Chinesesimp>类型：CS手榴弹&lt;br /&gt;
+数量：1
+&lt;br /&gt;使用方式：EGLM、3GL</Chinesesimp>
+                <Turkish>Tür: CS Gaz Mermisi&lt;br /&gt;Mermi: 1&lt;br /&gt;Kullanım: EGLM, 3GL</Turkish>
+                <Ukrainian>Тип: постріл CS&lt;br /&gt;Пострілів: 1&lt;br /&gt;Використовується: EGLM, 3GL</Ukrainian>
+            </Key>
             <Key ID="STR_ACM_CBRN_GasMaskFilter">
                 <English>Gas Mask Filter</English>
+                <French>Filtre de Masque à Gaz</French>
+                <Spanish>Filtro de Máscara de Gas</Spanish>
+                <Polish>Filtr maski przeciwkazowej</Polish>
                 <Portuguese>Filtro de máscara de gás</Portuguese>
                 <Russian>Фильтр противогаза</Russian>
-                <Ukrainian>Фільтр протигаза</Ukrainian>
                 <Korean>방독면 필터</Korean>
-                <Spanish>Filtro de Máscara de Gas</Spanish>
-                <Turkish>Gaz Maskesi Filtresi</Turkish>
-                <French>Filtre de Masque à Gaz</French>
-                <Polish>Filtr maski przeciwkazowej</Polish>
-                <Chinesesimp>防毒面具滤芯</Chinesesimp>
                 <Japanese>ガスマスクフィルター</Japanese>
+                <Chinesesimp>防毒面具滤芯</Chinesesimp>
+                <Turkish>Gaz Maskesi Filtresi</Turkish>
+                <Ukrainian>Фільтр протигаза</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_GasMaskFilter_Desc">
                 <English>Used with gas mask to allow breathing in hazardous environments</English>
+                <French>Utilisé avec un masque à gaz pour permettre la respiration dans des environnement</French>
+                <Spanish>Usado con una máscara de gas para permitir respiración en ambientes peligrosos.</Spanish>
+                <Polish>Używany z maską by umożliwić oddychanie w zagrożonym środowisku</Polish>
                 <Portuguese>Usado com máscara de gás para permitir a respiração em ambientes perigosos</Portuguese>
                 <Russian>Используется с противогазом для дыхания в опасной среде</Russian>
-                <Ukrainian>Використовується з протигазом для дихання в небезпечному середовищі</Ukrainian>
                 <Korean>방독면과 함께 사용, 위험 환경에서 호흡 가능</Korean>
-                <Spanish>Usado con una máscara de gas para permitir respiración en ambientes peligrosos.</Spanish>
-                <Turkish>Tehlikeli ortamlarda nefes almayı sağlamak için gaz maskesiyle kullanılır</Turkish>
-                <French>Utilisé avec un masque à gaz pour permettre la respiration dans des environnement</French>
-                <Polish>Używany z maską by umożliwić oddychanie w zagrożonym środowisku</Polish>
-                <Chinesesimp>与防毒面具配合使用，使佩戴者能够在危险环境中呼吸</Chinesesimp>
                 <Japanese>ガスマスクと併用し、有害環境下での呼吸を可能にするために使用する</Japanese>
+                <Chinesesimp>与防毒面具配合使用，使佩戴者能够在危险环境中呼吸</Chinesesimp>
+                <Turkish>Tehlikeli ortamlarda nefes almayı sağlamak için gaz maskesiyle kullanılır</Turkish>
+                <Ukrainian>Використовується з протигазом для дихання в небезпечному середовищі</Ukrainian>
             </Key>
         </Container>
-        <Container name="// Autoinjector Actions //">
-            <Key ID="STR_ACM_CBRN_ATNAAutoinjector">
-                <English>Use ATNA Autoinjector</English>
-                <Portuguese>Usar autoinjetor ATNA</Portuguese>
-                <Russian>Использовать автоинъектор ATNA</Russian>
-                <Ukrainian>Використати автоінʼєктор ATNA</Ukrainian>
-                <Korean>ATNA 자동주사기 사용</Korean>
-                <Spanish>Usar Autoinyector ATNA</Spanish>
-                <Turkish>ATNA Otoenjektörünü Kullan</Turkish>
-                <French>Utiliser l'Auto-injecteur d'ATNA</French>
-                <Polish>Użyj autostrzykawki ATNN</Polish>
-                <Chinesesimp>使用ATNA自动注射器</Chinesesimp>
-                <Japanese>ATNA自動注射器を使用</Japanese>
+        <Container name="// Module Generic //">
+            <Key ID="STR_ACM_CBRN_Module_Generic_AffectAI">
+                <English>Affect AI</English>
+                <French>IA affecté</French>
+                <Spanish>Afectar a la IA</Spanish>
+                <Polish>Wpływa na AI</Polish>
+                <Portuguese>Afeta IA</Portuguese>
+                <Russian>Воздействие на ИИ</Russian>
+                <Korean>AI 영향</Korean>
+                <Japanese>AIに影響する</Japanese>
+                <Chinesesimp>影响AI</Chinesesimp>
+                <Turkish>AI’yı Etkile</Turkish>
+                <Ukrainian>Вплив на ШІ</Ukrainian>
             </Key>
-            <Key ID="STR_ACM_CBRN_ATNAAutoinjector_Progress">
-                <English>Using ATNA Autoinjector...</English>
-                <Portuguese>Usando autoinjetor ATNA...</Portuguese>
-                <Russian>Использование автоинъектора ATNA...</Russian>
-                <Ukrainian>Використання автоінʼєктора ATNA...</Ukrainian>
-                <Korean>ATNA 자동주사기 사용 중...</Korean>
-                <Spanish>Usando el Autoinyector ATNA…</Spanish>
-                <Turkish>ATNA Otoenjektörü Kullanılıyor...</Turkish>
-                <French>Utilisation de l'Auto-injecteur d'ATNA</French>
-                <Polish>Używanie ATNA</Polish>
-                <Chinesesimp>正在使用ATNA自动注射器…</Chinesesimp>
-                <Japanese>ATNA自動注射器を使用中...</Japanese>
+            <Key ID="STR_ACM_CBRN_Module_Generic_AttachToObject">
+                <English>Attach To Object</English>
+                <French>Attacher à l'objet</French>
+                <Spanish>Poner en objeto</Spanish>
+                <Polish>Podłącz do obiektu</Polish>
+                <Portuguese>Atrelar ao objeto</Portuguese>
+                <Russian>Привязать к объекту</Russian>
+                <Korean>객체에 부착</Korean>
+                <Japanese>オブジェクトに取り付ける</Japanese>
+                <Chinesesimp>附加到对象</Chinesesimp>
+                <Turkish>Nesneye Bağla</Turkish>
+                <Ukrainian>Привʼязати до обʼєкта</Ukrainian>
             </Key>
-            <Key ID="STR_ACM_CBRN_MidazolamAutoinjector">
-                <English>Use Midazolam Autoinjector</English>
-                <Portuguese>Usar o autoinjetor de Midazolam</Portuguese>
-                <Russian>Использовать автоинъектор мидазолама</Russian>
-                <Ukrainian>Використати автоінʼєктор мідазоламу</Ukrainian>
-                <Korean>미다졸람 자동주사기 사용</Korean>
-                <Spanish>Usar Autoinyector de Midazolam</Spanish>
-                <Turkish>Midazolam Otoenjektörünü Kullan</Turkish>
-                <French>Utiliser L'auto-injecteur de Midazolam</French>
-                <Polish>Użyj autostrzykawki Midazolamu</Polish>
-                <Chinesesimp>使用咪达唑仑自动注射器</Chinesesimp>
-                <Japanese>ミダゾラム自動注射器を使用</Japanese>
+            <Key ID="STR_ACM_CBRN_Module_Generic_AttachToObject_TooltipEden">
+                <English>Attaches hazard zone to synchronized object</English>
+                <French>Attache la zone de danger à l'objet syncronisé</French>
+                <Spanish>Adjunta la zona de peligro al objeto sincronizado.</Spanish>
+                <Polish>Podłącza strefe zagrożenia do schynchronizowanego obiektu</Polish>
+                <Portuguese>Anexa a zona de perigo ao objeto sincronizado</Portuguese>
+                <Russian>Привязывает зону угрозы к синхронизированному объекту</Russian>
+                <Korean>동기화 객체에 위험 영역 부착</Korean>
+                <Japanese>危険区域を同期したオブジェクトにアタッチする</Japanese>
+                <Chinesesimp>将危害区域附加到同步对象</Chinesesimp>
+                <Turkish>Tehlike bölgesini senkronize nesneye bağlar</Turkish>
+                <Ukrainian>Привʼязує зону загрози до синхронізованого обʼєкта</Ukrainian>
             </Key>
-            <Key ID="STR_ACM_CBRN_MidazolamAutoinjector_Progress">
-                <English>Using Midazolam Autoinjector...</English>
-                <Portuguese>Usando Autoinjetor de Midazolam...</Portuguese>
-                <Russian>Использование автоинъектора мидазолама...</Russian>
-                <Ukrainian>Використання автоінʼєктора мідазоламу...</Ukrainian>
-                <Korean>미다졸람 자동주사기 사용 중...</Korean>
-                <Spanish>Usando el Autoinyector de Midazolam…</Spanish>
-                <Turkish>Midazolam Otoenjektörü Kullanılıyor...</Turkish>
-                <French>Utilisation de l'Auto-injecteur de Midazolam...</French>
-                <Polish>Używanie Midazolamu</Polish>
-                <Chinesesimp>正在使用咪达唑仑自动注射器…</Chinesesimp>
-                <Japanese>ミダゾラム自動注射器を使用中...</Japanese>
+            <Key ID="STR_ACM_CBRN_Module_Generic_EffectTime">
+                <English>Effect Time</English>
+                <French>Temps de l'effet</French>
+                <Spanish>Tiempo de Efecto</Spanish>
+                <Polish>Czas trwania efektu</Polish>
+                <Portuguese>Tempo de efeito</Portuguese>
+                <Russian>Время действия</Russian>
+                <Korean>효과 시간</Korean>
+                <Japanese>効果時間</Japanese>
+                <Chinesesimp>作用时间</Chinesesimp>
+                <Turkish>Etki Süresi</Turkish>
+                <Ukrainian>Час дії</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_Generic_EffectTime_Tooltip">
+                <English>Sets time in minutes after which hazard zone will remove itself, will last forever if 0</English>
+                <French>Définit le temps en minutes après quoi la zone de contamination se supprimera, durera éternellement si 0</French>
+                <Spanish>Define el tiempo en minutos tras el cual la zona de peligro se eliminará; durará para siempre si es 0.</Spanish>
+                <Polish>Ustawia czas w minutach po którym strefa zagrożenia się usunie, przy 0 efekt będzie trwał wiecznie</Polish>
+                <Portuguese>Define o tempo, em minutos, após o qual a zona de perigo se removerá, durará para sempre se for 0</Portuguese>
+                <Russian>Задаёт время в минутах, после которого зона угрозы исчезнет; если 0 — бесконечно</Russian>
+                <Korean>위험 영역이 자동으로 제거될 시간(분) 설정, 0이면 지속</Korean>
+                <Japanese>危険区域が自動的に消滅するまでの時間を分単位で設定する。0の場合は永久に残る</Japanese>
+                <Chinesesimp>设置危害区域自动移除前的时间（分钟），设置为0则永久存在</Chinesesimp>
+                <Turkish>Tehlike bölgesinin kaç dakika sonra kaldırılacağını ayarlar, 0 ise süresiz kalır</Turkish>
+                <Ukrainian>Визначає час у хвилинах, після якого зона загрози зникне; якщо 0 — безстроково</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_Generic_Error_AddonDisabled">
+                <English>CBRN Addon must be enabled</English>
+                <French>L'Addon NRBC doit être activé</French>
+                <Spanish>El Addon CBRN debe estar habilitado</Spanish>
+                <Polish>Moduł CBRN musi być załączony</Polish>
+                <Portuguese>Addon de QBRN deve ser habilitado</Portuguese>
+                <Russian>Необходимо включить модуль ХБРЯ</Russian>
+                <Korean>CBRN 애드온 활성화 필요</Korean>
+                <Japanese>CBRNアドオンを有効化する必要がある</Japanese>
+                <Chinesesimp>CBRN插件必须启用</Chinesesimp>
+                <Turkish>CBRN eklentisi etkin olmalıdır</Turkish>
+                <Ukrainian>Потрібно увімкнути модуль ХБРЯ</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_Generic_Error_NotDestroyed">
+                <English>Object must not be destroyed</English>
+                <French>L'objet ne doit pas être détruit</French>
+                <Spanish>El objeto no debe estar destruido</Spanish>
+                <Polish>Obiekt nie może być zniszczony</Polish>
+                <Portuguese>O objeto não pode estar destruído</Portuguese>
+                <Russian>Объект не должен быть уничтожен</Russian>
+                <Korean>객체가 파괴되지 않아야 함</Korean>
+                <Japanese>オブジェクトは破壊されていてはならない</Japanese>
+                <Chinesesimp>对象不能被摧毁</Chinesesimp>
+                <Turkish>Nesne yok edilmemiş olmalıdır</Turkish>
+                <Ukrainian>Обʼєкт не має бути знищений</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_Generic_Error_SelectObject">
+                <English>Must select object</English>
+                <French>Un objet doit être sélectionné</French>
+                <Spanish>Debe seleccionar un objeto</Spanish>
+                <Polish>Trzeba wybrać obiekt</Polish>
+                <Portuguese>Deve selecionar um objeto</Portuguese>
+                <Russian>Нужно выбрать объект</Russian>
+                <Korean>객체 선택 필요</Korean>
+                <Japanese>オブジェクトを選択する必要がある</Japanese>
+                <Chinesesimp>必须选择对象</Chinesesimp>
+                <Turkish>Bir nesne seçilmelidir</Turkish>
+                <Ukrainian>Потрібно вибрати обʼєкт</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_Generic_HazardType">
+                <English>Hazard Type</English>
+                <French>Type de Contamination</French>
+                <Spanish>Tipo de Peligro</Spanish>
+                <Polish>Typ zagrożenia</Polish>
+                <Portuguese>Tipo de risco</Portuguese>
+                <Russian>Тип угрозы</Russian>
+                <Korean>위험 유형</Korean>
+                <Japanese>危険物質の種類</Japanese>
+                <Chinesesimp>危害类型</Chinesesimp>
+                <Turkish>Tehlike Türü</Turkish>
+                <Ukrainian>Тип загрози</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_Generic_ShowMist">
+                <English>Show Mist</English>
+                <French>Montrer la brume</French>
+                <Spanish>Mostrar Niebla</Spanish>
+                <Polish>Pokaż mgłę</Polish>
+                <Portuguese>Mostrar névoa</Portuguese>
+                <Russian>Показывать туман</Russian>
+                <Korean>안개 표시</Korean>
+                <Japanese>霧の表示</Japanese>
+                <Chinesesimp>显示雾气</Chinesesimp>
+                <Turkish>Sis Efektini Göster</Turkish>
+                <Ukrainian>Показувати туман</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_Generic_ShowMist_Tooltip">
+                <English>Show mist effect over hazard radius</English>
+                <French>Montrer des effets brumeux sur la zone de contamination</French>
+                <Spanish>Muestra el efecto de niebla sobre el radio de peligro.</Spanish>
+                <Polish>Pokaż mgłę w strefie zagrożenia</Polish>
+                <Portuguese>Mostrar o efeito de névoa no raio de perigo</Portuguese>
+                <Russian>Показывать туман над зоной угрозы</Russian>
+                <Korean>위험 반경에 안개 효과 표시</Korean>
+                <Japanese>危険区域の半径内にミスト効果を表示する</Japanese>
+                <Chinesesimp>在危害区域半径内显示雾气效果</Chinesesimp>
+                <Turkish>Tehlike yarıçapı üzerinde sis efektini göster</Turkish>
+                <Ukrainian>Показувати туман над зоною загрози</Ukrainian>
+            </Key>
+            <Key ID="STR_ACM_CBRN_Module_Generic_ZoneRadius">
+                <English>Zone Radius</English>
+                <French>Rayon de zone</French>
+                <Spanish>Radio de la Zona</Spanish>
+                <Polish>Promień strefy</Polish>
+                <Portuguese>Zona de alcance</Portuguese>
+                <Russian>Радиус зоны</Russian>
+                <Korean>영역 반경</Korean>
+                <Japanese>汚染区域の半径</Japanese>
+                <Chinesesimp>区域半径</Chinesesimp>
+                <Turkish>Bölge Yarıçapı</Turkish>
+                <Ukrainian>Радіус зони</Ukrainian>
             </Key>
         </Container>
         <Container name="// Supply Crate //">
             <Key ID="STR_ACM_CBRN_SupplyCrate_Display">
                 <English>[ACM] CBRN Supply Crate</English>
+                <French>[ACM] NRBC Caisse de Ravitaillement</French>
+                <Spanish>[ACM] Caja de Suministros CBRN</Spanish>
+                <Polish>[ACM] Skrzynia zapasów CBRN</Polish>
                 <Portuguese>[ACM] Caixa de suprimentos QBRN</Portuguese>
                 <Russian>[ACM] Ящик снабжения ХБРЯ</Russian>
-                <Ukrainian>[ACM] Ящик постачання ХБРЯ</Ukrainian>
                 <Korean>[ACM] CBRN 보급 상자</Korean>
-                <Spanish>[ACM] Caja de Suministros CBRN</Spanish>
-                <Turkish>[ACM] CBRN Malzeme Sandığı</Turkish>
-                <French>[ACM] NRBC Caisse de Ravitaillement</French>
-                <Polish>[ACM] Skrzynia zapasów CBRN</Polish>
-                <Chinesesimp>[ACM] CBRN补给箱</Chinesesimp>
                 <Japanese>[ACM] CBRN物資箱</Japanese>
+                <Chinesesimp>[ACM] CBRN补给箱</Chinesesimp>
+                <Turkish>[ACM] CBRN Malzeme Sandığı</Turkish>
+                <Ukrainian>[ACM] Ящик постачання ХБРЯ</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_SupplyCrate_PPE_Display">
                 <English>[ACM] CBRN PPE Supply Crate</English>
+                <French>[ACM] NRBC EPI Caisse de Ravitaillement</French>
+                <Spanish>[ACM] Caja de Suministros EPI CBRN</Spanish>
+                <Polish>[ACM] Skrzynia CBRN zawierająca PPE</Polish>
                 <Portuguese>[ACM] Caixa de suprimentos de EPI QBRN</Portuguese>
                 <Russian>[ACM] Ящик СИЗ ХБРЯ</Russian>
-                <Ukrainian>[ACM] Ящик ЗІЗ ХБРЯ</Ukrainian>
                 <Korean>[ACM] CBRN PPE 보급 상자</Korean>
-                <Spanish>[ACM] Caja de Suministros EPI CBRN</Spanish>
-                <Turkish>[ACM] CBRN KKD Malzeme Sandığı</Turkish>
-                <French>[ACM] NRBC EPI Caisse de Ravitaillement</French>
-                <Polish>[ACM] Skrzynia CBRN zawierająca PPE</Polish>
-                <Chinesesimp>[ACM] CBRN个人防护装备补给箱</Chinesesimp>
                 <Japanese>[ACM] CBRN個人防護装備補給箱</Japanese>
-            </Key>
-        </Container>
-        <Container name="// Chemical Weapons //">
-            <Key ID="STR_ACM_CBRN_CS_Shell_82mm">
-                <English>Chemical Payload Shell (CS)</English>
-                <Portuguese>Carga química (CS)</Portuguese>
-                <Russian>Химический снаряд (CS)</Russian>
-                <Ukrainian>Хімічний снаряд (CS)</Ukrainian>
-                <Korean>화학 탄두 탄환 (CS)</Korean>
-                <Spanish>Proyectil Químico (CS)</Spanish>
-                <Turkish>Kimyasal Yüklü Mermi (CS)</Turkish>
-                <French>Obus Chargé Chimiquement</French>
-                <Polish>Pocisk chemiczny (CS)</Polish>
-                <Chinesesimp>化学战剂弹（CS）</Chinesesimp>
-                <Japanese>化学剤ペイロード弾</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_CS_Shell_82mm_Short">
-                <English>CWA (CS)</English>
-                <Portuguese>Carga (CS)</Portuguese>
-                <Russian>БОВ (CS)</Russian>
-                <Ukrainian>БОР (CS)</Ukrainian>
-                <Korean>CWA (CS)</Korean>
-                <Spanish>Cargas Químicas (CS)</Spanish>
-                <Turkish>KSA (CS)</Turkish>
-                <French>AGC (Lacrymogène)</French>
-                <Polish>CWA (CS)</Polish>
-                <Chinesesimp>化学战剂（CS）</Chinesesimp>
-                <Japanese>CWA (CS)</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Chlorine_Shell_82mm">
-                <English>Chemical Payload Shell (Chlorine Gas)</English>
-                <Portuguese>Carga química (gás cloro)</Portuguese>
-                <Russian>Химический снаряд (хлор)</Russian>
-                <Ukrainian>Хімічний снаряд (хлор)</Ukrainian>
-                <Korean>화학 탄두 탄환 (염소 가스)</Korean>
-                <Spanish>Proyectil Químico (Gas Cloro)</Spanish>
-                <Turkish>Kimyasal Yüklü Mermi (Klor Gazı)</Turkish>
-                <French>Obus Chargé Chimiquement</French>
-                <Polish>Pocisk chemiczny (Chlor)</Polish>
-                <Chinesesimp>化学战剂弹（氯气）</Chinesesimp>
-                <Japanese>化学剤ペイロード弾(塩素ガス)</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Chlorine_Shell_82mm_Short">
-                <English>CWA (Chlorine)</English>
-                <Portuguese>Carga (Cloro)</Portuguese>
-                <Russian>БОВ (хлор)</Russian>
-                <Ukrainian>БОР (хлор)</Ukrainian>
-                <Korean>CWA (염소)</Korean>
-                <Spanish>Cargas Químicas (Gas Cloro)</Spanish>
-                <Turkish>KSA (Klor)</Turkish>
-                <French>AGC (Chlore)</French>
-                <Polish>CWA (Chlor)</Polish>
-                <Chinesesimp>化学战剂（氯气）</Chinesesimp>
-                <Japanese>CWA(塩素)</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Sarin_Shell_82mm">
-                <English>Chemical Payload Shell (Sarin Gas)</English>
-                <Portuguese>Carga química (gás Sarin)</Portuguese>
-                <Russian>Химический снаряд (зарин)</Russian>
-                <Ukrainian>Хімічний снаряд (зарин)</Ukrainian>
-                <Korean>화학 탄두 탄환 (사린 가스)</Korean>
-                <Spanish>Proyectil Químico (Gas Sarín)</Spanish>
-                <Turkish>Kimyasal Yüklü Mermi (Sarin Gazı)</Turkish>
-                <French>Obus Chargé Chimiquement</French>
-                <Polish>Pocisk chemiczny (Sarin)</Polish>
-                <Chinesesimp>化学战剂弹（沙林气体）</Chinesesimp>
-                <Japanese>化学剤ペイロード弾(サリンガス)</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Sarin_Shell_82mm_Short">
-                <English>CWA (Sarin)</English>
-                <Portuguese>Carga (Sarin)</Portuguese>
-                <Russian>БОВ (зарин)</Russian>
-                <Ukrainian>БОР (зарин)</Ukrainian>
-                <Korean>CWA (사린)</Korean>
-                <Spanish>Cargas Químicas (Gas Sarín)</Spanish>
-                <Turkish>KSA (Sarin)</Turkish>
-                <French>AGC (Sarin)</French>
-                <Polish>CWA (Sarin)</Polish>
-                <Chinesesimp>化学战剂（沙林）</Chinesesimp>
-                <Japanese>CWA(サリン)</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Lewisite_Shell_82mm">
-                <English>Chemical Payload Shell (Lewisite)</English>
-                <Portuguese>Carga química (Lewisita)</Portuguese>
-                <Russian>Химический снаряд (люизит)</Russian>
-                <Ukrainian>Хімічний снаряд (люїзит)</Ukrainian>
-                <Korean>화학 탄두 탄환 (루이사이트)</Korean>
-                <Spanish>Proyectil Químico (Lewisita)</Spanish>
-                <Turkish>Kimyasal Yüklü Mermi (Lewisit)</Turkish>
-                <French>Obus Chargé Chimiquement (Lewisite)</French>
-                <Polish>Pocisk chemiczny (Luizyt)</Polish>
-                <Chinesesimp>化学战剂弹（路易氏剂）</Chinesesimp>
-                <Japanese>化学剤ペイロード弾(ルイサイト)</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Lewisite_Shell_82mm_Short">
-                <English>CWA (Lewisite)</English>
-                <Portuguese>Carga (Lewisita)</Portuguese>
-                <Russian>БОВ (люизит)</Russian>
-                <Ukrainian>БОР (люїзит)</Ukrainian>
-                <Korean>CWA (루이사이트)</Korean>
-                <Spanish>Cargas Químicas (Lewisita)</Spanish>
-                <Turkish>KSA (Lewisit)</Turkish>
-                <French>AGC (Lewisite)</French>
-                <Polish>CWA (Luizyt)</Polish>
-                <Chinesesimp>化学战剂（路易氏剂）</Chinesesimp>
-                <Japanese>CWA(ルイサイト)</Japanese>
+                <Chinesesimp>[ACM] CBRN个人防护装备补给箱</Chinesesimp>
+                <Turkish>[ACM] CBRN KKD Malzeme Sandığı</Turkish>
+                <Ukrainian>[ACM] Ящик ЗІЗ ХБРЯ</Ukrainian>
             </Key>
         </Container>
         <Container name="// Wash Eyes Action //">
             <Key ID="STR_ACM_CBRN_WashEyes">
                 <English>Wash Eyes</English>
+                <French>Laver les yeux</French>
+                <Spanish>Lavar ojos</Spanish>
+                <Polish>Przemyj oczy</Polish>
                 <Portuguese>Lavar os olhos</Portuguese>
                 <Russian>Промыть глаза</Russian>
-                <Ukrainian>Промити очі</Ukrainian>
                 <Korean>눈 씻기</Korean>
-                <Spanish>Lavar ojos</Spanish>
-                <Turkish>Gözleri Yıka</Turkish>
-                <French>Laver les yeux</French>
-                <Polish>Przemyj oczy</Polish>
-                <Chinesesimp>冲洗眼睛</Chinesesimp>
                 <Japanese>目を洗浄</Japanese>
+                <Chinesesimp>冲洗眼睛</Chinesesimp>
+                <Turkish>Gözleri Yıka</Turkish>
+                <Ukrainian>Промити очі</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_WashEyesOf">
                 <English>Wash Eyes Of</English>
+                <French>Laver les yeux de</French>
+                <Spanish>Lavar los ojos de</Spanish>
+                <Polish>Przemyj oczy z</Polish>
                 <Portuguese>Lavar os olhos de</Portuguese>
                 <Russian>Промыть глаза у</Russian>
-                <Ukrainian>Промити очі у</Ukrainian>
                 <Korean>눈 씻기 대상</Korean>
-                <Spanish>Lavar los ojos de</Spanish>
-                <Turkish>Şunun Gözlerini Yıka</Turkish>
-                <French>Laver les yeux de</French>
-                <Polish>Przemyj oczy z</Polish>
-                <Chinesesimp>冲洗其眼睛</Chinesesimp>
                 <Japanese>目を洗浄する対象</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_WashEyes_Progress">
-                <English>Washing eyes with water...</English>
-                <Portuguese>Lavando os olhos com água...</Portuguese>
-                <Russian>Промывание глаз водой...</Russian>
-                <Ukrainian>Промивання очей водою...</Ukrainian>
-                <Korean>물로 눈 씻는 중...</Korean>
-                <Spanish>Lavando ojos con agua...</Spanish>
-                <Turkish>Gözler suyla yıkanıyor...</Turkish>
-                <French>Nettoyage de vos yeux avec de l'eau...</French>
-                <Polish>Przemywanie oczu wodą...</Polish>
-                <Chinesesimp>正在用水冲洗眼睛…</Chinesesimp>
-                <Japanese>水で目を洗浄中...</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_WashEyes_Complete">
-                <English>Washed eyes with water</English>
-                <Portuguese>Olhos lavados com água</Portuguese>
-                <Russian>Глаза промыты водой</Russian>
-                <Ukrainian>Очі промито водою</Ukrainian>
-                <Korean>물로 눈 씻음</Korean>
-                <Spanish>Ojos lavados con agua</Spanish>
-                <Turkish>Gözler suyla yıkandı</Turkish>
-                <French>Yeux lavés avec de l'eau</French>
-                <Polish>Oczy przemyte wodą</Polish>
-                <Chinesesimp>已用水冲洗眼睛</Chinesesimp>
-                <Japanese>水で目を洗浄した</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_WashEyes_Complete_Self">
-                <English>%1 washed your eyes with water</English>
-                <Portuguese>%1 lavou os seus olhos com água</Portuguese>
-                <Russian>%1 промыл вам глаза водой</Russian>
-                <Ukrainian>%1 промив вам очі водою</Ukrainian>
-                <Korean>%1이 당신의 눈을 물로 씻어줌</Korean>
-                <Spanish>%1 te lavó los ojos con agua</Spanish>
-                <Turkish>%1 gözlerini suyla yıkadı</Turkish>
-                <French>%1 nettoies vos yeux avec de l'eau</French>
-                <Polish>%1 przemył twoje oczy wodą</Polish>
-                <Chinesesimp>%1用水冲洗了你的眼睛</Chinesesimp>
-                <Japanese>%1 があなたの目を水で洗浄した</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_WashEyes_Complete_Other">
-                <English>Washed %1's eyes with water</English>
-                <Portuguese>Lavou os olhos de %1 com água</Portuguese>
-                <Russian>Глаза %1 промыты водой</Russian>
-                <Ukrainian>Очі %1 промито водою</Ukrainian>
-                <Korean>%1의 눈을 물로 씻음</Korean>
-                <Spanish>Lavaste los ojos de %1 con agua</Spanish>
-                <Turkish>%1’in gözleri suyla yıkandı</Turkish>
-                <French>Nettoyer les yeux de %1 avec de l'eau</French>
-                <Polish>Przemyto oczy %1 wodą</Polish>
-                <Chinesesimp>已用水冲洗%1的眼睛</Chinesesimp>
-                <Japanese>%1 の目を水で洗浄した</Japanese>
+                <Chinesesimp>冲洗其眼睛</Chinesesimp>
+                <Turkish>Şunun Gözlerini Yıka</Turkish>
+                <Ukrainian>Промити очі у</Ukrainian>
             </Key>
             <Key ID="STR_ACM_CBRN_WashEyes_ActionLog">
                 <English>%1 washed eyes with water</English>
+                <French>%1 laves ses yeux avec de l'eau</French>
+                <Spanish>%1 lavó los ojos con agua</Spanish>
+                <Polish>%1 przemył oczy wodą</Polish>
                 <Portuguese>%1 lavou os olhos com água</Portuguese>
                 <Russian>%1 промыл глаза водой</Russian>
-                <Ukrainian>%1 промив очі водою</Ukrainian>
                 <Korean>%1이 눈을 물로 씻음</Korean>
-                <Spanish>%1 lavó los ojos con agua</Spanish>
-                <Turkish>%1 gözleri suyla yıkadı</Turkish>
-                <French>%1 laves ses yeux avec de l'eau</French>
-                <Polish>%1 przemył oczy wodą</Polish>
-                <Chinesesimp>%1用水冲洗了眼睛</Chinesesimp>
                 <Japanese>%1 が目を水で洗浄した</Japanese>
+                <Chinesesimp>%1用水冲洗了眼睛</Chinesesimp>
+                <Turkish>%1 gözleri suyla yıkadı</Turkish>
+                <Ukrainian>%1 промив очі водою</Ukrainian>
             </Key>
-        </Container>
-        <Container name="// Gas Mask Actions //">
-            <Key ID="STR_ACM_CBRN_GasMask">
-                <English>Gas Mask</English>
-                <Portuguese>Máscara de gás</Portuguese>
-                <Russian>Противогаз</Russian>
-                <Ukrainian>Протигаз</Ukrainian>
-                <Korean>방독면</Korean>
-                <Spanish>Máscara de Gas</Spanish>
-                <Turkish>Gaz Maskesi</Turkish>
-                <French>Masque à Gaz</French>
-                <Polish>Maska przeciwgazowa</Polish>
-                <Chinesesimp>防毒面具</Chinesesimp>
-                <Japanese>ガスマスク</Japanese>
+            <Key ID="STR_ACM_CBRN_WashEyes_Complete">
+                <English>Washed eyes with water</English>
+                <French>Yeux lavés avec de l'eau</French>
+                <Spanish>Ojos lavados con agua</Spanish>
+                <Polish>Oczy przemyte wodą</Polish>
+                <Portuguese>Olhos lavados com água</Portuguese>
+                <Russian>Глаза промыты водой</Russian>
+                <Korean>물로 눈 씻음</Korean>
+                <Japanese>水で目を洗浄した</Japanese>
+                <Chinesesimp>已用水冲洗眼睛</Chinesesimp>
+                <Turkish>Gözler suyla yıkandı</Turkish>
+                <Ukrainian>Очі промито водою</Ukrainian>
             </Key>
-            <Key ID="STR_ACM_CBRN_GasMask_PutOn">
-                <English>Put On</English>
-                <Portuguese>Colocar</Portuguese>
-                <Russian>Надеть</Russian>
-                <Ukrainian>Надіти</Ukrainian>
-                <Korean>착용</Korean>
-                <Spanish>Poner</Spanish>
-                <Turkish>Tak</Turkish>
-                <French>Mettre</French>
-                <Polish>Załóż</Polish>
-                <Chinesesimp>戴上</Chinesesimp>
-                <Japanese>装着</Japanese>
+            <Key ID="STR_ACM_CBRN_WashEyes_Complete_Other">
+                <English>Washed %1's eyes with water</English>
+                <French>Nettoyer les yeux de %1 avec de l'eau</French>
+                <Spanish>Lavaste los ojos de %1 con agua</Spanish>
+                <Polish>Przemyto oczy %1 wodą</Polish>
+                <Portuguese>Lavou os olhos de %1 com água</Portuguese>
+                <Russian>Глаза %1 промыты водой</Russian>
+                <Korean>%1의 눈을 물로 씻음</Korean>
+                <Japanese>%1 の目を水で洗浄した</Japanese>
+                <Chinesesimp>已用水冲洗%1的眼睛</Chinesesimp>
+                <Turkish>%1’in gözleri suyla yıkandı</Turkish>
+                <Ukrainian>Очі %1 промито водою</Ukrainian>
             </Key>
-            <Key ID="STR_ACM_CBRN_GasMask_TakeOff">
-                <English>Take Off</English>
-                <Portuguese>Retirar</Portuguese>
-                <Russian>Снять</Russian>
-                <Ukrainian>Зняти</Ukrainian>
-                <Korean>제거</Korean>
-                <Spanish>Quitar</Spanish>
-                <Turkish>Çıkar</Turkish>
-                <French>Retirer</French>
-                <Polish>Zdejmij</Polish>
-                <Chinesesimp>摘下</Chinesesimp>
-                <Japanese>取り外す</Japanese>
+            <Key ID="STR_ACM_CBRN_WashEyes_Complete_Self">
+                <English>%1 washed your eyes with water</English>
+                <French>%1 nettoies vos yeux avec de l'eau</French>
+                <Spanish>%1 te lavó los ojos con agua</Spanish>
+                <Polish>%1 przemył twoje oczy wodą</Polish>
+                <Portuguese>%1 lavou os seus olhos com água</Portuguese>
+                <Russian>%1 промыл вам глаза водой</Russian>
+                <Korean>%1이 당신의 눈을 물로 씻어줌</Korean>
+                <Japanese>%1 があなたの目を水で洗浄した</Japanese>
+                <Chinesesimp>%1用水冲洗了你的眼睛</Chinesesimp>
+                <Turkish>%1 gözlerini suyla yıkadı</Turkish>
+                <Ukrainian>%1 промив вам очі водою</Ukrainian>
             </Key>
-            <Key ID="STR_ACM_CBRN_GasMask_ReplaceFilter">
-                <English>Replace Filter</English>
-                <Portuguese>Trocar filtro</Portuguese>
-                <Russian>Заменить фильтр</Russian>
-                <Ukrainian>Замінити фільтр</Ukrainian>
-                <Korean>필터 교체</Korean>
-                <Spanish>Reemplazar Filtro</Spanish>
-                <Turkish>Filtreyi Değiştir</Turkish>
-                <French>Remplacer le Filtre</French>
-                <Polish>Wymień filtr</Polish>
-                <Chinesesimp>替换滤芯</Chinesesimp>
-                <Japanese>フィルターを交換</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_GasMask_Donned">
-                <English>Donned gas mask</English>
-                <Portuguese>Máscara de gás colocada</Portuguese>
-                <Russian>Противогаз надет</Russian>
-                <Ukrainian>Протигаз надіто</Ukrainian>
-                <Korean>방독면 착용됨</Korean>
-                <Spanish>Máscara de gas colocada</Spanish>
-                <Turkish>Gaz maskesi takıldı</Turkish>
-                <French>Mettre son masque à gaz</French>
-                <Polish>Założono maskę</Polish>
-                <Chinesesimp>已戴上防毒面具</Chinesesimp>
-                <Japanese>ガスマスクを装着した</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_GasMask_Removed">
-                <English>Took off gas mask</English>
-                <Portuguese>Retirou a máscara de gás</Portuguese>
-                <Russian>Противогаз снят</Russian>
-                <Ukrainian>Протигаз знято</Ukrainian>
-                <Korean>방독면 제거됨</Korean>
-                <Spanish>Máscara de gas retirada</Spanish>
-                <Turkish>Gaz maskesi çıkarıldı</Turkish>
-                <French>Retirer son masque à gaz</French>
-                <Polish>Zdjęto maskę</Polish>
-                <Chinesesimp>已摘下防毒面具</Chinesesimp>
-                <Japanese>ガスマスクを取り外した</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_GasMask_DroppedFaceWear">
-                <English>Dropped facewear</English>
-                <Portuguese>Largou a proteção facial</Portuguese>
-                <Russian>Маска сброшена</Russian>
-                <Ukrainian>Маску скинуто</Ukrainian>
-                <Korean>페이스웨어 버림</Korean>
-                <Spanish>Accesorio facial tirado</Spanish>
-                <Turkish>Yüz ekipmanı yere bırakıldı</Turkish>
-                <French>Masque jeté</French>
-                <Polish>Zrzucono przedmioty z twarzy</Polish>
-                <Chinesesimp>已丢弃面部装备</Chinesesimp>
-                <Japanese>フェイスウェアを外した</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_GasMask_ReplaceFilter_Complete">
-                <English>Replaced gas mask filter</English>
-                <Portuguese>Trocou o filtro da máscara de gás</Portuguese>
-                <Russian>Фильтр противогаза заменён</Russian>
-                <Ukrainian>Фільтр протигаза замінено</Ukrainian>
-                <Korean>방독면 필터 교체됨</Korean>
-                <Spanish>El filtro de máscara de gas ha sido reemplazado</Spanish>
-                <Turkish>Gaz maskesi filtresi değiştirildi</Turkish>
-                <French>Le filtre du masque à gaz à été remplacé</French>
-                <Polish>Wymieniono filtr maski</Polish>
-                <Chinesesimp>已替换防毒面具滤芯</Chinesesimp>
-                <Japanese>ガスマスクのフィルターを交換した</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_GasMask_ReplaceFilter_Progress">
-                <English>Replacing gas mask filter...</English>
-                <Portuguese>Trocando filtroda máscara de gás...</Portuguese>
-                <Russian>Замена фильтра противогаза...</Russian>
-                <Ukrainian>Заміна фільтра протигаза...</Ukrainian>
-                <Korean>방독면 필터 교체 중...</Korean>
-                <Spanish>máscara</Spanish>
-                <Turkish>Gaz maskesi filtresi değiştiriliyor...</Turkish>
-                <French>Remplacement du  fitre du masque à gaz...</French>
-                <Polish>Wymiana fitlra maski...</Polish>
-                <Chinesesimp>正在替换防毒面具滤芯…</Chinesesimp>
-                <Japanese>ガスマスクのフィルターを交換中...</Japanese>
-            </Key>
-        </Container>
-        <Container name="// Chemical Detector Actions //">
-            <Key ID="STR_ACM_CBRN_ChemicalDetector">
-                <English>Chemical Detector</English>
-                <Portuguese>Detector químico</Portuguese>
-                <Russian>Химический детектор</Russian>
-                <Ukrainian>Хімічний детектор</Ukrainian>
-                <Korean>화학 탐지기</Korean>
-                <Spanish>Detector Químico</Spanish>
-                <Turkish>Kimyasal Dedektör</Turkish>
-                <French>Détecteur chimique</French>
-                <Polish>Detektor chemiczny</Polish>
-                <Chinesesimp>化学探测器</Chinesesimp>
-                <Japanese>化学剤検知器</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_ChemicalDetector_TurnOn">
-                <English>Turn On</English>
-                <Portuguese>Ligar</Portuguese>
-                <Russian>Включить</Russian>
-                <Ukrainian>Увімкнути</Ukrainian>
-                <Korean>켜기</Korean>
-                <Spanish>Encender</Spanish>
-                <Turkish>Aç</Turkish>
-                <French>Allumer</French>
-                <Polish>Załącz</Polish>
-                <Chinesesimp>打开</Chinesesimp>
-                <Japanese>オンにする</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_ChemicalDetector_TurnOff">
-                <English>Turn Off</English>
-                <Portuguese>Desligar</Portuguese>
-                <Russian>Выключить</Russian>
-                <Ukrainian>Вимкнути</Ukrainian>
-                <Korean>끄기</Korean>
-                <Spanish>Apagar</Spanish>
-                <Turkish>Kapat</Turkish>
-                <French>Éteindre</French>
-                <Polish>Wyłącz</Polish>
-                <Chinesesimp>关闭</Chinesesimp>
-                <Japanese>オフにする</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_ChemicalDetector_EnableAlarm">
-                <English>Enable Alarm</English>
-                <Portuguese>Habilitar alarme</Portuguese>
-                <Russian>Включить сигнализацию</Russian>
-                <Ukrainian>Увімкнути сигналізацію</Ukrainian>
-                <Korean>경보 활성화</Korean>
-                <Spanish>Habilitar Alarma</Spanish>
-                <Turkish>Alarmı Etkinleştir</Turkish>
-                <French>Activer l'alarme</French>
-                <Polish>Włącz alarm</Polish>
-                <Chinesesimp>启用警报</Chinesesimp>
-                <Japanese>アラームを有効にする</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_ChemicalDetector_DisableAlarm">
-                <English>Disable Alarm</English>
-                <Portuguese>Desabilitar alarme</Portuguese>
-                <Russian>Выключить сигнализацию</Russian>
-                <Ukrainian>Вимкнути сигналізацію</Ukrainian>
-                <Korean>경보 비활성화</Korean>
-                <Spanish>Deshabilitar Alarma</Spanish>
-                <Turkish>Alarmı Devre Dışı Bırak</Turkish>
-                <French>Désactiver l'alarme</French>
-                <Polish>Wyłącz alarm</Polish>
-                <Chinesesimp>禁用警报</Chinesesimp>
-                <Japanese>アラームを無効にする</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_ChemicalDetector_Reset">
-                <English>Reset</English>
-                <Portuguese>Reiniciar</Portuguese>
-                <Russian>Сброс</Russian>
-                <Ukrainian>Скидання</Ukrainian>
-                <Korean>리셋</Korean>
-                <Spanish>Reiniciar</Spanish>
-                <Turkish>Sıfırla</Turkish>
-                <French>Réinitialisation</French>
-                <Polish>Resetuj</Polish>
-                <Chinesesimp>重置</Chinesesimp>
-                <Japanese>リセット</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_ChemicalDetector_TurnedOn">
-                <English>Chemical detector turned on</English>
-                <Portuguese>Detector químico ligado</Portuguese>
-                <Russian>Химический детектор включён</Russian>
-                <Ukrainian>Хімічний детектор увімкнено</Ukrainian>
-                <Korean>화학 탐지기 켜짐</Korean>
-                <Spanish>Detector químico encendido</Spanish>
-                <Turkish>Kimyasal dedektör açıldı</Turkish>
-                <French>Le détecteur chimique a été allumé</French>
-                <Polish>Detektor chemiczny załączony</Polish>
-                <Chinesesimp>化学探测器已打开</Chinesesimp>
-                <Japanese>化学剤検知器の電源を入れた</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_ChemicalDetector_TurnedOff">
-                <English>Chemical detector turned off</English>
-                <Portuguese>Detector químico desligado</Portuguese>
-                <Russian>Химический детектор выключен</Russian>
-                <Ukrainian>Хімічний детектор вимкнено</Ukrainian>
-                <Korean>화학 탐지기 꺼짐</Korean>
-                <Spanish>Detector químico apagado</Spanish>
-                <Turkish>Kimyasal dedektör kapatıldı</Turkish>
-                <French>Le détecteur chimique a été éteint</French>
-                <Polish>Detektor chemiczny wyłączony</Polish>
-                <Chinesesimp>化学探测器已关闭</Chinesesimp>
-                <Japanese>化学剤検知器の電源を切った</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_ChemicalDetector_AlarmEnabled">
-                <English>Chemical detector alarm enabled</English>
-                <Portuguese>Alarme do detector químico habilitado</Portuguese>
-                <Russian>Сигнализация химического детектора включена</Russian>
-                <Ukrainian>Сигналізацію хімічного детектора увімкнено</Ukrainian>
-                <Korean>화학 탐지기 경보 활성화됨</Korean>
-                <Spanish>Alarma del detector habilitada</Spanish>
-                <Turkish>Kimyasal dedektör alarmı etkinleştirildi</Turkish>
-                <French>l'alarme du détecteur chimique à été activé</French>
-                <Polish>Alarm detektora załączony</Polish>
-                <Chinesesimp>化学探测器已启用</Chinesesimp>
-                <Japanese>化学剤検知器の警報を有効化した</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_ChemicalDetector_AlarmDisabled">
-                <English>Chemical detector alarm disabled</English>
-                <Portuguese>Alarme do detector químico desabilitado</Portuguese>
-                <Russian>Сигнализация химического детектора выключена</Russian>
-                <Ukrainian>Сигналізацію хімічного детектора вимкнено</Ukrainian>
-                <Korean>화학 탐지기 경보 비활성화됨</Korean>
-                <Spanish>Alarma del detector deshabilitada</Spanish>
-                <Turkish>Kimyasal dedektör alarmı devre dışı bırakıldı</Turkish>
-                <French>L'alarme du détecteur chimique a été désactivé</French>
-                <Polish>Alarm detektora wyłączony</Polish>
-                <Chinesesimp>化学探测器已禁用</Chinesesimp>
-                <Japanese>化学剤検知器の警報を無効化した</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_ChemicalDetector_WasReset">
-                <English>Chemical detector has been reset</English>
-                <Portuguese>Alarme do detector químico foi reiniciado</Portuguese>
-                <Russian>Химический детектор сброшен</Russian>
-                <Ukrainian>Хімічний детектор скинуто</Ukrainian>
-                <Korean>화학 탐지기 리셋됨</Korean>
-                <Spanish>El detector químico ha sido reiniciado</Spanish>
-                <Turkish>Kimyasal dedektör sıfırlandı</Turkish>
-                <French>Le détecteur chimique a été réinitialisé</French>
-                <Polish>Zresetowano detektor chemiczny</Polish>
-                <Chinesesimp>化学探测器已重置</Chinesesimp>
-                <Japanese>化学剤検知器をリセットした</Japanese>
-            </Key>
-        </Container>
-        <Container name="// Module Generic //">
-            <Key ID="STR_ACM_CBRN_Module_Generic_HazardType">
-                <English>Hazard Type</English>
-                <Portuguese>Tipo de risco</Portuguese>
-                <Russian>Тип угрозы</Russian>
-                <Ukrainian>Тип загрози</Ukrainian>
-                <Korean>위험 유형</Korean>
-                <Spanish>Tipo de Peligro</Spanish>
-                <Turkish>Tehlike Türü</Turkish>
-                <French>Type de Contamination</French>
-                <Polish>Typ zagrożenia</Polish>
-                <Chinesesimp>危害类型</Chinesesimp>
-                <Japanese>危険物質の種類</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_Generic_ZoneRadius">
-                <English>Zone Radius</English>
-                <Portuguese>Zona de alcance</Portuguese>
-                <Russian>Радиус зоны</Russian>
-                <Ukrainian>Радіус зони</Ukrainian>
-                <Korean>영역 반경</Korean>
-                <Spanish>Radio de la Zona</Spanish>
-                <Turkish>Bölge Yarıçapı</Turkish>
-                <French>Rayon de zone</French>
-                <Polish>Promień strefy</Polish>
-                <Chinesesimp>区域半径</Chinesesimp>
-                <Japanese>汚染区域の半径</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_Generic_EffectTime">
-                <English>Effect Time</English>
-                <Portuguese>Tempo de efeito</Portuguese>
-                <Russian>Время действия</Russian>
-                <Ukrainian>Час дії</Ukrainian>
-                <Korean>효과 시간</Korean>
-                <Spanish>Tiempo de Efecto</Spanish>
-                <Turkish>Etki Süresi</Turkish>
-                <French>Temps de l'effet</French>
-                <Polish>Czas trwania efektu</Polish>
-                <Chinesesimp>作用时间</Chinesesimp>
-                <Japanese>効果時間</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_Generic_EffectTime_Tooltip">
-                <English>Sets time in minutes after which hazard zone will remove itself, will last forever if 0</English>
-                <Portuguese>Define o tempo, em minutos, após o qual a zona de perigo se removerá, durará para sempre se for 0</Portuguese>
-                <Russian>Задаёт время в минутах, после которого зона угрозы исчезнет; если 0 — бесконечно</Russian>
-                <Ukrainian>Визначає час у хвилинах, після якого зона загрози зникне; якщо 0 — безстроково</Ukrainian>
-                <Korean>위험 영역이 자동으로 제거될 시간(분) 설정, 0이면 지속</Korean>
-                <Spanish>Define el tiempo en minutos tras el cual la zona de peligro se eliminará; durará para siempre si es 0.</Spanish>
-                <Turkish>Tehlike bölgesinin kaç dakika sonra kaldırılacağını ayarlar, 0 ise süresiz kalır</Turkish>
-                <French>Définit le temps en minutes après quoi la zone de contamination se supprimera, durera éternellement si 0</French>
-                <Polish>Ustawia czas w minutach po którym strefa zagrożenia się usunie, przy 0 efekt będzie trwał wiecznie</Polish>
-                <Chinesesimp>设置危害区域自动移除前的时间（分钟），设置为0则永久存在</Chinesesimp>
-                <Japanese>危険区域が自動的に消滅するまでの時間を分単位で設定する。0の場合は永久に残る</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_Generic_AttachToObject">
-                <English>Attach To Object</English>
-                <Portuguese>Atrelar ao objeto</Portuguese>
-                <Russian>Привязать к объекту</Russian>
-                <Ukrainian>Привʼязати до обʼєкта</Ukrainian>
-                <Korean>객체에 부착</Korean>
-                <Spanish>Poner en objeto</Spanish>
-                <Turkish>Nesneye Bağla</Turkish>
-                <French>Attacher à l'objet</French>
-                <Polish>Podłącz do obiektu</Polish>
-                <Chinesesimp>附加到对象</Chinesesimp>
-                <Japanese>オブジェクトに取り付ける</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_Generic_AttachToObject_TooltipEden">
-                <English>Attaches hazard zone to synchronized object</English>
-                <Portuguese>Anexa a zona de perigo ao objeto sincronizado</Portuguese>
-                <Russian>Привязывает зону угрозы к синхронизированному объекту</Russian>
-                <Ukrainian>Привʼязує зону загрози до синхронізованого обʼєкта</Ukrainian>
-                <Korean>동기화 객체에 위험 영역 부착</Korean>
-                <Spanish>Adjunta la zona de peligro al objeto sincronizado.</Spanish>
-                <Turkish>Tehlike bölgesini senkronize nesneye bağlar</Turkish>
-                <French>Attache la zone de danger à l'objet syncronisé</French>
-                <Polish>Podłącza strefe zagrożenia do schynchronizowanego obiektu</Polish>
-                <Chinesesimp>将危害区域附加到同步对象</Chinesesimp>
-                <Japanese>危険区域を同期したオブジェクトにアタッチする</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_Generic_ShowMist">
-                <English>Show Mist</English>
-                <Portuguese>Mostrar névoa</Portuguese>
-                <Russian>Показывать туман</Russian>
-                <Ukrainian>Показувати туман</Ukrainian>
-                <Korean>안개 표시</Korean>
-                <Spanish>Mostrar Niebla</Spanish>
-                <Turkish>Sis Efektini Göster</Turkish>
-                <French>Montrer la brume</French>
-                <Polish>Pokaż mgłę</Polish>
-                <Chinesesimp>显示雾气</Chinesesimp>
-                <Japanese>霧の表示</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_Generic_ShowMist_Tooltip">
-                <English>Show mist effect over hazard radius</English>
-                <Portuguese>Mostrar o efeito de névoa no raio de perigo</Portuguese>
-                <Russian>Показывать туман над зоной угрозы</Russian>
-                <Ukrainian>Показувати туман над зоною загрози</Ukrainian>
-                <Korean>위험 반경에 안개 효과 표시</Korean>
-                <Spanish>Muestra el efecto de niebla sobre el radio de peligro.</Spanish>
-                <Turkish>Tehlike yarıçapı üzerinde sis efektini göster</Turkish>
-                <French>Montrer des effets brumeux sur la zone de contamination</French>
-                <Polish>Pokaż mgłę w strefie zagrożenia</Polish>
-                <Chinesesimp>在危害区域半径内显示雾气效果</Chinesesimp>
-                <Japanese>危険区域の半径内にミスト効果を表示する</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_Generic_AffectAI">
-                <English>Affect AI</English>
-                <Portuguese>Afeta IA</Portuguese>
-                <Russian>Воздействие на ИИ</Russian>
-                <Ukrainian>Вплив на ШІ</Ukrainian>
-                <Korean>AI 영향</Korean>
-                <Spanish>Afectar a la IA</Spanish>
-                <Turkish>AI’yı Etkile</Turkish>
-                <French>IA affecté</French>
-                <Polish>Wpływa na AI</Polish>
-                <Chinesesimp>影响AI</Chinesesimp>
-                <Japanese>AIに影響する</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_Generic_Error_AddonDisabled">
-                <English>CBRN Addon must be enabled</English>
-                <Russian>Необходимо включить модуль ХБРЯ</Russian>
-                <Ukrainian>Потрібно увімкнути модуль ХБРЯ</Ukrainian>
-                <Korean>CBRN 애드온 활성화 필요</Korean>
-                <Spanish>El Addon CBRN debe estar habilitado</Spanish>
-                <Turkish>CBRN eklentisi etkin olmalıdır</Turkish>
-                <French>L'Addon NRBC doit être activé</French>
-                <Polish>Moduł CBRN musi być załączony</Polish>
-                <Chinesesimp>CBRN插件必须启用</Chinesesimp>
-                <Japanese>CBRNアドオンを有効化する必要がある</Japanese>
-                <Portuguese>Addon de QBRN deve ser habilitado</Portuguese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_Generic_Error_SelectObject">
-                <English>Must select object</English>
-                <Portuguese>Deve selecionar um objeto</Portuguese>
-                <Russian>Нужно выбрать объект</Russian>
-                <Ukrainian>Потрібно вибрати обʼєкт</Ukrainian>
-                <Korean>객체 선택 필요</Korean>
-                <Spanish>Debe seleccionar un objeto</Spanish>
-                <Turkish>Bir nesne seçilmelidir</Turkish>
-                <French>Un objet doit être sélectionné</French>
-                <Polish>Trzeba wybrać obiekt</Polish>
-                <Chinesesimp>必须选择对象</Chinesesimp>
-                <Japanese>オブジェクトを選択する必要がある</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_Generic_Error_NotDestroyed">
-                <English>Object must not be destroyed</English>
-                <Portuguese>O objeto não pode estar destruído</Portuguese>
-                <Russian>Объект не должен быть уничтожен</Russian>
-                <Ukrainian>Обʼєкт не має бути знищений</Ukrainian>
-                <Korean>객체가 파괴되지 않아야 함</Korean>
-                <Spanish>El objeto no debe estar destruido</Spanish>
-                <Turkish>Nesne yok edilmemiş olmalıdır</Turkish>
-                <French>L'objet ne doit pas être détruit</French>
-                <Polish>Obiekt nie może być zniszczony</Polish>
-                <Chinesesimp>对象不能被摧毁</Chinesesimp>
-                <Japanese>オブジェクトは破壊されていてはならない</Japanese>
-            </Key>
-        </Container>
-        <Container name="// Create Hazard Zone Module //">
-            <Key ID="STR_ACM_CBRN_Module_HazardZone">
-                <English>Hazard Zone</English>
-                <Russian>Опасная зона</Russian>
-                <Ukrainian>Небезпечна зона</Ukrainian>
-                <Korean>위험 영역</Korean>
-                <Spanish>Zona de Peligro</Spanish>
-                <Turkish>Tehlike Bölgesi</Turkish>
-                <French>Zone contaminé</French>
-                <Polish>Strefa zagrożenia</Polish>
-                <Chinesesimp>危害区域</Chinesesimp>
-                <Japanese>危険区域</Japanese>
-                <Portuguese>Zona de risco</Portuguese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_CreateHazardZone">
-                <English>Create Hazard Zone</English>
-                <Portuguese>Criar zona de risco</Portuguese>
-                <Russian>Создать зону угрозы</Russian>
-                <Ukrainian>Створити зону загрози</Ukrainian>
-                <Korean>위험 영역 생성</Korean>
-                <Spanish>Crear Zona de Peligro</Spanish>
-                <Turkish>Tehlike Bölgesi Oluştur</Turkish>
-                <French>Créer une zone contaminé</French>
-                <Polish>Stwórz strefę zagrożenia</Polish>
-                <Chinesesimp>创建危害区域</Chinesesimp>
-                <Japanese>危険区域を作成</Japanese>
-            </Key>
-        </Container>
-        <Container name="// Create Chemical Device Module //">
-            <Key ID="STR_ACM_CBRN_Module_ChemicalDevice">
-                <English>Chemical Device</English>
-                <Russian>Химическое устройство</Russian>
-                <Ukrainian>Хімічний пристрій</Ukrainian>
-                <Korean>화학 장치</Korean>
-                <Spanish>Dispositivo Químico</Spanish>
-                <Turkish>Kimyasal Cihaz</Turkish>
-                <French>Dispositif chimique</French>
-                <Polish>Urządzenie chemiczne</Polish>
-                <Chinesesimp>化学装置</Chinesesimp>
-                <Japanese>化学剤装置</Japanese>
-                <Portuguese>Dispositivo químico</Portuguese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice">
-                <English>Create Chemical Device</English>
-                <Portuguese>Criar dispositivo químico</Portuguese>
-                <Russian>Создать химическое устройство</Russian>
-                <Ukrainian>Створити хімічний пристрій</Ukrainian>
-                <Korean>화학 장치 생성</Korean>
-                <Spanish>Crear Dispositivo Químico</Spanish>
-                <Turkish>Kimyasal Cihaz Oluştur</Turkish>
-                <French>Créer un dispositif chimique</French>
-                <Polish>Stwórz urządzenie chemiczne</Polish>
-                <Chinesesimp>创建化学装置</Chinesesimp>
-                <Japanese>化学剤装置を作成</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_PermanentHazard">
-                <English>Permanent Hazard</English>
-                <Portuguese>Risco permanente</Portuguese>
-                <Russian>Постоянная угроза</Russian>
-                <Ukrainian>Постійна загроза</Ukrainian>
-                <Korean>영구 위험</Korean>
-                <Spanish>Peligro Permanente</Spanish>
-                <Turkish>Kalıcı Tehlike</Turkish>
-                <French>Contamination Permanante</French>
-                <Polish>Stałe zagrożenie</Polish>
-                <Chinesesimp>永久性危害</Chinesesimp>
-                <Japanese>永続する危険区域</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_PermanentHazard_Tooltip">
-                <English>Sets whether the created hazard will not dissipate after activation</English>
-                <Portuguese>Define se o perigo criado não se dissipará após a ativação</Portuguese>
-                <Russian>Определяет, будет ли созданная угроза сохраняться после активации</Russian>
-                <Ukrainian>Визначає, чи буде створена загроза зберігатися після активації</Ukrainian>
-                <Korean>생성된 위험이 활성화 후 사라지지 않도록 설정</Korean>
-                <Spanish>Define si el peligro creado no se disipará tras activación.</Spanish>
-                <Turkish>Oluşturulan tehlikenin etkinleştirildikten sonra dağılmayıp dağılmayacağını ayarlar</Turkish>
-                <French>Défini si la contamination crée ne va pas se dissiper après activation</French>
-                <Polish>Definiuje czy stworzone zagrożenie nie zniknie po czasie</Polish>
-                <Chinesesimp>设置创建的危害在激活后是否会永久存在</Chinesesimp>
-                <Japanese>作成した危険区域が発動後に消散しないかどうかを設定する</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_CloudSize">
-                <English>Explosion Cloud Size</English>
-                <Portuguese>Tamanho da nuvem de explosão</Portuguese>
-                <Russian>Размер облака взрыва</Russian>
-                <Ukrainian>Розмір хмари вибуху</Ukrainian>
-                <Korean>폭발 구름 크기</Korean>
-                <Spanish>Tamaño de la Nube de Explosión</Spanish>
-                <Turkish>Patlama Bulutu Boyutu</Turkish>
-                <French>Taille du nuage d'explosion</French>
-                <Polish>Rozmiar chmury wybuchu</Polish>
-                <Chinesesimp>爆炸云团尺寸</Chinesesimp>
-                <Japanese>爆発雲の大きさ</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_CloudSize_None">
-                <English>None</English>
-                <Portuguese>Nenhum</Portuguese>
-                <Russian>Нет</Russian>
-                <Ukrainian>Немає</Ukrainian>
-                <Korean>없음</Korean>
-                <Spanish>Ninguno</Spanish>
-                <Turkish>Yok</Turkish>
-                <French>Aucun</French>
-                <Polish>Brak</Polish>
-                <Chinesesimp>无</Chinesesimp>
-                <Japanese>None</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_CloudSize_Small">
-                <English>Small</English>
-                <Portuguese>Pequeno</Portuguese>
-                <Russian>Малый</Russian>
-                <Ukrainian>Малий</Ukrainian>
-                <Korean>작음</Korean>
-                <Spanish>Pequeño</Spanish>
-                <Turkish>Küçük</Turkish>
-                <French>Petit</French>
-                <Polish>Małe</Polish>
-                <Chinesesimp>小</Chinesesimp>
-                <Japanese>小さい</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_Module_CreateChemicalDevice_CloudSize_Large">
-                <English>Large</English>
-                <Portuguese>Grande</Portuguese>
-                <Russian>Большой</Russian>
-                <Ukrainian>Великий</Ukrainian>
-                <Korean>큼</Korean>
-                <Spanish>Grande</Spanish>
-                <Turkish>Büyük</Turkish>
-                <French>Large</French>
-                <Polish>Duże</Polish>
-                <Chinesesimp>大</Chinesesimp>
-                <Japanese>大きい</Japanese>
-            </Key>
-        </Container>
-        <Container name="// GUI //">
-            <Key ID="STR_ACM_CBRN_GUI_SkinIrritation">
-                <English>Skin Irritation</English>
-                <Portuguese>Irritação da pele</Portuguese>
-                <Russian>Раздражение кожи</Russian>
-                <Ukrainian>Подразнення шкіри</Ukrainian>
-                <Korean>피부 자극</Korean>
-                <Spanish>Irritación Cutánea</Spanish>
-                <Turkish>Cilt Tahrişi</Turkish>
-                <French>Irritation de la peau</French>
-                <Polish>Podrażnienie skóry</Polish>
-                <Chinesesimp>皮肤刺激</Chinesesimp>
-                <Japanese>皮膚刺激</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_GUI_Slight">
-                <English>Slight</English>
-                <Portuguese>Leve</Portuguese>
-                <Russian>Лёгкое</Russian>
-                <Ukrainian>Легке</Ukrainian>
-                <Korean>경미</Korean>
-                <Spanish>Leve</Spanish>
-                <Turkish>Hafif</Turkish>
-                <French>Léger</French>
-                <Polish>Lekkie</Polish>
-                <Chinesesimp>轻度</Chinesesimp>
-                <Japanese>軽度</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_GUI_Moderate">
-                <English>Moderate</English>
-                <Portuguese>Moderado</Portuguese>
-                <Russian>Умеренное</Russian>
-                <Ukrainian>Помірне</Ukrainian>
-                <Korean>중등도</Korean>
-                <Spanish>Moderada</Spanish>
-                <Turkish>Orta</Turkish>
-                <French>Modéré</French>
-                <Polish>Umiarkowane</Polish>
-                <Chinesesimp>中度</Chinesesimp>
-                <Japanese>中等度</Japanese>
-            </Key>
-            <Key ID="STR_ACM_CBRN_GUI_Severe">
-                <English>Severe</English>
-                <Portuguese>Grave</Portuguese>
-                <Russian>Сильное</Russian>
-                <Ukrainian>Сильне</Ukrainian>
-                <Korean>심함</Korean>
-                <Spanish>Severa</Spanish>
-                <Turkish>Şiddetli</Turkish>
-                <French>Sévère</French>
-                <Polish>Ciężkie</Polish>
-                <Chinesesimp>重度</Chinesesimp>
-                <Japanese>重度</Japanese>
+            <Key ID="STR_ACM_CBRN_WashEyes_Progress">
+                <English>Washing eyes with water...</English>
+                <French>Nettoyage de vos yeux avec de l'eau...</French>
+                <Spanish>Lavando ojos con agua...</Spanish>
+                <Polish>Przemywanie oczu wodą...</Polish>
+                <Portuguese>Lavando os olhos com água...</Portuguese>
+                <Russian>Промывание глаз водой...</Russian>
+                <Korean>물로 눈 씻는 중...</Korean>
+                <Japanese>水で目を洗浄中...</Japanese>
+                <Chinesesimp>正在用水冲洗眼睛…</Chinesesimp>
+                <Turkish>Gözler suyla yıkanıyor...</Turkish>
+                <Ukrainian>Промивання очей водою...</Ukrainian>
             </Key>
         </Container>
     </Package>

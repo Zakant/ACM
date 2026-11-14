@@ -4,23 +4,23 @@
         <Container name="// Full Heal Facility //">
             <Key ID="STR_ACM_Mission_FullHealFacility_Action">
                 <English>Full Heal</English>
-                <Spanish>Curar al completo</Spanish>
-                <Turkish>Tam İyileştirme</Turkish>
                 <French>Soigner compètement</French>
-                <Korean>완전 치료</Korean>
+                <Spanish>Curar al completo</Spanish>
                 <Polish>Pełne leczenie</Polish>
-                <Chinesesimp>完全治愈</Chinesesimp>
                 <Portuguese>Cura completa</Portuguese>
+                <Korean>완전 치료</Korean>
+                <Chinesesimp>完全治愈</Chinesesimp>
+                <Turkish>Tam İyileştirme</Turkish>
             </Key>
             <Key ID="STR_ACM_Mission_FullHealFacility_Module">
                 <English>Full Heal Facility</English>
-                <Spanish>Edificio de cura completa</Spanish>
-                <Turkish>Tam İyileştirme Tesisi</Turkish>
                 <French>Structure de Soin complet</French>
-                <Korean>완전 치료 시설</Korean>
+                <Spanish>Edificio de cura completa</Spanish>
                 <Polish>Placówka pełnego leczenia</Polish>
-                <Chinesesimp>完全治愈设施</Chinesesimp>
                 <Portuguese>Instalação de cura completa</Portuguese>
+                <Korean>완전 치료 시설</Korean>
+                <Chinesesimp>完全治愈设施</Chinesesimp>
+                <Turkish>Tam İyileştirme Tesisi</Turkish>
             </Key>
         </Container>
     </Package>
