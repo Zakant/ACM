@@ -123,4 +123,7 @@ GVAR(HazardType_Array) = [];
     
     ["CAManBase", "GetInMan", LINKFUNC(handleVehicleDoorOpen)] call CBA_fnc_addClassEventHandler;
     ["CAManBase", "GetOutMan", LINKFUNC(handleVehicleDoorOpen)] call CBA_fnc_addClassEventHandler;
+
+    // Trigger the breathing start once to catch players spawning with masks.
+    [player] call FUNC(breathingStart);
 }] call CBA_fnc_addEventHandler;
