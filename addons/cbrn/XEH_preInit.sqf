@@ -51,13 +51,21 @@ PREP_RECOMPILE_END;
     [LLSTRING(SETTING_gasMaskSoundVolume), LLSTRING(SETTING_gasMaskSoundVolume_Desc)],
     [ACM_SETTINGS_CATEGORY, ""],
     [0, 2, 1, 1],
-    2,
+    0,
     {
         player setVariable [QGVAR(gasMaskSoundVolume), _this, true];
     },
     false
 ] call CBA_fnc_addSetting;
 
+[
+    QGVAR(gasMaskDutyFactor),
+    "SLIDER",
+    [LSTRING(SETTING_gasmaskDutyFactor), LSTRING(SETTING_gasmaskDutyFactor_Desc)],
+    [ACM_SETTINGS_CATEGORY, ""],
+    [0, 10, 1.5, 2],
+    1
+] call CBA_fnc_addSetting;
 
 // Vehicle List
 

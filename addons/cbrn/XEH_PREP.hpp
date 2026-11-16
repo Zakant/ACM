@@ -38,5 +38,6 @@ PREP(showRadius);
 PREP(spawnChemicalDetonationEffect);
 PREP(spawnChemicalMist);
 PREP(takeOffGasMask);
+PREP(updateDutyFactor);
 PREP(updateExposureEffects);
 PREP(washEyes);
