@@ -71,8 +71,8 @@ GVAR(HazardType_Array) = [];
     }, QUOTE(ADDON)] call ACEFUNC(common,addSwayFactor);
 
     GVAR(PPE_List) = createHashMapFromArray [
-        ["gasmask", ["G_RegulatorMask_F","G_AirPurifyingRespirator_01_F","G_AirPurifyingRespirator_02_black_F","G_AirPurifyingRespirator_02_olive_F","G_AirPurifyingRespirator_02_sand_F"]],
-        ["suit", ["U_C_CBRN_Suit_01_Blue_F","U_B_CBRN_Suit_01_MTP_F","U_B_CBRN_Suit_01_Tropic_F","U_C_CBRN_Suit_01_White_F","U_B_CBRN_Suit_01_Wdl_F","U_I_CBRN_Suit_01_AAF_F","U_I_E_CBRN_Suit_01_EAF_F"]],
+        ["gasmask", ["G_AirPurifyingRespirator_02_sand_F","G_AirPurifyingRespirator_01_F","JCA_G_AirPurifyingRespirator_03_black_clear_F","JCA_G_AirPurifyingRespirator_03_black_tinted_F","JCA_G_AirPurifyingRespirator_03_olive_clear_F","JCA_G_AirPurifyingRespirator_03_olive_tinted_F","JCA_G_AirPurifyingRespirator_03_sand_clear_F","JCA_G_AirPurifyingRespirator_03_sand_tinted_F","JCA_G_AirPurifyingRespirator_04_black_clear_F","JCA_G_AirPurifyingRespirator_04_black_tinted_F","JCA_G_AirPurifyingRespirator_04_olive_clear_F","JCA_G_AirPurifyingRespirator_04_olive_tinted_F","JCA_G_AirPurifyingRespirator_04_sand_clear_F","JCA_G_AirPurifyingRespirator_04_sand_tinted_F","G_AirPurifyingRespirator_02_black_F","G_AirPurifyingRespirator_02_olive_F"]],
+        ["suit", ["U_C_CBRN_Suit_01_Blue_F","U_B_CBRN_Suit_01_MTP_F","U_B_CBRN_Suit_01_Tropic_F","U_C_CBRN_Suit_01_White_F","U_B_CBRN_Suit_01_Wdl_F","U_I_CBRN_Suit_01_AAF_F","U_I_E_CBRN_Suit_01_EAF_F","JCA_U_NBCD_Suit_01_black_F","JCA_U_NBCD_Suit_01_hood_black_F","JCA_U_NBCD_Suit_01_olive_F","JCA_U_NBCD_Suit_01_hood_olive_F","JCA_U_NBCD_Suit_01_sand_F","JCA_U_NBCD_Suit_01_hood_sand_F"]],
         ["goggles", ["G_Combat", "G_Combat_Goggles_tna_F","G_Lowprofile","G_Balaclava_combat"]],
         ["mask_goggles", ["G_Balaclava_TI_G_blk_F","G_Balaclava_TI_G_tna_F"]],
         ["mask", ["G_Respirator_blue_F","G_Respirator_white_F","G_Respirator_yellow_F"]],
