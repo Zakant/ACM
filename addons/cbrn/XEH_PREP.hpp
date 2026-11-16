@@ -1,4 +1,6 @@
 PREP(addWaterSourceActions);
+PREP(breathingStart);
+PREP(breathingPlay);
 PREP(canPutOnGasMask);
 PREP(canReplaceFilter);
 PREP(canTakeOffGasMask);

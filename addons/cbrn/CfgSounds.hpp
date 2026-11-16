@@ -24,4 +24,40 @@ class CfgSounds {
         name = "ACM_CBRN_Inhale_2";
         sound[] = {QPATHTO_R(sound\inhale2.wav), "db+16", 1};
     };
+
+    class ACM_CBRN_mask_breath_1 {
+        name = "ACM_CBRN_mask_breath_1";
+        sound[] =
+        {
+            QPATHTO_R(sound\breath1.ogg),
+            2,
+            1.0,
+            10
+        };
+        titles[] = {};
+    };
+
+    class ACM_CBRN_mask_breath_2 {
+        name = "ACM_CBRN_mask_breath_2";
+        sound[] =
+        {
+            QPATHTO_R(sound\breath2.ogg),
+            2,
+            1.0,
+            10
+        };
+        titles[] = {};
+    };
+
+    class ACM_CBRN_mask_breath_heavy {
+        name = "ACM_CBRN_mask_breath_heavy";
+        sound[] =
+        {
+            QPATHTO_R(sound\heavyBreath.ogg),
+            2,
+            1.0,
+            10
+        };
+        titles[] = {};
+    };
 };

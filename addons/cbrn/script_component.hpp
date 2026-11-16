@@ -2,7 +2,7 @@
 #define COMPONENT_BEAUTIFIED CBRN
 #include "\x\ACM\addons\main\script_mod.hpp"
 
-// #define DEBUG_MODE_FULL
+// #define DEBUG_ENABLED_CBRN
 // #define DISABLE_COMPILE_CACHE
 
 #ifdef DEBUG_ENABLED_CBRN
