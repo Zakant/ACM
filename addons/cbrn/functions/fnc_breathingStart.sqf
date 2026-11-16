@@ -29,7 +29,7 @@ if !([_unit] call FUNC(isWearingGasMask)) exitWith {};
 
 // Start breathing loop.
 [
-    FUNC(breathingPlay),
+    LINKFUNC(breathingPlay),
     [_unit, _generation],
     0
 ] call CBA_fnc_waitAndExecute;
