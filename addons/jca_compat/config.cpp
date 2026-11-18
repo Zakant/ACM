@@ -10,7 +10,6 @@ class CfgPatches {
         skipWhenMissingDependencies = 1;
         author = "Zakant";
         authors[] = {"Zakant"};
-        url = ECSTRING(main,URL);
         VERSION_CONFIG;
     };
 };
