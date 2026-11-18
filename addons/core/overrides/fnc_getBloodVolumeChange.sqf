@@ -253,7 +253,7 @@ if (_unit getVariable [QEGVAR(circulation,IV_Bags_Active), false]) then {
         _fluidBags set [_targetBodyPart, _fluidBagsBodyPart];
     } forEach _fluidBags;
 
-    if (count _updateCountBodyPartArray > 0) then {
+    if (_updateCountBodyPartArray isNotEqualTo []) then {
         _updateCountBodyPartArray arrayIntersect _updateCountBodyPartArray;
         {
             private _targetBodyPart = _x;

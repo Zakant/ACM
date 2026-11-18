@@ -37,7 +37,7 @@ private _containerString = ["uniform", "vest", "backpack"];
         };
     } forEach _mags;
 
-    if (count _targetMags > 0) exitWith {
+    if (_targetMags isNotEqualTo []) exitWith {
         _targetMags sort true;
 
         private _targetAmmoCount = (_targetMags select 0);

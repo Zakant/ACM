@@ -171,7 +171,7 @@ if (_selectionN == -1) exitWith {
 
 [QACEGVAR(medical_gui,updateInjuryListGeneral), [_ctrl, _target, _selectionN, _entries]] call CBA_fnc_localEvent;
 
-if (count _entries > 0) then {_entries pushBack ["", [1, 1, 1, 1]];};
+if (_entries isNotEqualTo []) then {_entries pushBack ["", [1, 1, 1, 1]];};
 
 // Add selected body part name
 private _bodyPartName = [
