@@ -4,7 +4,17 @@ class CfgPatches {
     class ADDON {
         name = COMPONENT_NAME;
         units[] = {};
-        weapons[] = {};
+        weapons[] = {
+            "ACM_ChestSeal",
+            "ACM_PulseOximeter",
+            "ACM_Stethoscope",
+            "ACM_NCDKit",
+            "ACM_ChestTubeKit",
+            "ACM_ThoracostomyKit",
+            "ACM_PocketBVM",
+            "ACM_BVM",
+            "ACM_OxygenTank_425_Empty"
+        };
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {
             "cba_main",

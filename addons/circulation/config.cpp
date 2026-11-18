@@ -4,7 +4,40 @@ class CfgPatches {
     class ADDON {
         name = COMPONENT_NAME;
         units[] = {};
-        weapons[] = {};
+        weapons[] = {
+            "ACM_AED",
+            "ACM_PressureCuff",
+            "ACM_IV_16g",
+            "ACM_IV_14g",
+            "ACM_IO_FAST",
+            "ACM_IO_EZ",
+            "ACM_Syringe_10",
+            "ACM_Syringe_5",
+            "ACM_Syringe_3",
+            "ACM_Syringe_1",
+            "ACM_Vial_Epinephrine",
+            "ACM_Vial_Adenosine",
+            "ACM_Vial_Morphine",
+            "ACM_Vial_Ketamine",
+            "ACM_Vial_Lidocaine",
+            "ACM_Vial_TXA",
+            "ACM_Vial_Amiodarone",
+            "ACM_Vial_Atropine",
+            "ACM_Vial_Fentanyl",
+            "ACM_Vial_Ondansetron",
+            "ACM_Vial_CalciumChloride",
+            "ACM_Vial_Ertapenem",
+            "ACM_Vial_Esmolol",
+            "ACM_Spray_Naloxone",
+            "ACM_Lozenge_Fentanyl",
+            "ACM_Ampule_Dimercaprol",
+            "ACM_Paracetamol_SinglePack",
+            "ACM_Autoinjector_TXA",
+            "ACM_FieldBloodTransfusionKit_500",
+            "ACM_FieldBloodTransfusionKit_250",
+            "ACE_adenosine",
+            "ACE_morphine"
+        };
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {
             "cba_main",
