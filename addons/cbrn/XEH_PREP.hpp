@@ -18,6 +18,7 @@ PREP(effectSarin);
 PREP(handleAIEffects);
 PREP(handleFiredArtillery);
 PREP(handleFiredGrenade);
+PREP(handleGlassesChange);
 PREP(handleVehicleDoorOpen);
 PREP(hasFilter);
 PREP(hasGasMask);

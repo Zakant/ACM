@@ -119,8 +119,7 @@ GVAR(HazardType_Array) = [];
     ["ace_firedNonPlayer", LINKFUNC(handleFiredGrenade)] call CBA_fnc_addEventHandler;
     ["ace_firedPlayerVehicle", LINKFUNC(handleFiredArtillery)] call CBA_fnc_addEventHandler;
     ["ace_firedNonPlayerVehicle", LINKFUNC(handleFiredArtillery)] call CBA_fnc_addEventHandler;
-    ["ace_glassesChanged", LINKFUNC(breathingStart)] call CBA_fnc_addEventHandler;
-    ["ace_glassesChanged", LINKFUNC(updateDutyFactor)] call CBA_fnc_addEventHandler;
+    ["ace_glassesChanged", LINKFUNC(handleGlassesChange)] call CBA_fnc_addEventHandler;    
     
     ["CAManBase", "GetInMan", LINKFUNC(handleVehicleDoorOpen)] call CBA_fnc_addClassEventHandler;
     ["CAManBase", "GetOutMan", LINKFUNC(handleVehicleDoorOpen)] call CBA_fnc_addClassEventHandler;
