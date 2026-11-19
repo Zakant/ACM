@@ -33,7 +33,7 @@ private _fnc_generateStepSpacingArray = {
 
     if (_spacing > 4) then {
         for "_i" from 0 to (ceil(_spacing/4)) do {
-            _stepSpacingArray = _stepSpacingArray + [(random [-2, 0, 2]),(random [-2, 0, 2]),(random [-2, 0, 2]),(random [-2, 0, 2])];
+            _stepSpacingArray = _stepSpacingArray pushBack [(random [-2, 0, 2]),(random [-2, 0, 2]),(random [-2, 0, 2]),(random [-2, 0, 2])];
         };
     } else {
         _stepSpacingArray = [(random [-2, 0, 2]),(random [-2, 0, 2]),(random [-2, 0, 2]),(random [-2, 0, 2])];
