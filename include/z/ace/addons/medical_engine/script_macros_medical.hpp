@@ -200,7 +200,6 @@
 #define GET_FRACTURES(unit)         (unit getVariable [VAR_FRACTURES, DEFAULT_FRACTURE_VALUES])
 #define IN_CRDC_ARRST(unit)         (unit getVariable [VAR_CRDC_ARRST, false])
 #define IS_BLEEDING(unit)           (GET_WOUND_BLEEDING(unit) > 0)
-#define IS_NOT_BLEEDING(unit)		(GET_WOUND_BLEEDING(unit) == 0)
 #define IS_IN_PAIN(unit)            (unit getVariable [VAR_IN_PAIN, false])
 #define IS_UNCONSCIOUS(unit)        (unit getVariable [VAR_UNCON, false])
 #define GET_OPEN_WOUNDS(unit)       (unit getVariable [VAR_OPEN_WOUNDS, createHashMap])

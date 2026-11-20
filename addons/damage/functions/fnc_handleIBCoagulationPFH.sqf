@@ -18,7 +18,7 @@
 
 params ["_patient", ["_fromTXA", false]];
 
-if (_patient getVariable [QGVAR(IBCoagulation_PFH), -1] != -1 || IS_NOT_I_BLEEDING(_patient)) exitWith {};
+if (_patient getVariable [QGVAR(IBCoagulation_PFH), -1] != -1 || !(IS_I_BLEEDING(_patient))) exitWith {};
 
 _patient setVariable [QGVAR(IBCoagulation_Active), true, true];
 

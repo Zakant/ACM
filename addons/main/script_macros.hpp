@@ -401,7 +401,6 @@
 #define VAR_INTERNAL_BLEEDING               QEGVAR(damage,InternalBleeding)
 #define GET_INTERNAL_BLEEDING(unit)         (unit getVariable [VAR_INTERNAL_BLEEDING, 0])
 #define IS_I_BLEEDING(unit)                 (GET_INTERNAL_BLEEDING(unit) > 0)
-#define IS_NOT_I_BLEEDING(unit)             (GET_INTERNAL_BLEEDING(unit) == 0)
 #define GET_INTERNAL_BLEEDRATE(unit)        ([unit] call EFUNC(circulation,getInternalBleedingRate))
 
 #define GET_CAPILLARYDAMAGE_BLEEDRATE(unit) ([unit] call EFUNC(circulation,getCapillaryDamageBleedingRate))
