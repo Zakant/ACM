@@ -509,7 +509,7 @@ class ACEGVAR(medical_treatment,actions) {
         items[] = {"ACM_Paracetamol_SinglePack","ACM_Paracetamol_DoublePack","ACM_Paracetamol"};
         medicRequired = 0;
         treatmentTime = 4;
-        condition = QUOTE([_patient] call ACEFUNC(common,isAwake) && !(alive (_patient getVariable [ARR_2(QQEGVAR(breathing,BVM_Medic),objNull)])));
+        condition = QUOTE([_patient] call ACEFUNC(common,isAwake) && !(alive (_patient getVariable [ARR_2(QQEGVAR(breathing,BVM_Medic),objNull)])) && !([_patient] call EFUNC(cbrn,isWearingGasMask)));
         //animationMedic = "AinvPknlMstpSnonWnonDnon_medic1";
         sounds[] = {{QPATHTOEF(circulation,sound\paracetamol.wav),10,1,30}};
         litter[] = {};
@@ -520,6 +520,7 @@ class ACEGVAR(medical_treatment,actions) {
         displayNameProgress = ECSTRING(circulation,UsePenthroxInhaler_Progress);
         items[] = {"ACM_Inhaler_Penthrox"};
         treatmentTime = 4;
+        condition = QUOTE(!([_patient] call EFUNC(cbrn,isWearingGasMask)));
         animationMedic = "";
         sounds[] = {};
         ACM_menuIcon = "ACM_Inhaler_Penthrox";
@@ -530,7 +531,7 @@ class ACEGVAR(medical_treatment,actions) {
         items[] = {"ACM_AmmoniaInhalant"};
         medicRequired = QEGVAR(circulation,allowAmmoniaInhalant);
         treatmentTime = 3;
-        condition = QUOTE(!(alive (_patient getVariable [ARR_2(QQEGVAR(breathing,BVM_Medic),objNull)])));
+        condition = QUOTE(!(alive (_patient getVariable [ARR_2(QQEGVAR(breathing,BVM_Medic),objNull)])) && !([_patient] call EFUNC(cbrn,isWearingGasMask)));
         ACM_rollToBack = 1;
         ACM_menuIcon = "ACM_AmmoniaInhalant";
     };
@@ -539,7 +540,7 @@ class ACEGVAR(medical_treatment,actions) {
         displayNameProgress = ECSTRING(circulation,UseNaloxoneSpray_Progress);
         items[] = {"ACM_Spray_Naloxone"};
         treatmentTime = 4;
-        condition = QUOTE(!(alive (_patient getVariable [ARR_2(QQEGVAR(breathing,BVM_Medic),objNull)])));
+        condition = QUOTE(!(alive (_patient getVariable [ARR_2(QQEGVAR(breathing,BVM_Medic),objNull)])) && !([_patient] call EFUNC(cbrn,isWearingGasMask)));
         ACM_rollToBack = 1;
         sounds[] = {};
         ACM_menuIcon = "ACM_Spray_Naloxone";
@@ -551,7 +552,7 @@ class ACEGVAR(medical_treatment,actions) {
         medicRequired = QEGVAR(circulation,allowFentanylLozenge);
         allowSelfTreatment = 0;
         treatmentTime = 4;
-        condition = QUOTE(_patient call ACEFUNC(common,isAwake) && ((_patient getVariable [ARR_2(QQEGVAR(circulation,LozengeItem),'')]) == '') && ((_patient getVariable [ARR_2(QQGVAR(Lying_State),false)]) || (_patient getVariable [ARR_2(QQGVAR(Sitting_State),false)])) && !(alive (_patient getVariable [ARR_2(QQEGVAR(breathing,BVM_Medic),objNull)])));
+        condition = QUOTE(_patient call ACEFUNC(common,isAwake) && ((_patient getVariable [ARR_2(QQEGVAR(circulation,LozengeItem),'')]) == '') && ((_patient getVariable [ARR_2(QQGVAR(Lying_State),false)]) || (_patient getVariable [ARR_2(QQGVAR(Sitting_State),false)])) && !(alive (_patient getVariable [ARR_2(QQEGVAR(breathing,BVM_Medic),objNull)])) && !([_patient] call EFUNC(cbrn,isWearingGasMask)));
         callbackSuccess = QUOTE([ARR_3(_medic,_patient,'Fentanyl')] call EFUNC(circulation,setLozenge));
         ACM_rollToBack = 1;
         sounds[] = {};
