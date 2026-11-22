@@ -566,7 +566,7 @@ class ACEGVAR(medical_treatment,actions) {
         medicRequired = 0;
         allowSelfTreatment = 1;
         treatmentTime = 2;
-        condition = QUOTE((_patient getVariable [ARR_2(QQEGVAR(circulation,LozengeItem),'')]) == 'Fentanyl');
+        condition = QUOTE((_patient getVariable [ARR_2(QQEGVAR(circulation,LozengeItem),'')]) == 'Fentanyl' && !([_patient] call EFUNC(cbrn,isWearingGasMask)));
         callbackSuccess = QUOTE([ARR_2(_medic,_patient)] call EFUNC(circulation,setLozenge));
     };
 

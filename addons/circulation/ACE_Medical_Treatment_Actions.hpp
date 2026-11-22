@@ -128,7 +128,7 @@ class ACEGVAR(medical_treatment,actions) {
         category = "examine";
         treatmentTime = 3;
         allowedSelections[] = {"Head"};
-        condition = QUOTE(!([ARR_3(_patient,_bodyPart,4)] call FUNC(hasAED)) && ([ARR_2(_medic,_patient)] call FUNC(canConnectAED)));
+        condition = QUOTE(!([ARR_3(_patient,_bodyPart,4)] call FUNC(hasAED)) && ([ARR_2(_medic,_patient)] call FUNC(canConnectAED)) && !([_patient] call EFUNC(cbrn,isWearingGasMask)));
         callbackSuccess = QUOTE([ARR_4(_medic,_patient,_bodyPart,3)] call FUNC(setAED));
         ACM_cancelRecovery = 0;
     };
