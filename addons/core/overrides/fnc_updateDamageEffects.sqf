@@ -76,7 +76,7 @@ if (EGVAR(disability,tourniquetImpactLimbs) && !_isLimping) then {
         };
         case (_leftLeg >= NECROSIS_THRESHOLD_MODERATE || _rightLeg >= NECROSIS_THRESHOLD_MODERATE): {
             if (_unit getVariable [QACEGVAR(medical,isLimping), false]) then {
-                if (_leftLeg > NECROSIS_THRESHOLD_SEVERELOW && _rightLeg > NECROSIS_THRESHOLD_SEVERELOW) then {
+                if (!(_leftLeg <= NECROSIS_THRESHOLD_SEVERELOW) && !(_rightLeg <= NECROSIS_THRESHOLD_SEVERELOW)) then {
                     _isLimping = true;
                 } else {
                     _forceWalk = true;
@@ -87,7 +87,7 @@ if (EGVAR(disability,tourniquetImpactLimbs) && !_isLimping) then {
         };
         case (_leftLeg >= NECROSIS_THRESHOLD_LIGHT || _rightLeg >= NECROSIS_THRESHOLD_LIGHT): {
             if (([_unit, "forceWalk"] call ACEFUNC(common,statusEffect_get)) select 0) then {
-                if (_leftLeg > NECROSIS_THRESHOLD_SEVERELOW && _rightLeg > NECROSIS_THRESHOLD_SEVERELOW) then {
+                if (!(_leftLeg <= NECROSIS_THRESHOLD_SEVERELOW) && !(_rightLeg <= NECROSIS_THRESHOLD_SEVERELOW)) then {
                     _forceWalk = true;
                 } else {
                     _blockSprint = true;
@@ -97,7 +97,7 @@ if (EGVAR(disability,tourniquetImpactLimbs) && !_isLimping) then {
             };
         };
         case (([_unit, "blockSprint"] call ACEFUNC(common,statusEffect_get)) select 0): {
-            if (_leftLeg > NECROSIS_THRESHOLD_LIGHTLOW || _rightLeg > NECROSIS_THRESHOLD_LIGHTLOW) then {
+            if (!(_leftLeg <= NECROSIS_THRESHOLD_LIGHTLOW) || !(_rightLeg <= NECROSIS_THRESHOLD_LIGHTLOW)) then {
                 _blockSprint = true;
             };
         };
