@@ -136,7 +136,7 @@ if (_iv && _state && !_exit) then {
     };
 };
 
-if (!_exit && (random 1 >= _successChance)) then {
+if (!_exit && !(random 1 < _successChance)) then {
     _exit = true;
     
     if (_severeDamage) then {

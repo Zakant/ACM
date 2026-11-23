@@ -73,7 +73,7 @@ _actions pushBack (["ACM_Training_HealPatient",
     params ["_object", "_unit", "_args"];
     _args params ["_location"];
 
-    _location nearEntities ["Man", 3] isNotEqualTo [];
+    (count (_location nearEntities ["Man", 3])) > 0;
 },
 {
     params ["_object", "_unit", "_args"];
