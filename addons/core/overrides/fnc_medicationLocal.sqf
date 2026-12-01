@@ -49,6 +49,10 @@ if (!ACEGVAR(medical_treatment,advancedMedication)) exitWith {
 };
 TRACE_1("Running treatmentMedicationLocal with Advanced configuration for",_patient);
 
+// Catch Phoenix Autoinjector here and defer handling as it works differently
+if (_classname isEqualTo "Phoenix") exitWith {
+    [QEGVAR(phoenix,doseReceived), [_patient, _bodyPart, _classname]] call CBA_fnc_localEvent;
+};
 
 // Handle tourniquet on body part blocking blood flow at injection site
 private _partIndex = ALL_BODY_PARTS find toLowerANSI _bodyPart;

@@ -73,6 +73,12 @@ class ACEGVAR(medical_treatment,actions) {
         items[] = {"ACM_Autoinjector_TXA"};
         ACM_menuIcon = "ACM_TXA_Autoinjector";
     };
+    class Phoenix_Autoinjector: Morphine {
+        displayName = CSTRING(PhoenixAutoinjector);
+        displayNameProgress = CSTRING(PhoenixAutoinjector_Progress);
+        items[] = {"ACM_Autoinjector_Phoenix"};
+        ACM_menuIcon = "ACM_Phoenix_Autoinjector";
+    };
 
     class CheckPulse;
     class CheckResponse: CheckPulse {
