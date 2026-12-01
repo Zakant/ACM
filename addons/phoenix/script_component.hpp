@@ -2,8 +2,8 @@
 #define COMPONENT_BEAUTIFIED Phoenix
 #include "\x\ACM\addons\main\script_mod.hpp"
 
-// #define DEBUG_ENABLED_CBRN
-// #define DISABLE_COMPILE_CACHE
+#define DEBUG_ENABLED_PHOENIX
+#define DISABLE_COMPILE_CACHE
 
 #ifdef DEBUG_ENABLED_PHOENIX
     #define DEBUG_MODE_FULL
