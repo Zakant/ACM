@@ -1,0 +1,9 @@
+Addon folder: addons/zeus_medical_monitor
+PBO prefix: x\ACM\addons\zeus_medical_monitor
+Module class: ACM_ZeusMedicalMonitor_Module
+Function namespace: ACM_ZeusMedicalMonitor_fnc_*
+Macro header: \x\ACM\addons\main\script_macros.hpp
+Sampling: 1 second; rolling 10-second trend window
+Visibility: local to curator client that placed the module
+Activation: local curator's CuratorObjectPlaced event handler
+No allVariables scanning, remoteExec, or public-variable broadcast.
