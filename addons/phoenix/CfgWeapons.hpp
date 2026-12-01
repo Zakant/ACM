@@ -5,7 +5,7 @@ class CfgWeapons {
     class ACM_Autoinjector_Phoenix: ACE_ItemCore {
         scope = 2;
         author = AUTHOR;
-        picture = QPATHTOF(ui\phoenix_autoinjector_ca.paa); // TODO: Add image
+        picture = QPATHTOF(ui\autoinjector_phoenix_ca.paa);
         displayName = CSTRING(Autoinjector_Phoenix);
         descriptionShort = CSTRING(Autoinjector_Phoenix_Desc);
         ACE_isMedicalItem = 1;
