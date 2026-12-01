@@ -430,6 +430,15 @@ class ACM_Medication {
             weightEffect = 0;
         };
 
+        class Phoenix: ACM_IM_Medication {
+            medicationType = "Phoenix";
+            timeInSystem = 0;
+            timeTillMaxEffect = 0;
+            maxEffectTime = 0;
+            viscosityChange = 0;
+            weightEffect = 0;
+        };
+
         class ACM_BUC_Medication {
             painReduce = 0;
             timeInSystem = 900;

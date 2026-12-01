@@ -47,6 +47,7 @@ ACM_MEDICALMENU_ACTION_BUTTON(ACM_AmmoniaInhalant,QPATHTOEF(circulation,ui\inhal
 ACM_MEDICALMENU_ACTION_BUTTON(ACM_Inhaler_Penthrox,QPATHTOEF(circulation,ui\inhaler_penthrox_ca.paa));
 ACM_MEDICALMENU_ACTION_BUTTON(ACM_Lozenge_Fentanyl,QPATHTOEF(circulation,ui\lozenge_fentanyl_ca.paa));
 ACM_MEDICALMENU_ACTION_BUTTON(ACM_TXA_Autoinjector,QPATHTOEF(circulation,ui\txa_autoinjector_ca.paa));
+ACM_MEDICALMENU_ACTION_BUTTON(ACM_Phoenix_Autoinjector,QPATHTOEF(phoenix,ui\phoenix_autoinjector_ca.paa));
 
 ACM_MEDICALMENU_ACTION_BUTTON(ACM_PressureBandage,QPATHTOEF(damage,ui\pressurebandage.paa));
 ACM_MEDICALMENU_ACTION_BUTTON(ACM_EmergencyTraumaDressing,QPATHTOEF(damage,ui\etd.paa));

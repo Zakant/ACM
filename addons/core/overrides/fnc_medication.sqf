@@ -44,6 +44,10 @@ switch (_usedItem) do {
         _classname = "TXA_IM";
         _dose = 1000; // 1 g
     };
+    case "ACM_Autoinjector_Phoenix": {
+        _classname = "Phoenix";
+        _dose = 1; // Doesn't matter downstream
+    };
     default { };
 };
 

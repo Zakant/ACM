@@ -248,6 +248,14 @@
                 <English>Using TXA Autoinjector...</English>
                 <German>Benutze TXA-Autoinjektor</German>
             </Key>
+            <Key ID="STR_ACM_Core_PhoenixAutoinjector">
+                <English>Use Phoenix Autoinjector</English>
+                <German>Phoenix-Autoinjektor benutzen</German>
+            </Key>
+            <Key ID="STR_ACM_Core_PhoenixAutoinjector_Progress">
+                <English>Using Phoenix Autoinjector...</English>
+                <German>Benutze Phoenix-Autoinjektor</German>
+            </Key>
         </Container>
         <Container name="// Assist Carry Action //">
             <Key ID="STR_ACM_Core_AssistCarry_Already">
