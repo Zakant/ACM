@@ -302,30 +302,35 @@ if (_activeStateCount isEqualTo 0) then {
 };
 
 // --------------------------------------------------
-// RECENT MEDICAL EVENTS
+// RECENT MEDICAL EVENTS (NEWEST FIRST)
 // --------------------------------------------------
 
-[(
-    text "RECENT CHANGES"
-) setAttributes [
-    "color", _accent,
-    "size", "0.9",
-    "font", "RobotoCondensedBold"
-]] call _addLine;
+[
+    (text "RECENT CHANGES") setAttributes [
+        "color", _accent,
+        "size", "0.9",
+        "font", "RobotoCondensedBold"
+    ]
+] call _addLine;
 
 if (_events isEqualTo []) then {
 
-    [(
-        text "No state/threshold changes recorded yet."
-    ) setAttributes [
-        "color", _muted,
-        "size", "0.78"
-    ]] call _addLine;
+    [
+        (text "No state/threshold changes recorded yet.") setAttributes [
+            "color", _muted,
+            "size", "0.78",
+            "font", "RobotoCondensed"
+        ]
+    ] call _addLine;
 
 } else {
 
-    {
-        _x params [
+    // Iterate backwards: newest event first.
+    for "_i" from ((count _events) - 1) to 0 step -1 do {
+
+        private _event = _events select _i;
+
+        _event params [
             "_time",
             "_message"
         ];
@@ -341,36 +346,28 @@ if (_events isEqualTo []) then {
         };
 
         private _eventLine = composeText [
-            (text format [
+            (text (format [
                 "T+%1:%2",
                 _minutes,
                 _secondText
-            ]) setAttributes [
+            ])) setAttributes [
                 "color", _warning,
-                "size", "0.75"
+                "size", "0.75",
+                "font", "RobotoCondensed"
             ],
-            text "  ",
+
+            text "   ",
+
             (text _message) setAttributes [
                 "color", _white,
-                "size", "0.75"
+                "size", "0.75",
+                "font", "RobotoCondensed"
             ]
         ];
 
         [_eventLine] call _addLine;
-
-    } forEach _events;
+    };
 };
-
-// --------------------------------------------------
-// FOOTER
-// --------------------------------------------------
-
-[(
-    text "10-second rolling trend | 1-second sampling"
-) setAttributes [
-    "color", _muted,
-    "size", "0.7"
-]] call _addLine;
 
 // --------------------------------------------------
 // RETURN STRUCTURED TEXT
