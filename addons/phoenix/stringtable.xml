@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="ACM">
     <Package name="Phoenix">
-    <Container name="Medication">
-         <Key ID="STR_ACM_Phoenix_Autoinjector_Phoenix">
+        <Container name="Medication">
+            <Key ID="STR_ACM_Phoenix_Autoinjector_Phoenix">
                 <English>Phoenix Autoinjector</English>
                 <German>Phoenix Autoinjector</German>
             </Key>
@@ -10,6 +10,6 @@
                 <English>Used to almost magically heal a heavily wounded solder</English>
                 <German>Medikament um schwerstverletzte Soldaten auf fast magische Art zu heilen</German>
             </Key>
-            </Container>
+        </Container>
     </Package>
 </Project>

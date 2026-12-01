@@ -240,14 +240,6 @@
                 <Turkish>Morfin Otoenjektörü Kullanılıyor...</Turkish>
                 <Ukrainian>Використання автоінʼєктора морфіну...</Ukrainian>
             </Key>
-            <Key ID="STR_ACM_Core_TXAAutoinjector">
-                <English>Use TXA Autoinjector</English>
-                <German>TXA-Autoinjektor benutzen</German>
-            </Key>
-            <Key ID="STR_ACM_Core_TXAAutoinjector_Progress">
-                <English>Using TXA Autoinjector...</English>
-                <German>Benutze TXA-Autoinjektor</German>
-            </Key>
             <Key ID="STR_ACM_Core_PhoenixAutoinjector">
                 <English>Use Phoenix Autoinjector</English>
                 <German>Phoenix-Autoinjektor benutzen</German>
@@ -255,6 +247,14 @@
             <Key ID="STR_ACM_Core_PhoenixAutoinjector_Progress">
                 <English>Using Phoenix Autoinjector...</English>
                 <German>Benutze Phoenix-Autoinjektor</German>
+            </Key>
+            <Key ID="STR_ACM_Core_TXAAutoinjector">
+                <English>Use TXA Autoinjector</English>
+                <German>TXA-Autoinjektor benutzen</German>
+            </Key>
+            <Key ID="STR_ACM_Core_TXAAutoinjector_Progress">
+                <English>Using TXA Autoinjector...</English>
+                <German>Benutze TXA-Autoinjektor</German>
             </Key>
         </Container>
         <Container name="// Assist Carry Action //">
