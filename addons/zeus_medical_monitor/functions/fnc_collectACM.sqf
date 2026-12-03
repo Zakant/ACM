@@ -37,30 +37,30 @@ private _tensionPneumothorax = _unit getVariable [QEGVAR(breathing,TensionPneumo
 private _hemothoraxState = _unit getVariable [QEGVAR(breathing,Hemothorax_State), false];
 
 private _states = [
-    ["Patient", if (alive _unit) then {"ALIVE"} else {"DECEASED"}],
-    ["Consciousness", if (!alive _unit) then {"DECEASED"} else {if (_isUnconscious) then {"UNCONSCIOUS"} else {"CONSCIOUS"}}],
+    ["Patient", ["DECEASED", "ALIVE"] select (alive _unit)],
+    ["Consciousness", ["CONSCIOUS", "UNCONSCIOUS"] select (_isUnconscious && alive _unit)],
     ["Cyanosis", _cyanosis],
-    ["Cardiac arrest", if (_unit getVariable [VAR_CRDC_ARRST, false]) then {"YES"} else {"NO"}],
-    ["Pulse", if (HAS_PULSE(_unit)) then {"PRESENT"} else {"ABSENT"}],
+    ["Cardiac arrest", ["NO", "YES"] select (_unit getVariable [VAR_CRDC_ARRST, false])],
+    ["Pulse", ["ABSENT", "PRESENT"] select (HAS_PULSE(_unit))],
     ["Cardiac rhythm", _rhythmText],
-    ["Critical vitals", if (IN_CRITICAL_STATE(_unit)) then {"YES"} else {"NO"}],
-    ["Internal bleeding", if (IS_I_BLEEDING(_unit)) then {"PRESENT"} else {"NONE"}],
-    ["Airway reflex", if (!_isUnconscious) then {"NOT APPLICABLE (CONSCIOUS)"} else {if (_airwayReflex) then {"PRESENT"} else {"ABSENT"}}],
+    ["Critical vitals", ["NO", "YES"] select (IN_CRITICAL_STATE(_unit))],
+    ["Internal bleeding", ["NONE", "PRESENT"] select (IS_I_BLEEDING(_unit))],
+    ["Airway reflex", ["PRESENT", "ABSENT"] select (!_airwayReflex) select _isUnconscious],
     ["Blood in airway", if (_bloodObstruction > 0) then {format ["PRESENT (%1)", _bloodObstruction]} else {"NONE"}],
     ["Vomit in airway", if (_vomitObstruction > 0) then {format ["PRESENT (%1)", _vomitObstruction]} else {"NONE"}],
     ["Airway collapse", if (_collapse > 0) then {format ["STAGE %1", _collapse]} else {"NONE"}],
-    ["Airway spasm", if (HAS_AIRWAY_SPASM(_unit)) then {"PRESENT"} else {"NONE"}],
+    ["Airway spasm", ["NONE", "PRESENT"] select (HAS_AIRWAY_SPASM(_unit))],
     ["Pneumothorax", if (_pneumothorax > 0) then {format ["GRADE %1", _pneumothorax]} else {"NONE"}],
-    ["Tension pneumothorax", if (_tensionPneumothorax) then {"PRESENT"} else {"NONE"}],
-    ["Hemothorax", if (_hemothoraxState isEqualTo true || {_hemothoraxState isEqualType 0 && {_hemothoraxState > 0}}) then {"PRESENT"} else {"NONE"}],
-    ["CBRN exposure", if (IS_EXPOSED(_unit)) then {"YES"} else {"NO"}],
-    ["External CBRN exposure", if (IS_EXPOSED_EXT(_unit)) then {"YES"} else {"NO"}],
-    ["CBRN contamination", if (IS_CONTAMINATED(_unit)) then {"YES"} else {"NO"}],
-    ["Blindness", if (IS_BLINDED(_unit)) then {"PRESENT"} else {"NONE"}],
-    ["CS exposure", if (IS_EXPOSEDTO(_unit,CS)) then {"YES"} else {"NO"}],
-    ["Chlorine exposure", if (IS_EXPOSEDTO(_unit,Chlorine)) then {"YES"} else {"NO"}],
-    ["Sarin exposure", if (IS_EXPOSEDTO(_unit,Sarin)) then {"YES"} else {"NO"}],
-    ["Lewisite exposure", if (IS_EXPOSEDTO(_unit,Lewisite)) then {"YES"} else {"NO"}]
+    ["Tension pneumothorax", ["NONE", "PRESENT"] select _tensionPneumothorax],
+    ["Hemothorax", ["NONE", "PRESENT"] select (_hemothoraxState isEqualTo true || {_hemothoraxState isEqualType 0 && {_hemothoraxState > 0}})],
+    ["CBRN exposure", ["NO", "YES"] select (IS_EXPOSED(_unit))],
+    ["External CBRN exposure", ["NO", "YES"] select (IS_EXPOSED_EXT(_unit))],
+    ["CBRN contamination", ["NO", "YES"] select (IS_CONTAMINATED(_unit))],
+    ["Blindness", ["NONE", "PRESENT"] select (IS_BLINDED(_unit))],
+    ["CS exposure", ["NO", "YES"] select (IS_EXPOSEDTO(_unit,CS))],
+    ["Chlorine exposure", ["NO", "YES"] select (IS_EXPOSEDTO(_unit,Chlorine))],
+    ["Sarin exposure", ["NO", "YES"] select (IS_EXPOSEDTO(_unit,Sarin))],
+    ["Lewisite exposure", ["NO", "YES"] select (IS_EXPOSEDTO(_unit,Lewisite))]
 ];
 
 _states

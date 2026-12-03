@@ -87,11 +87,7 @@ if (_delta < (0 - _deadBand)) then {
 
 private _roundedDelta = round (_delta * 100) / 100;
 
-private _sign = if (_roundedDelta > 0) then {
-    "+"
-} else {
-    ""
-};
+private _sign = ["", "+"] select (_roundedDelta > 0);
 
 private _deltaText = format [
     "%1%2 %3 / %4s",
