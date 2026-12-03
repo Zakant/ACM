@@ -18,9 +18,13 @@
 
 params ["_patient", "_initialBodyPart"];
 
-#define CLOTTING_CAPACITY 10 // TODO: Tune this!
+#define CLOTTING_CAPACITY 2 // TODO: Tune this!
 
 private _clottingCapacity = CLOTTING_CAPACITY;
+
+#ifdef DEBUG_MODE_FULL
+	systemChat "Start wound clotting"; 
+#endif
 
 // Get current wound states
 private _internalWounds = GET_INTERNAL_WOUNDS(_patient);

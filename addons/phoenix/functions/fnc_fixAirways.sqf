@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 /*
  * Author: Zakant
- * XXX
+ * Fix the airways of a patient, clearing collapse and obstructions.
  *
  * Arguments:
  * 0: Patient <OBJECT>
@@ -16,6 +16,10 @@
  */
 
 params ["_patient"];
+
+#ifdef DEBUG_MODE_FULL
+	systemChat "Fixing airways"; 
+#endif
 
 _patient setVariable [QEGVAR(airway,AirwayCollapse_State), 0, true];
 _patient setVariable [QEGVAR(airway,AirwayObstructionVomit_State), 0, true];
