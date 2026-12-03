@@ -34,7 +34,7 @@ if (count _history < 2) exitWith {
 };
 
 private _oldest = _history select 0;
-private _newest = _history select ((count _history) - 1);
+private _newest = _history select -1;
 
 private _elapsed = (_newest select 0) - (_oldest select 0);
 
@@ -99,7 +99,7 @@ private _deltaText = format [
 
 // Non-breaking spaces prevent Structured Text from collapsing
 // the gap between the arrow and its numeric value.
-private _spacing = text (toString [160, 160, 160]);
+private _spacing = text (toString [160, 160, 160, 160, 160]);
 
 composeText [
     (text _arrow) setAttributes [
