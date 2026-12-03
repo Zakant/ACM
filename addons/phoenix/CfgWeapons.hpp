@@ -6,7 +6,7 @@ class CfgWeapons {
         scope = 2;
         author = AUTHOR;
         picture = QPATHTOF(ui\autoinjector_phoenix_ca.paa);
-        model = QPATHTOF(data\epinephrine.p3d);
+        model = QPATHTOF(data\phoenix.p3d);
         displayName = CSTRING(Autoinjector_Phoenix);
         descriptionShort = CSTRING(Autoinjector_Phoenix_Desc);
         ACE_isMedicalItem = 1;
