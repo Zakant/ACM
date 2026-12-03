@@ -89,7 +89,7 @@ if (isNull _reportControl) then {
 _reportControl ctrlSetPosition [
     safeZoneX + safeZoneW * 0.70,
     safeZoneY + safeZoneH * 0.08,
-    safeZoneW * 0.22,
+    safeZoneW * 0.18,
     safeZoneH * 0.75
 ];
 
@@ -160,7 +160,7 @@ _reportControl ctrlCommit 0;
         };
 
         // Record medical-state transitions.
-        if !(_previousStates isEqualTo []) then {
+        if (_previousStates isNotEqualTo []) then {
             {
                 _x params ["_label", "_value"];
 
@@ -168,11 +168,11 @@ _reportControl ctrlCommit 0;
                     (_x select 0) isEqualTo _label
                 };
 
-                if !(_oldMatches isEqualTo []) then {
+                if (_oldMatches isNotEqualTo []) then {
                     private _oldValue =
                         (_oldMatches select 0) select 1;
 
-                    if !(_oldValue isEqualTo _value) then {
+                    if (_oldValue isNotEqualTo _value) then {
                         _events pushBack [
                             _now,
                             format [
@@ -192,8 +192,7 @@ _reportControl ctrlCommit 0;
             count _history >= 2 &&
             {count _numericPairs >= 3}
         ) then {
-            private _previous =
-                _history select ((count _history) - 2);
+            private _previous = _history select -2;
 
             // SpO2 threshold crossings.
             private _oldSpO2 = _previous select 1;

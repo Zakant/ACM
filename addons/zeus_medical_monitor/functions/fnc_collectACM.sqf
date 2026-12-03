@@ -45,7 +45,7 @@ private _states = [
     ["Cardiac rhythm", _rhythmText],
     ["Critical vitals", ["NO", "YES"] select (IN_CRITICAL_STATE(_unit))],
     ["Internal bleeding", ["NONE", "PRESENT"] select (IS_I_BLEEDING(_unit))],
-    ["Airway reflex", ["PRESENT", "ABSENT"] select (!_airwayReflex) select _isUnconscious],
+    ["Airway reflex", if (!_isUnconscious) then {"NOT APPLICABLE (CONSCIOUS)"} else {["ABSENT", "PRESENT"] select _airwayReflex}],
     ["Blood in airway", if (_bloodObstruction > 0) then {format ["PRESENT (%1)", _bloodObstruction]} else {"NONE"}],
     ["Vomit in airway", if (_vomitObstruction > 0) then {format ["PRESENT (%1)", _vomitObstruction]} else {"NONE"}],
     ["Airway collapse", if (_collapse > 0) then {format ["STAGE %1", _collapse]} else {"NONE"}],

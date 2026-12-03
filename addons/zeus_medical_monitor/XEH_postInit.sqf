@@ -7,7 +7,7 @@ if (hasInterface) then {
 
 		if (
 			isNull _curator ||
-			{!(_assignedPlayer isEqualTo player)}
+			{(_assignedPlayer isNotEqualTo player)}
 		) exitWith {};
 
 		// Avoid duplicate event handler registration.

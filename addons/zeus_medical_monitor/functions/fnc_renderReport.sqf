@@ -42,7 +42,7 @@ private _accent = "#9CDCFE";
 private _addLine = {
     params ["_line"];
 
-    if !(_lines isEqualTo []) then {
+    if (_lines isNotEqualTo []) then {
         _lines pushBack lineBreak;
     };
 
