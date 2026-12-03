@@ -63,21 +63,12 @@ private _header = composeText [
 
 [_header] call _addLine;
 
-private _patientStatus = if (alive _unit) then {
-    "ALIVE"
-} else {
-    "DECEASED"
-};
-
-private _unitType = if (isPlayer _unit) then {
-    "PLAYER"
-} else {
-    "AI"
-};
+private _patientStatus = ["DECEASED", "ALIVE"] select (alive _unit);
+private _unitType = ["AI", "PLAYER"] select (isPlayer _unit);
 
 private _unitInfo = composeText [
     (text _patientStatus) setAttributes [
-        "color", if (alive _unit) then {_normal} else {_danger},
+        "color", [ _danger, _normal ] select (alive _unit),
         "size", "0.8"
     ],
     text "  |  ",
@@ -98,21 +89,13 @@ private _unitInfo = composeText [
 // PHYSIOLOGICAL VALUES
 // --------------------------------------------------
 
-[_lines] call {
-    params ["_unused"];
-};
-
-[_lines] call {
-    params ["_unused"];
-};
-
-[(
-    text "PHYSIOLOGICAL PARAMETERS"
-) setAttributes [
-    "color", _accent,
-    "size", "0.9",
-    "font", "RobotoCondensedBold"
-]] call _addLine;
+[
+    (text "PHYSIOLOGICAL PARAMETERS") setAttributes [
+        "color", _accent,
+        "size", "0.9",
+        "font", "RobotoCondensedBold"
+    ]
+] call _addLine;
 
 {
     _x params [
@@ -179,7 +162,7 @@ private _unitInfo = composeText [
         ];
 
         private _valueTextFormatted = (text _valueText) setAttributes [
-            "color", if (_validValue) then {_white} else {_muted},
+            "color", [_muted, _white] select _validValue,
             "size", "0.78"
         ];
 
@@ -200,13 +183,13 @@ private _unitInfo = composeText [
 // MEDICAL STATES
 // --------------------------------------------------
 
-[(
-    text "MEDICAL STATES"
-) setAttributes [
-    "color", _accent,
-    "size", "0.9",
-    "font", "RobotoCondensedBold"
-]] call _addLine;
+[
+    (text "MEDICAL STATES") setAttributes [
+        "color", _accent,
+        "size", "0.9",
+        "font", "RobotoCondensedBold"
+    ]
+] call _addLine;
 
 private _activeStateCount = 0;
 
@@ -257,17 +240,8 @@ private _activeStateCount = 0;
 
     if (_alwaysShow || {!_isNormal}) then {
 
-        private _stateColor = if (_isNormal) then {
-            _normal
-        } else {
-            _danger
-        };
-
-        private _stateFont = if (_isNormal) then {
-            "RobotoCondensed"
-        } else {
-            "RobotoCondensedBold"
-        };
+        private _stateColor = [_danger, _normal] select _isNormal;
+        private _stateFont = ["RobotoCondensedBold", "RobotoCondensed"] select _isNormal;
 
         private _stateLine = composeText [
             (text _label) setAttributes [
@@ -284,7 +258,7 @@ private _activeStateCount = 0;
         ];
 
         [_stateLine] call _addLine;
-            };
+    };
 
     if (!_isNormal) then {
         _activeStateCount = _activeStateCount + 1;
@@ -293,12 +267,12 @@ private _activeStateCount = 0;
 } forEach _statePairs;
 
 if (_activeStateCount isEqualTo 0) then {
-    [(
-        text "No additional active medical complications."
-    ) setAttributes [
-        "color", _normal,
-        "size", "0.78"
-    ]] call _addLine;
+    [
+        (text "No additional active medical complications.") setAttributes [
+            "color", _normal,
+            "size", "0.78"
+        ]
+    ] call _addLine;
 };
 
 // --------------------------------------------------
@@ -339,11 +313,10 @@ if (_events isEqualTo []) then {
         private _minutes = floor (_elapsed / 60);
         private _seconds = _elapsed mod 60;
 
-        private _secondText = if (_seconds < 10) then {
+        private _secondText = [
+            str _seconds,
             format ["0%1", _seconds]
-        } else {
-            str _seconds
-        };
+        ] select (_seconds < 10);
 
         private _eventLine = composeText [
             (text (format [
