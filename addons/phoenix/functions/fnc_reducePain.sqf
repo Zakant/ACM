@@ -1,7 +1,7 @@
 #include "..\script_component.hpp"
 /*
  * Author: Zakant
- * XXX
+ * Incrementally reduce the pain of a patient.
  *
  * Arguments:
  * 0: Patient <OBJECT>
@@ -17,10 +17,16 @@
 
 params ["_patient"];
 
+#define CHANGE_PER_TICK (0.5/10.0)
+
+#ifdef DEBUG_MODE_FULL
+	systemChat "Reducing pain"; 
+#endif
+
 private _currentPain = GET_PAIN(_patient);
 
 // Remove 0.25 pain over 10 seconds
-private _newPain = (_currentPain - 0.25/10.0 * PHOENIX_TICK_INTERVAL) max 0;
+private _newPain = (_currentPain - CHANGE_PER_TICK) max 0;
 
 // Update the units true pain
 _patient setVariable [VAR_PAIN, _newPain, true];
