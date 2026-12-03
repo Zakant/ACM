@@ -16,5 +16,3 @@
 #include "\x\ACM\addons\main\script_macros.hpp"
 
 #define PHOENIX_TICK_INTERVAL 1.0 // [s]
-
-#define ACM_Rhythm_Sinus 0
