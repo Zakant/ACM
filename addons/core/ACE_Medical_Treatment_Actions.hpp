@@ -77,6 +77,7 @@ class ACEGVAR(medical_treatment,actions) {
         displayName = CSTRING(PhoenixAutoinjector);
         displayNameProgress = CSTRING(PhoenixAutoinjector_Progress);
         items[] = {"ACM_Autoinjector_Phoenix"};
+        litter[] = {{"ACM_MedicalLiter_phoenix"}};
         ACM_menuIcon = "ACM_Phoenix_Autoinjector";
     };
 
