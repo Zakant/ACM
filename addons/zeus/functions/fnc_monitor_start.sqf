@@ -18,11 +18,11 @@ if (isNull _zeusDisplay) exitWith {
 // Increment the report generation.
 // This invalidates any previously running report.
 private _generation = (
-    uiNamespace getVariable [QGVAR(reportGeneration), 0]
+    uiNamespace getVariable [QGVAR(monitor_reportGeneration), 0]
 ) + 1;
 
 uiNamespace setVariable [
-    QGVAR(reportGeneration),
+    QGVAR(monitor_reportGeneration),
     _generation
 ];
 
@@ -30,7 +30,7 @@ private _startedAt = diag_tickTime;
 
 // Register cleanup when Zeus closes.
 if (
-    (uiNamespace getVariable [QGVAR(curatorUnloadEH), -1]) < 0
+    (uiNamespace getVariable [QGVAR(monitor_curatorUnloadEH), -1]) < 0
 ) then {
     private _unloadEH = _zeusDisplay displayAddEventHandler [
         "Unload",
@@ -39,36 +39,36 @@ if (
 
             // Invalidate the currently running report.
             private _generation = uiNamespace getVariable [
-                QGVAR(reportGeneration),
+                QGVAR(monitor_reportGeneration),
                 0
             ];
 
             uiNamespace setVariable [
-                QGVAR(reportGeneration),
+                QGVAR(monitor_reportGeneration),
                 _generation + 1
             ];
 
             uiNamespace setVariable [
-                QGVAR(reportControl),
+                QGVAR(monitor_reportControl),
                 controlNull
             ];
 
             uiNamespace setVariable [
-                QGVAR(curatorUnloadEH),
+                QGVAR(monitor_curatorUnloadEH),
                 -1
             ];
         }
     ];
 
     uiNamespace setVariable [
-        QGVAR(curatorUnloadEH),
+        QGVAR(monitor_curatorUnloadEH),
         _unloadEH
     ];
 };
 
 // Retrieve an existing report control.
 private _reportControl = uiNamespace getVariable [
-    QGVAR(reportControl),
+    QGVAR(monitor_reportControl),
     controlNull
 ];
 
@@ -80,7 +80,7 @@ if (isNull _reportControl) then {
     ];
 
     uiNamespace setVariable [
-        QGVAR(reportControl),
+        QGVAR(monitor_reportControl),
         _reportControl
     ];
 };
@@ -130,7 +130,7 @@ _reportControl ctrlCommit 0;
         {!isNull _reportControl} &&
         {
             (uiNamespace getVariable [
-                QGVAR(reportGeneration),
+                QGVAR(monitor_reportGeneration),
                 -1
             ]) isEqualTo _generation
         }
@@ -138,7 +138,7 @@ _reportControl ctrlCommit 0;
         private _now = diag_tickTime;
 
         // Collect current medical data.
-        private _snapshot = [_target] call FUNC(getSnapshot);
+        private _snapshot = [_target] call FUNC(monitor_getSnapshot);
 
         _snapshot params [
             "_numericPairs",
@@ -299,7 +299,7 @@ _reportControl ctrlCommit 0;
             _history,
             _events,
             _startedAt
-        ] call FUNC(renderReport);
+        ] call FUNC(monitor_renderReport);
 
         // Update the Zeus overlay.
         if (!isNull _reportControl) then {
@@ -318,7 +318,7 @@ _reportControl ctrlCommit 0;
     // Clean up only if this is still the active report.
     if (
         (uiNamespace getVariable [
-            QGVAR(reportGeneration),
+            QGVAR(monitor_reportGeneration),
             -1
         ]) isEqualTo _generation
     ) then {
@@ -328,7 +328,7 @@ _reportControl ctrlCommit 0;
         };
 
         uiNamespace setVariable [
-            QGVAR(reportControl),
+            QGVAR(monitor_reportControl),
             controlNull
         ];
     };

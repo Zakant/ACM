@@ -12,3 +12,8 @@
 
     [_patient, _amount] call ACEFUNC(medical,adjustPainLevel);
 }] call CBA_fnc_addEventHandler;
+
+
+if (hasInterface) then {
+	[] call FUNC(monitor_init);
+};
