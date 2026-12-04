@@ -129,7 +129,7 @@ private _unitInfo = composeText [
         _forEachIndex + 1,
         _deadBand,
         _unitLabel
-    ] call FUNC(formatTrend);
+    ] call FUNC(monitor_formatTrend);
 
     // Suppress uninteresting zero values.
     private _suppressNormalZero = (
