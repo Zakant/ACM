@@ -23,11 +23,9 @@ private _PFH = [{
     params ["_args", "_idPFH"];
     _args params ["_patient"];
 
-    private _keepAirwayIntact = false;
     private _collapseState = _patient getVariable [QGVAR(AirwayCollapse_State), 0];
 
     if (!(IS_UNCONSCIOUS(_patient)) || _collapseState > 2) exitWith {
-        _patient setVariable [QGVAR(AirwayCollapse_State), 3, true];
         _patient setVariable [QGVAR(AirwayCollapse_PFH), -1];
         [_idPFH] call CBA_fnc_removePerFrameHandler;
     };
@@ -36,10 +34,18 @@ private _PFH = [{
         _patient setVariable [QGVAR(AirwayReflex_State), false, true];
     };
 
-    if (_keepAirwayIntact) exitWith {};
+    private _inRecovery = _patient getVariable [QGVAR(RecoveryPosition_State), false];
+    private _headTilt = _patient getVariable [QGVAR(HeadTilt_State), false];
+    private _hasAirwayItem = (_patient getVariable [QGVAR(AirwayItem_Oral), ""] isNotEqualTo "") || (_patient getVariable [QGVAR(AirwayItem_Nasal), ""] isNotEqualTo "");
+
+    if (_inRecovery || _headTilt || _hasAirwayItem) exitWith {
+        if (random 1 < 0.5) then {
+            _patient setVariable [QGVAR(AirwayCollapse_State), (_collapseState - 1) max 0, true];
+        };
+    };
 
     if (random 1 < (0.3 * GVAR(airwayCollapseChance))) then {
-        _patient setVariable [QGVAR(AirwayCollapse_State), (_collapseState + 1), true];
+        _patient setVariable [QGVAR(AirwayCollapse_State), (_collapseState + 1) min 3, true];
     };
 
 }, (30 + (random 15)), [_patient]] call CBA_fnc_addPerFrameHandler;
