@@ -26,4 +26,9 @@ if !(_state) exitWith {
     }; 
 };
 
-[_patient] call FUNC(handleAirway);
+// Patient has fallen unconscious
+// Start airway handling for this generation
+private _gen = _patient getVariable [QGVAR(handleAirwayGeneration), 0];
+private _newGen = _gen + 1;
+_patient setVariable [QGVAR(handleAirwayGeneration), _newGen];
+[_patient, _newGen] call FUNC(handleAirway);
