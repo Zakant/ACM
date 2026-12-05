@@ -30,7 +30,7 @@ params ["_patient"];
 if (_patient getVariable [QEGVAR(cbrn,AirwaySpasm), false]) exitWith {
 	_patient setVariable [QEGVAR(cbrn,AirwaySpasm), false, true];
 	true
-}
+};
 
 // Wash eyes / reset blindness
 private _wasBlinded = _patient getVariable [QEGVAR(cbrn,Chemical_Chlorine_Blindness), false] || {
