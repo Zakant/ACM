@@ -12,7 +12,7 @@ class CfgWeapons {
         ACE_isMedicalItem = 1;
         ACE_arsenal_hide = 1;
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 1;
+            mass = 0.5;
         };
     };
 };

@@ -228,7 +228,7 @@ class CfgWeapons {
         descriptionShort = CSTRING(Autoinjector_TXA_Desc);
         ACE_isMedicalItem = 1;
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 1;
+            mass = 0.5;
         };
     };
 
@@ -255,10 +255,22 @@ class CfgWeapons {
 
     class ACE_adenosine: ACE_ItemCore {
         scope = 1;
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 0.5;
+        };
     };
 
     class ACE_morphine: ACE_ItemCore {
         picture = QPATHTOEF(core,ui\override\morphine_ca.paa);
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 0.5;
+        };
+    };
+
+    class ACE_epinephrine: ACE_ItemCore {
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 0.5;
+        };
     };
 
     #include "CfgWeapons_Blood.hpp"
